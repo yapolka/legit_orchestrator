@@ -1,0 +1,317 @@
+[
+  {
+    "sample_id": "benign_fullcov_rclone_copy_local_r01",
+    "name": "benign_fullcov_rclone_copy_local_r01",
+    "label": "benign",
+    "family": "rclone_fullcov",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "full_coverage: весь payload случайными батчами 3-15 файлов, без искусственных пауз",
+    "workload": {
+      "scenario": "multi_batch_random",
+      "base_scenario": "rclone_copy_local",
+      "full_coverage": true,
+      "selection": {
+        "min_files": 3,
+        "max_files": 15,
+        "max_total_bytes": 1047527424,
+        "max_file_bytes": 16777216
+      }
+    }
+  },
+  {
+    "sample_id": "benign_fullcov_rclone_copy_local_r02",
+    "name": "benign_fullcov_rclone_copy_local_r02",
+    "label": "benign",
+    "family": "rclone_fullcov",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "full_coverage: весь payload случайными батчами 3-15 файлов, без искусственных пауз",
+    "workload": {
+      "scenario": "multi_batch_random",
+      "base_scenario": "rclone_copy_local",
+      "full_coverage": true,
+      "selection": {
+        "min_files": 3,
+        "max_files": 15,
+        "max_total_bytes": 1047527424,
+        "max_file_bytes": 16777216
+      }
+    }
+  },
+  {
+    "sample_id": "benign_fullcov_rclone_copy_local_r03",
+    "name": "benign_fullcov_rclone_copy_local_r03",
+    "label": "benign",
+    "family": "rclone_fullcov",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "full_coverage: весь payload случайными батчами 3-15 файлов, без искусственных пауз",
+    "workload": {
+      "scenario": "multi_batch_random",
+      "base_scenario": "rclone_copy_local",
+      "full_coverage": true,
+      "selection": {
+        "min_files": 3,
+        "max_files": 15,
+        "max_total_bytes": 1047527424,
+        "max_file_bytes": 16777216
+      }
+    }
+  },
+  {
+    "sample_id": "benign_fullcov_rclone_copy_local_r04",
+    "name": "benign_fullcov_rclone_copy_local_r04",
+    "label": "benign",
+    "family": "rclone_fullcov",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "full_coverage: весь payload случайными батчами 3-15 файлов, без искусственных пауз",
+    "workload": {
+      "scenario": "multi_batch_random",
+      "base_scenario": "rclone_copy_local",
+      "full_coverage": true,
+      "selection": {
+        "min_files": 3,
+        "max_files": 15,
+        "max_total_bytes": 1047527424,
+        "max_file_bytes": 16777216
+      }
+    }
+  },
+  {
+    "sample_id": "benign_fullcov_rclone_copy_local_r05",
+    "name": "benign_fullcov_rclone_copy_local_r05",
+    "label": "benign",
+    "family": "rclone_fullcov",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "full_coverage: весь payload случайными батчами 3-15 файлов, без искусственных пауз",
+    "workload": {
+      "scenario": "multi_batch_random",
+      "base_scenario": "rclone_copy_local",
+      "full_coverage": true,
+      "selection": {
+        "min_files": 3,
+        "max_files": 15,
+        "max_total_bytes": 1047527424,
+        "max_file_bytes": 16777216
+      }
+    }
+  },
+  {
+    "sample_id": "benign_fullcov_rclone_copy_local_r06",
+    "name": "benign_fullcov_rclone_copy_local_r06",
+    "label": "benign",
+    "family": "rclone_fullcov",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "full_coverage: весь payload случайными батчами 3-15 файлов, без искусственных пауз",
+    "workload": {
+      "scenario": "multi_batch_random",
+      "base_scenario": "rclone_copy_local",
+      "full_coverage": true,
+      "selection": {
+        "min_files": 3,
+        "max_files": 15,
+        "max_total_bytes": 1047527424,
+        "max_file_bytes": 16777216
+      }
+    }
+  },
+  {
+    "sample_id": "benign_fullcov_rclone_copy_local_r07",
+    "name": "benign_fullcov_rclone_copy_local_r07",
+    "label": "benign",
+    "family": "rclone_fullcov",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "full_coverage: весь payload случайными батчами 3-15 файлов, без искусственных пауз",
+    "workload": {
+      "scenario": "multi_batch_random",
+      "base_scenario": "rclone_copy_local",
+      "full_coverage": true,
+      "selection": {
+        "min_files": 3,
+        "max_files": 15,
+        "max_total_bytes": 1047527424,
+        "max_file_bytes": 16777216
+      }
+    }
+  },
+  {
+    "sample_id": "benign_fullcov_rclone_copy_local_r08",
+    "name": "benign_fullcov_rclone_copy_local_r08",
+    "label": "benign",
+    "family": "rclone_fullcov",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "full_coverage: весь payload случайными батчами 3-15 файлов, без искусственных пауз",
+    "workload": {
+      "scenario": "multi_batch_random",
+      "base_scenario": "rclone_copy_local",
+      "full_coverage": true,
+      "selection": {
+        "min_files": 3,
+        "max_files": 15,
+        "max_total_bytes": 1047527424,
+        "max_file_bytes": 16777216
+      }
+    }
+  },
+  {
+    "sample_id": "benign_fullcov_rclone_copy_local_r09",
+    "name": "benign_fullcov_rclone_copy_local_r09",
+    "label": "benign",
+    "family": "rclone_fullcov",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "full_coverage: весь payload случайными батчами 3-15 файлов, без искусственных пауз",
+    "workload": {
+      "scenario": "multi_batch_random",
+      "base_scenario": "rclone_copy_local",
+      "full_coverage": true,
+      "selection": {
+        "min_files": 3,
+        "max_files": 15,
+        "max_total_bytes": 1047527424,
+        "max_file_bytes": 16777216
+      }
+    }
+  },
+  {
+    "sample_id": "benign_fullcov_rclone_copy_local_r10",
+    "name": "benign_fullcov_rclone_copy_local_r10",
+    "label": "benign",
+    "family": "rclone_fullcov",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "full_coverage: весь payload случайными батчами 3-15 файлов, без искусственных пауз",
+    "workload": {
+      "scenario": "multi_batch_random",
+      "base_scenario": "rclone_copy_local",
+      "full_coverage": true,
+      "selection": {
+        "min_files": 3,
+        "max_files": 15,
+        "max_total_bytes": 1047527424,
+        "max_file_bytes": 16777216
+      }
+    }
+  },
+  {
+    "sample_id": "benign_fullcov_rclone_copy_local_r11",
+    "name": "benign_fullcov_rclone_copy_local_r11",
+    "label": "benign",
+    "family": "rclone_fullcov",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "full_coverage: весь payload случайными батчами 3-15 файлов, без искусственных пауз",
+    "workload": {
+      "scenario": "multi_batch_random",
+      "base_scenario": "rclone_copy_local",
+      "full_coverage": true,
+      "selection": {
+        "min_files": 3,
+        "max_files": 15,
+        "max_total_bytes": 1047527424,
+        "max_file_bytes": 16777216
+      }
+    }
+  },
+  {
+    "sample_id": "benign_fullcov_rclone_copy_local_r12",
+    "name": "benign_fullcov_rclone_copy_local_r12",
+    "label": "benign",
+    "family": "rclone_fullcov",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "full_coverage: весь payload случайными батчами 3-15 файлов, без искусственных пауз",
+    "workload": {
+      "scenario": "multi_batch_random",
+      "base_scenario": "rclone_copy_local",
+      "full_coverage": true,
+      "selection": {
+        "min_files": 3,
+        "max_files": 15,
+        "max_total_bytes": 1047527424,
+        "max_file_bytes": 16777216
+      }
+    }
+  },
+  {
+    "sample_id": "benign_fullcov_rclone_copy_local_r13",
+    "name": "benign_fullcov_rclone_copy_local_r13",
+    "label": "benign",
+    "family": "rclone_fullcov",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "full_coverage: весь payload случайными батчами 3-15 файлов, без искусственных пауз",
+    "workload": {
+      "scenario": "multi_batch_random",
+      "base_scenario": "rclone_copy_local",
+      "full_coverage": true,
+      "selection": {
+        "min_files": 3,
+        "max_files": 15,
+        "max_total_bytes": 1047527424,
+        "max_file_bytes": 16777216
+      }
+    }
+  },
+  {
+    "sample_id": "benign_fullcov_rclone_copy_local_r14",
+    "name": "benign_fullcov_rclone_copy_local_r14",
+    "label": "benign",
+    "family": "rclone_fullcov",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "full_coverage: весь payload случайными батчами 3-15 файлов, без искусственных пауз",
+    "workload": {
+      "scenario": "multi_batch_random",
+      "base_scenario": "rclone_copy_local",
+      "full_coverage": true,
+      "selection": {
+        "min_files": 3,
+        "max_files": 15,
+        "max_total_bytes": 1047527424,
+        "max_file_bytes": 16777216
+      }
+    }
+  },
+  {
+    "sample_id": "benign_fullcov_rclone_copy_local_r15",
+    "name": "benign_fullcov_rclone_copy_local_r15",
+    "label": "benign",
+    "family": "rclone_fullcov",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "full_coverage: весь payload случайными батчами 3-15 файлов, без искусственных пауз",
+    "workload": {
+      "scenario": "multi_batch_random",
+      "base_scenario": "rclone_copy_local",
+      "full_coverage": true,
+      "selection": {
+        "min_files": 3,
+        "max_files": 15,
+        "max_total_bytes": 1047527424,
+        "max_file_bytes": 16777216
+      }
+    }
+  }
+]

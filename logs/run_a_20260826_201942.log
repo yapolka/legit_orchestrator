@@ -1,0 +1,267 @@
+20:19:42 [INFO] Конфиг загружен из /home/p-tomilova/Vm_Orcestr_clean/configs/vmware_config_a.json
+20:19:42 [INFO] test_plan загружен: 10 samples
+20:19:42 [INFO] --- Sample 1/10: benign_tar_extract_001 ---
+20:19:42 [INFO] ============================================================
+20:19:42 [INFO] sample_id=benign_tar_extract_001  run_id=250e2639-5025-430d-8df3-cc1b312e9d74
+20:19:42 [INFO] ============================================================
+20:19:42 [INFO] Откат VM к snapshot 'Snapshot 17' ...
+20:19:42 [ERROR] Ошибка прогона 250e2639-5025-430d-8df3-cc1b312e9d74: vmrun завершился с ошибкой (exit 255):
+  cmd:    /usr/bin/vmrun -T ws revertToSnapshot /home/p-tomilova/Загрузки/Win10-LTSC2021x64/Win10-LTSC2021x64.vmx Snapshot 17
+  stdout: Error: The snapshot does not exist
+  stderr: [AppLoader] Use shipped Linux kernel AIO access library.
+An up-to-date "libaio" or "libaio1" package from your system is preferred.
+Traceback (most recent call last):
+  File "/home/p-tomilova/Vm_Orcestr_clean/src/host_orchestrator_poc.py", line 474, in run_one
+    self.vm.revert_to_snapshot(self.cfg.CLEAN_SNAPSHOT)
+  File "/home/p-tomilova/Vm_Orcestr_clean/src/host_orchestrator_poc.py", line 189, in revert_to_snapshot
+    self._run("revertToSnapshot", self.vmx, snapshot_name, timeout=120)
+  File "/home/p-tomilova/Vm_Orcestr_clean/src/host_orchestrator_poc.py", line 172, in _run
+    raise RuntimeError(
+RuntimeError: vmrun завершился с ошибкой (exit 255):
+  cmd:    /usr/bin/vmrun -T ws revertToSnapshot /home/p-tomilova/Загрузки/Win10-LTSC2021x64/Win10-LTSC2021x64.vmx Snapshot 17
+  stdout: Error: The snapshot does not exist
+  stderr: [AppLoader] Use shipped Linux kernel AIO access library.
+An up-to-date "libaio" or "libaio1" package from your system is preferred.
+20:19:42 [WARNING]   диагностика: runner_stdout_250e2639-5025-430d-8df3-cc1b312e9d74.log отсутствует в госте
+20:19:42 [WARNING]   диагностика: runner_stderr_250e2639-5025-430d-8df3-cc1b312e9d74.log отсутствует в госте
+20:19:42 [WARNING]   диагностика: guest_runner.log отсутствует в госте
+20:19:43 [INFO] Обнаружено 8 недостающих файлов, пробую disk-rescue...
+20:19:43 [WARNING] disk-rescue: не нашёл раздел на диске (/home/p-tomilova/Загрузки/Win10-LTSC2021x64/Win10-LTSC2021x64-disk1-000001.vmdk)
+20:19:43 [INFO] --- Sample 2/10: benign_makecab_create_001 ---
+20:19:43 [INFO] ============================================================
+20:19:43 [INFO] sample_id=benign_makecab_create_001  run_id=c6b547d4-f3c0-4611-8b00-5818a897806e
+20:19:43 [INFO] ============================================================
+20:19:43 [INFO] Откат VM к snapshot 'Snapshot 17' ...
+20:19:43 [ERROR] Ошибка прогона c6b547d4-f3c0-4611-8b00-5818a897806e: vmrun завершился с ошибкой (exit 255):
+  cmd:    /usr/bin/vmrun -T ws revertToSnapshot /home/p-tomilova/Загрузки/Win10-LTSC2021x64/Win10-LTSC2021x64.vmx Snapshot 17
+  stdout: Error: The snapshot does not exist
+  stderr: [AppLoader] Use shipped Linux kernel AIO access library.
+An up-to-date "libaio" or "libaio1" package from your system is preferred.
+Traceback (most recent call last):
+  File "/home/p-tomilova/Vm_Orcestr_clean/src/host_orchestrator_poc.py", line 474, in run_one
+    self.vm.revert_to_snapshot(self.cfg.CLEAN_SNAPSHOT)
+  File "/home/p-tomilova/Vm_Orcestr_clean/src/host_orchestrator_poc.py", line 189, in revert_to_snapshot
+    self._run("revertToSnapshot", self.vmx, snapshot_name, timeout=120)
+  File "/home/p-tomilova/Vm_Orcestr_clean/src/host_orchestrator_poc.py", line 172, in _run
+    raise RuntimeError(
+RuntimeError: vmrun завершился с ошибкой (exit 255):
+  cmd:    /usr/bin/vmrun -T ws revertToSnapshot /home/p-tomilova/Загрузки/Win10-LTSC2021x64/Win10-LTSC2021x64.vmx Snapshot 17
+  stdout: Error: The snapshot does not exist
+  stderr: [AppLoader] Use shipped Linux kernel AIO access library.
+An up-to-date "libaio" or "libaio1" package from your system is preferred.
+20:19:43 [WARNING]   диагностика: runner_stdout_c6b547d4-f3c0-4611-8b00-5818a897806e.log отсутствует в госте
+20:19:43 [WARNING]   диагностика: runner_stderr_c6b547d4-f3c0-4611-8b00-5818a897806e.log отсутствует в госте
+20:19:43 [WARNING]   диагностика: guest_runner.log отсутствует в госте
+20:19:44 [INFO] Обнаружено 8 недостающих файлов, пробую disk-rescue...
+20:19:44 [WARNING] disk-rescue: не нашёл раздел на диске (/home/p-tomilova/Загрузки/Win10-LTSC2021x64/Win10-LTSC2021x64-disk1-000001.vmdk)
+20:19:44 [INFO] --- Sample 3/10: benign_expand_extract_001 ---
+20:19:44 [INFO] ============================================================
+20:19:44 [INFO] sample_id=benign_expand_extract_001  run_id=182e38ff-3ae6-4363-bff7-bdb404521e99
+20:19:44 [INFO] ============================================================
+20:19:44 [INFO] Откат VM к snapshot 'Snapshot 17' ...
+20:19:44 [ERROR] Ошибка прогона 182e38ff-3ae6-4363-bff7-bdb404521e99: vmrun завершился с ошибкой (exit 255):
+  cmd:    /usr/bin/vmrun -T ws revertToSnapshot /home/p-tomilova/Загрузки/Win10-LTSC2021x64/Win10-LTSC2021x64.vmx Snapshot 17
+  stdout: Error: The snapshot does not exist
+  stderr: [AppLoader] Use shipped Linux kernel AIO access library.
+An up-to-date "libaio" or "libaio1" package from your system is preferred.
+Traceback (most recent call last):
+  File "/home/p-tomilova/Vm_Orcestr_clean/src/host_orchestrator_poc.py", line 474, in run_one
+    self.vm.revert_to_snapshot(self.cfg.CLEAN_SNAPSHOT)
+  File "/home/p-tomilova/Vm_Orcestr_clean/src/host_orchestrator_poc.py", line 189, in revert_to_snapshot
+    self._run("revertToSnapshot", self.vmx, snapshot_name, timeout=120)
+  File "/home/p-tomilova/Vm_Orcestr_clean/src/host_orchestrator_poc.py", line 172, in _run
+    raise RuntimeError(
+RuntimeError: vmrun завершился с ошибкой (exit 255):
+  cmd:    /usr/bin/vmrun -T ws revertToSnapshot /home/p-tomilova/Загрузки/Win10-LTSC2021x64/Win10-LTSC2021x64.vmx Snapshot 17
+  stdout: Error: The snapshot does not exist
+  stderr: [AppLoader] Use shipped Linux kernel AIO access library.
+An up-to-date "libaio" or "libaio1" package from your system is preferred.
+20:19:44 [WARNING]   диагностика: runner_stdout_182e38ff-3ae6-4363-bff7-bdb404521e99.log отсутствует в госте
+20:19:44 [WARNING]   диагностика: runner_stderr_182e38ff-3ae6-4363-bff7-bdb404521e99.log отсутствует в госте
+20:19:45 [WARNING]   диагностика: guest_runner.log отсутствует в госте
+20:19:45 [INFO] Обнаружено 8 недостающих файлов, пробую disk-rescue...
+20:19:45 [WARNING] disk-rescue: не нашёл раздел на диске (/home/p-tomilova/Загрузки/Win10-LTSC2021x64/Win10-LTSC2021x64-disk1-000001.vmdk)
+20:19:45 [INFO] --- Sample 4/10: benign_xcopy_tree_001 ---
+20:19:45 [INFO] ============================================================
+20:19:45 [INFO] sample_id=benign_xcopy_tree_001  run_id=b6015a86-5dab-48b5-80eb-399eef043ac7
+20:19:45 [INFO] ============================================================
+20:19:45 [INFO] Откат VM к snapshot 'Snapshot 17' ...
+20:19:45 [ERROR] Ошибка прогона b6015a86-5dab-48b5-80eb-399eef043ac7: vmrun завершился с ошибкой (exit 255):
+  cmd:    /usr/bin/vmrun -T ws revertToSnapshot /home/p-tomilova/Загрузки/Win10-LTSC2021x64/Win10-LTSC2021x64.vmx Snapshot 17
+  stdout: Error: The snapshot does not exist
+  stderr: [AppLoader] Use shipped Linux kernel AIO access library.
+An up-to-date "libaio" or "libaio1" package from your system is preferred.
+Traceback (most recent call last):
+  File "/home/p-tomilova/Vm_Orcestr_clean/src/host_orchestrator_poc.py", line 474, in run_one
+    self.vm.revert_to_snapshot(self.cfg.CLEAN_SNAPSHOT)
+  File "/home/p-tomilova/Vm_Orcestr_clean/src/host_orchestrator_poc.py", line 189, in revert_to_snapshot
+    self._run("revertToSnapshot", self.vmx, snapshot_name, timeout=120)
+  File "/home/p-tomilova/Vm_Orcestr_clean/src/host_orchestrator_poc.py", line 172, in _run
+    raise RuntimeError(
+RuntimeError: vmrun завершился с ошибкой (exit 255):
+  cmd:    /usr/bin/vmrun -T ws revertToSnapshot /home/p-tomilova/Загрузки/Win10-LTSC2021x64/Win10-LTSC2021x64.vmx Snapshot 17
+  stdout: Error: The snapshot does not exist
+  stderr: [AppLoader] Use shipped Linux kernel AIO access library.
+An up-to-date "libaio" or "libaio1" package from your system is preferred.
+20:19:45 [WARNING]   диагностика: runner_stdout_b6015a86-5dab-48b5-80eb-399eef043ac7.log отсутствует в госте
+20:19:45 [WARNING]   диагностика: runner_stderr_b6015a86-5dab-48b5-80eb-399eef043ac7.log отсутствует в госте
+20:19:46 [WARNING]   диагностика: guest_runner.log отсутствует в госте
+20:19:46 [INFO] Обнаружено 8 недостающих файлов, пробую disk-rescue...
+20:19:46 [WARNING] disk-rescue: не нашёл раздел на диске (/home/p-tomilova/Загрузки/Win10-LTSC2021x64/Win10-LTSC2021x64-disk1-000001.vmdk)
+20:19:46 [INFO] --- Sample 5/10: benign_powershell_bulk_rename_001 ---
+20:19:46 [INFO] ============================================================
+20:19:46 [INFO] sample_id=benign_powershell_bulk_rename_001  run_id=904a0f9a-2564-42fe-8309-56343cead09d
+20:19:46 [INFO] ============================================================
+20:19:46 [INFO] Откат VM к snapshot 'Snapshot 17' ...
+20:19:46 [ERROR] Ошибка прогона 904a0f9a-2564-42fe-8309-56343cead09d: vmrun завершился с ошибкой (exit 255):
+  cmd:    /usr/bin/vmrun -T ws revertToSnapshot /home/p-tomilova/Загрузки/Win10-LTSC2021x64/Win10-LTSC2021x64.vmx Snapshot 17
+  stdout: Error: The snapshot does not exist
+  stderr: [AppLoader] Use shipped Linux kernel AIO access library.
+An up-to-date "libaio" or "libaio1" package from your system is preferred.
+Traceback (most recent call last):
+  File "/home/p-tomilova/Vm_Orcestr_clean/src/host_orchestrator_poc.py", line 474, in run_one
+    self.vm.revert_to_snapshot(self.cfg.CLEAN_SNAPSHOT)
+  File "/home/p-tomilova/Vm_Orcestr_clean/src/host_orchestrator_poc.py", line 189, in revert_to_snapshot
+    self._run("revertToSnapshot", self.vmx, snapshot_name, timeout=120)
+  File "/home/p-tomilova/Vm_Orcestr_clean/src/host_orchestrator_poc.py", line 172, in _run
+    raise RuntimeError(
+RuntimeError: vmrun завершился с ошибкой (exit 255):
+  cmd:    /usr/bin/vmrun -T ws revertToSnapshot /home/p-tomilova/Загрузки/Win10-LTSC2021x64/Win10-LTSC2021x64.vmx Snapshot 17
+  stdout: Error: The snapshot does not exist
+  stderr: [AppLoader] Use shipped Linux kernel AIO access library.
+An up-to-date "libaio" or "libaio1" package from your system is preferred.
+20:19:46 [WARNING]   диагностика: runner_stdout_904a0f9a-2564-42fe-8309-56343cead09d.log отсутствует в госте
+20:19:46 [WARNING]   диагностика: runner_stderr_904a0f9a-2564-42fe-8309-56343cead09d.log отсутствует в госте
+20:19:47 [WARNING]   диагностика: guest_runner.log отсутствует в госте
+20:19:47 [INFO] Обнаружено 8 недостающих файлов, пробую disk-rescue...
+20:19:47 [WARNING] disk-rescue: не нашёл раздел на диске (/home/p-tomilova/Загрузки/Win10-LTSC2021x64/Win10-LTSC2021x64-disk1-000001.vmdk)
+20:19:47 [INFO] --- Sample 6/10: benign_7zip_create_encrypted_001 ---
+20:19:47 [INFO] ============================================================
+20:19:47 [INFO] sample_id=benign_7zip_create_encrypted_001  run_id=1291377f-136c-4951-9d2f-2e523182af12
+20:19:47 [INFO] ============================================================
+20:19:47 [INFO] Откат VM к snapshot 'Snapshot 17' ...
+20:19:47 [ERROR] Ошибка прогона 1291377f-136c-4951-9d2f-2e523182af12: vmrun завершился с ошибкой (exit 255):
+  cmd:    /usr/bin/vmrun -T ws revertToSnapshot /home/p-tomilova/Загрузки/Win10-LTSC2021x64/Win10-LTSC2021x64.vmx Snapshot 17
+  stdout: Error: The snapshot does not exist
+  stderr: [AppLoader] Use shipped Linux kernel AIO access library.
+An up-to-date "libaio" or "libaio1" package from your system is preferred.
+Traceback (most recent call last):
+  File "/home/p-tomilova/Vm_Orcestr_clean/src/host_orchestrator_poc.py", line 474, in run_one
+    self.vm.revert_to_snapshot(self.cfg.CLEAN_SNAPSHOT)
+  File "/home/p-tomilova/Vm_Orcestr_clean/src/host_orchestrator_poc.py", line 189, in revert_to_snapshot
+    self._run("revertToSnapshot", self.vmx, snapshot_name, timeout=120)
+  File "/home/p-tomilova/Vm_Orcestr_clean/src/host_orchestrator_poc.py", line 172, in _run
+    raise RuntimeError(
+RuntimeError: vmrun завершился с ошибкой (exit 255):
+  cmd:    /usr/bin/vmrun -T ws revertToSnapshot /home/p-tomilova/Загрузки/Win10-LTSC2021x64/Win10-LTSC2021x64.vmx Snapshot 17
+  stdout: Error: The snapshot does not exist
+  stderr: [AppLoader] Use shipped Linux kernel AIO access library.
+An up-to-date "libaio" or "libaio1" package from your system is preferred.
+20:19:47 [WARNING]   диагностика: runner_stdout_1291377f-136c-4951-9d2f-2e523182af12.log отсутствует в госте
+20:19:47 [WARNING]   диагностика: runner_stderr_1291377f-136c-4951-9d2f-2e523182af12.log отсутствует в госте
+20:19:48 [WARNING]   диагностика: guest_runner.log отсутствует в госте
+20:19:48 [INFO] Обнаружено 8 недостающих файлов, пробую disk-rescue...
+20:19:48 [WARNING] disk-rescue: не нашёл раздел на диске (/home/p-tomilova/Загрузки/Win10-LTSC2021x64/Win10-LTSC2021x64-disk1-000001.vmdk)
+20:19:48 [INFO] --- Sample 7/10: benign_winrar_create_encrypted_001 ---
+20:19:48 [INFO] ============================================================
+20:19:48 [INFO] sample_id=benign_winrar_create_encrypted_001  run_id=cc627e20-7430-48e2-b26d-481cbf91f128
+20:19:48 [INFO] ============================================================
+20:19:48 [INFO] Откат VM к snapshot 'Snapshot 17' ...
+20:19:48 [ERROR] Ошибка прогона cc627e20-7430-48e2-b26d-481cbf91f128: vmrun завершился с ошибкой (exit 255):
+  cmd:    /usr/bin/vmrun -T ws revertToSnapshot /home/p-tomilova/Загрузки/Win10-LTSC2021x64/Win10-LTSC2021x64.vmx Snapshot 17
+  stdout: Error: The snapshot does not exist
+  stderr: [AppLoader] Use shipped Linux kernel AIO access library.
+An up-to-date "libaio" or "libaio1" package from your system is preferred.
+Traceback (most recent call last):
+  File "/home/p-tomilova/Vm_Orcestr_clean/src/host_orchestrator_poc.py", line 474, in run_one
+    self.vm.revert_to_snapshot(self.cfg.CLEAN_SNAPSHOT)
+  File "/home/p-tomilova/Vm_Orcestr_clean/src/host_orchestrator_poc.py", line 189, in revert_to_snapshot
+    self._run("revertToSnapshot", self.vmx, snapshot_name, timeout=120)
+  File "/home/p-tomilova/Vm_Orcestr_clean/src/host_orchestrator_poc.py", line 172, in _run
+    raise RuntimeError(
+RuntimeError: vmrun завершился с ошибкой (exit 255):
+  cmd:    /usr/bin/vmrun -T ws revertToSnapshot /home/p-tomilova/Загрузки/Win10-LTSC2021x64/Win10-LTSC2021x64.vmx Snapshot 17
+  stdout: Error: The snapshot does not exist
+  stderr: [AppLoader] Use shipped Linux kernel AIO access library.
+An up-to-date "libaio" or "libaio1" package from your system is preferred.
+20:19:48 [WARNING]   диагностика: runner_stdout_cc627e20-7430-48e2-b26d-481cbf91f128.log отсутствует в госте
+20:19:49 [WARNING]   диагностика: runner_stderr_cc627e20-7430-48e2-b26d-481cbf91f128.log отсутствует в госте
+20:19:49 [WARNING]   диагностика: guest_runner.log отсутствует в госте
+20:19:49 [INFO] Обнаружено 8 недостающих файлов, пробую disk-rescue...
+20:19:49 [WARNING] disk-rescue: не нашёл раздел на диске (/home/p-tomilova/Загрузки/Win10-LTSC2021x64/Win10-LTSC2021x64-disk1-000001.vmdk)
+20:19:49 [INFO] --- Sample 8/10: benign_rclone_crypt_001 ---
+20:19:49 [INFO] ============================================================
+20:19:49 [INFO] sample_id=benign_rclone_crypt_001  run_id=20510cd4-7e05-40e7-a7d8-19b59b4c2127
+20:19:49 [INFO] ============================================================
+20:19:49 [INFO] Откат VM к snapshot 'Snapshot 17' ...
+20:19:49 [ERROR] Ошибка прогона 20510cd4-7e05-40e7-a7d8-19b59b4c2127: vmrun завершился с ошибкой (exit 255):
+  cmd:    /usr/bin/vmrun -T ws revertToSnapshot /home/p-tomilova/Загрузки/Win10-LTSC2021x64/Win10-LTSC2021x64.vmx Snapshot 17
+  stdout: Error: The snapshot does not exist
+  stderr: [AppLoader] Use shipped Linux kernel AIO access library.
+An up-to-date "libaio" or "libaio1" package from your system is preferred.
+Traceback (most recent call last):
+  File "/home/p-tomilova/Vm_Orcestr_clean/src/host_orchestrator_poc.py", line 474, in run_one
+    self.vm.revert_to_snapshot(self.cfg.CLEAN_SNAPSHOT)
+  File "/home/p-tomilova/Vm_Orcestr_clean/src/host_orchestrator_poc.py", line 189, in revert_to_snapshot
+    self._run("revertToSnapshot", self.vmx, snapshot_name, timeout=120)
+  File "/home/p-tomilova/Vm_Orcestr_clean/src/host_orchestrator_poc.py", line 172, in _run
+    raise RuntimeError(
+RuntimeError: vmrun завершился с ошибкой (exit 255):
+  cmd:    /usr/bin/vmrun -T ws revertToSnapshot /home/p-tomilova/Загрузки/Win10-LTSC2021x64/Win10-LTSC2021x64.vmx Snapshot 17
+  stdout: Error: The snapshot does not exist
+  stderr: [AppLoader] Use shipped Linux kernel AIO access library.
+An up-to-date "libaio" or "libaio1" package from your system is preferred.
+20:19:50 [WARNING]   диагностика: runner_stdout_20510cd4-7e05-40e7-a7d8-19b59b4c2127.log отсутствует в госте
+20:19:50 [WARNING]   диагностика: runner_stderr_20510cd4-7e05-40e7-a7d8-19b59b4c2127.log отсутствует в госте
+20:19:50 [WARNING]   диагностика: guest_runner.log отсутствует в госте
+20:19:50 [INFO] Обнаружено 8 недостающих файлов, пробую disk-rescue...
+20:19:50 [WARNING] disk-rescue: не нашёл раздел на диске (/home/p-tomilova/Загрузки/Win10-LTSC2021x64/Win10-LTSC2021x64-disk1-000001.vmdk)
+20:19:50 [INFO] --- Sample 9/10: benign_age_encrypt_001 ---
+20:19:50 [INFO] ============================================================
+20:19:50 [INFO] sample_id=benign_age_encrypt_001  run_id=89d73c03-7587-4d5d-b455-8bbac65f3944
+20:19:50 [INFO] ============================================================
+20:19:50 [INFO] Откат VM к snapshot 'Snapshot 17' ...
+20:19:50 [ERROR] Ошибка прогона 89d73c03-7587-4d5d-b455-8bbac65f3944: vmrun завершился с ошибкой (exit 255):
+  cmd:    /usr/bin/vmrun -T ws revertToSnapshot /home/p-tomilova/Загрузки/Win10-LTSC2021x64/Win10-LTSC2021x64.vmx Snapshot 17
+  stdout: Error: The snapshot does not exist
+  stderr: [AppLoader] Use shipped Linux kernel AIO access library.
+An up-to-date "libaio" or "libaio1" package from your system is preferred.
+Traceback (most recent call last):
+  File "/home/p-tomilova/Vm_Orcestr_clean/src/host_orchestrator_poc.py", line 474, in run_one
+    self.vm.revert_to_snapshot(self.cfg.CLEAN_SNAPSHOT)
+  File "/home/p-tomilova/Vm_Orcestr_clean/src/host_orchestrator_poc.py", line 189, in revert_to_snapshot
+    self._run("revertToSnapshot", self.vmx, snapshot_name, timeout=120)
+  File "/home/p-tomilova/Vm_Orcestr_clean/src/host_orchestrator_poc.py", line 172, in _run
+    raise RuntimeError(
+RuntimeError: vmrun завершился с ошибкой (exit 255):
+  cmd:    /usr/bin/vmrun -T ws revertToSnapshot /home/p-tomilova/Загрузки/Win10-LTSC2021x64/Win10-LTSC2021x64.vmx Snapshot 17
+  stdout: Error: The snapshot does not exist
+  stderr: [AppLoader] Use shipped Linux kernel AIO access library.
+An up-to-date "libaio" or "libaio1" package from your system is preferred.
+20:19:51 [WARNING]   диагностика: runner_stdout_89d73c03-7587-4d5d-b455-8bbac65f3944.log отсутствует в госте
+20:19:51 [WARNING]   диагностика: runner_stderr_89d73c03-7587-4d5d-b455-8bbac65f3944.log отсутствует в госте
+20:19:51 [WARNING]   диагностика: guest_runner.log отсутствует в госте
+20:19:51 [INFO] Обнаружено 8 недостающих файлов, пробую disk-rescue...
+20:19:51 [WARNING] disk-rescue: не нашёл раздел на диске (/home/p-tomilova/Загрузки/Win10-LTSC2021x64/Win10-LTSC2021x64-disk1-000001.vmdk)
+20:19:51 [INFO] --- Sample 10/10: benign_gpg_encrypt_001 ---
+20:19:51 [INFO] ============================================================
+20:19:51 [INFO] sample_id=benign_gpg_encrypt_001  run_id=f3818221-fdd4-40f9-872c-85322a6f3a34
+20:19:51 [INFO] ============================================================
+20:19:51 [INFO] Откат VM к snapshot 'Snapshot 17' ...
+20:19:51 [ERROR] Ошибка прогона f3818221-fdd4-40f9-872c-85322a6f3a34: vmrun завершился с ошибкой (exit 255):
+  cmd:    /usr/bin/vmrun -T ws revertToSnapshot /home/p-tomilova/Загрузки/Win10-LTSC2021x64/Win10-LTSC2021x64.vmx Snapshot 17
+  stdout: Error: The snapshot does not exist
+  stderr: [AppLoader] Use shipped Linux kernel AIO access library.
+An up-to-date "libaio" or "libaio1" package from your system is preferred.
+Traceback (most recent call last):
+  File "/home/p-tomilova/Vm_Orcestr_clean/src/host_orchestrator_poc.py", line 474, in run_one
+    self.vm.revert_to_snapshot(self.cfg.CLEAN_SNAPSHOT)
+  File "/home/p-tomilova/Vm_Orcestr_clean/src/host_orchestrator_poc.py", line 189, in revert_to_snapshot
+    self._run("revertToSnapshot", self.vmx, snapshot_name, timeout=120)
+  File "/home/p-tomilova/Vm_Orcestr_clean/src/host_orchestrator_poc.py", line 172, in _run
+    raise RuntimeError(
+RuntimeError: vmrun завершился с ошибкой (exit 255):
+  cmd:    /usr/bin/vmrun -T ws revertToSnapshot /home/p-tomilova/Загрузки/Win10-LTSC2021x64/Win10-LTSC2021x64.vmx Snapshot 17
+  stdout: Error: The snapshot does not exist
+  stderr: [AppLoader] Use shipped Linux kernel AIO access library.
+An up-to-date "libaio" or "libaio1" package from your system is preferred.

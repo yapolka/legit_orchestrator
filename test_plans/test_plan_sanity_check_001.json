@@ -1,0 +1,20 @@
+[
+  {
+    "sample_id": "benign_tar_extract_sanity_001",
+    "name": "benign_tar_extract_sanity_001",
+    "label": "benign",
+    "family": "tar_builtin",
+    "duration_sec": 900,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "workload": {
+      "scenario": "tar_extract",
+      "selection": {
+        "min_files": 25,
+        "max_files": 60,
+        "max_total_bytes": 67108864,
+        "max_file_bytes": 8388608
+      }
+    }
+  }
+]

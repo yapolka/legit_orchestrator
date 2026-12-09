@@ -1,0 +1,82 @@
+[
+  {
+    "_estimate_note": "прямой запуск, FAT",
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "duration_sec": 90,
+    "family": "veracrypt_container",
+    "label": "benign",
+    "name": "benign_veracrypt_create_container_v7probe_r01",
+    "post_kill_wait_sec": 30,
+    "sample_id": "benign_veracrypt_create_container_v7probe_r01",
+    "workload": {
+      "scenario": "veracrypt_create_container",
+      "selection": {
+        "min_files": 1,
+        "max_files": 1,
+        "max_total_bytes": 268435456,
+        "max_file_bytes": 8388608
+      },
+      "veracrypt": {
+        "size_mb": 16,
+        "encryption": "AES",
+        "hash": "sha512",
+        "quick": true,
+        "filesystem": "FAT"
+      }
+    }
+  },
+  {
+    "_estimate_note": "через PowerShell, NTFS",
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "duration_sec": 90,
+    "family": "veracrypt_container",
+    "label": "benign",
+    "name": "benign_veracrypt_create_container_v7probe_r02",
+    "post_kill_wait_sec": 30,
+    "sample_id": "benign_veracrypt_create_container_v7probe_r02",
+    "workload": {
+      "scenario": "veracrypt_create_container",
+      "selection": {
+        "min_files": 1,
+        "max_files": 1,
+        "max_total_bytes": 268435456,
+        "max_file_bytes": 8388608
+      },
+      "veracrypt": {
+        "size_mb": 256,
+        "encryption": "Camellia",
+        "hash": "sha512",
+        "quick": true,
+        "filesystem": "NTFS",
+        "launch": "powershell"
+      }
+    }
+  },
+  {
+    "_estimate_note": "через PowerShell, FAT",
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "duration_sec": 90,
+    "family": "veracrypt_container",
+    "label": "benign",
+    "name": "benign_veracrypt_create_container_v7probe_r03",
+    "post_kill_wait_sec": 30,
+    "sample_id": "benign_veracrypt_create_container_v7probe_r03",
+    "workload": {
+      "scenario": "veracrypt_create_container",
+      "selection": {
+        "min_files": 1,
+        "max_files": 1,
+        "max_total_bytes": 268435456,
+        "max_file_bytes": 8388608
+      },
+      "veracrypt": {
+        "size_mb": 16,
+        "encryption": "AES",
+        "hash": "sha512",
+        "quick": true,
+        "filesystem": "FAT",
+        "launch": "powershell"
+      }
+    }
+  }
+]

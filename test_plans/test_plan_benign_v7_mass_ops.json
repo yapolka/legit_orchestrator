@@ -1,0 +1,510 @@
+[
+  {
+    "_estimate_note": "FastCopy: копирование каталога",
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "duration_sec": 300,
+    "family": "fastcopy",
+    "label": "benign",
+    "name": "benign_fastcopy_diff_v7_r01",
+    "post_kill_wait_sec": 30,
+    "sample_id": "benign_fastcopy_diff_v7_r01",
+    "workload": {
+      "scenario": "fastcopy_diff",
+      "selection": {
+        "min_files": 20,
+        "max_files": 60,
+        "max_total_bytes": 268435456,
+        "max_file_bytes": 8388608
+      },
+      "fastcopy": {
+        "mode": "Sync"
+      }
+    }
+  },
+  {
+    "_estimate_note": "FastCopy: копирование каталога",
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "duration_sec": 300,
+    "family": "fastcopy",
+    "label": "benign",
+    "name": "benign_fastcopy_diff_v7_r02",
+    "post_kill_wait_sec": 30,
+    "sample_id": "benign_fastcopy_diff_v7_r02",
+    "workload": {
+      "scenario": "fastcopy_diff",
+      "selection": {
+        "min_files": 200,
+        "max_files": 260,
+        "max_total_bytes": 268435456,
+        "max_file_bytes": 8388608
+      },
+      "fastcopy": {
+        "mode": "Diff"
+      }
+    }
+  },
+  {
+    "_estimate_note": "FastCopy: копирование каталога",
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "duration_sec": 300,
+    "family": "fastcopy",
+    "label": "benign",
+    "name": "benign_fastcopy_diff_v7_r03",
+    "post_kill_wait_sec": 30,
+    "sample_id": "benign_fastcopy_diff_v7_r03",
+    "workload": {
+      "scenario": "fastcopy_diff",
+      "selection": {
+        "min_files": 500,
+        "max_files": 800,
+        "max_total_bytes": 536870912,
+        "max_file_bytes": 8388608
+      },
+      "fastcopy": {
+        "mode": "Diff"
+      }
+    }
+  },
+  {
+    "_estimate_note": "FastCopy: копирование каталога",
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "duration_sec": 300,
+    "family": "fastcopy",
+    "label": "benign",
+    "name": "benign_fastcopy_diff_v7_r04",
+    "post_kill_wait_sec": 30,
+    "sample_id": "benign_fastcopy_diff_v7_r04",
+    "workload": {
+      "scenario": "fastcopy_diff",
+      "selection": {
+        "min_files": 1,
+        "max_files": 3,
+        "max_total_bytes": 734003200,
+        "max_file_bytes": 335544320,
+        "extensions": [
+          ".bin",
+          ".img",
+          ".vmdk",
+          ".dmp"
+        ]
+      },
+      "fastcopy": {
+        "mode": "Diff"
+      }
+    }
+  },
+  {
+    "_estimate_note": "FastCopy: копирование каталога",
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "duration_sec": 300,
+    "family": "fastcopy",
+    "label": "benign",
+    "name": "benign_fastcopy_diff_v7_r05",
+    "post_kill_wait_sec": 30,
+    "sample_id": "benign_fastcopy_diff_v7_r05",
+    "workload": {
+      "scenario": "fastcopy_diff",
+      "selection": {
+        "min_files": 20,
+        "max_files": 60,
+        "max_total_bytes": 268435456,
+        "max_file_bytes": 8388608
+      },
+      "fastcopy": {
+        "mode": "Sync"
+      }
+    }
+  },
+  {
+    "_estimate_note": "FastCopy: копирование каталога",
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "duration_sec": 300,
+    "family": "fastcopy",
+    "label": "benign",
+    "name": "benign_fastcopy_diff_v7_r06",
+    "post_kill_wait_sec": 30,
+    "sample_id": "benign_fastcopy_diff_v7_r06",
+    "workload": {
+      "scenario": "fastcopy_diff",
+      "selection": {
+        "min_files": 200,
+        "max_files": 260,
+        "max_total_bytes": 268435456,
+        "max_file_bytes": 8388608
+      },
+      "fastcopy": {
+        "mode": "Diff"
+      }
+    }
+  },
+  {
+    "_estimate_note": "FastCopy: копирование каталога",
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "duration_sec": 300,
+    "family": "fastcopy",
+    "label": "benign",
+    "name": "benign_fastcopy_diff_v7_r07",
+    "post_kill_wait_sec": 30,
+    "sample_id": "benign_fastcopy_diff_v7_r07",
+    "workload": {
+      "scenario": "fastcopy_diff",
+      "selection": {
+        "min_files": 500,
+        "max_files": 800,
+        "max_total_bytes": 536870912,
+        "max_file_bytes": 8388608
+      },
+      "fastcopy": {
+        "mode": "Diff"
+      }
+    }
+  },
+  {
+    "_estimate_note": "FastCopy: копирование каталога",
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "duration_sec": 300,
+    "family": "fastcopy",
+    "label": "benign",
+    "name": "benign_fastcopy_diff_v7_r08",
+    "post_kill_wait_sec": 30,
+    "sample_id": "benign_fastcopy_diff_v7_r08",
+    "workload": {
+      "scenario": "fastcopy_diff",
+      "selection": {
+        "min_files": 1,
+        "max_files": 3,
+        "max_total_bytes": 734003200,
+        "max_file_bytes": 335544320,
+        "extensions": [
+          ".bin",
+          ".img",
+          ".vmdk",
+          ".dmp"
+        ]
+      },
+      "fastcopy": {
+        "mode": "Diff"
+      }
+    }
+  },
+  {
+    "_estimate_note": "FastCopy: копирование каталога",
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "duration_sec": 300,
+    "family": "fastcopy",
+    "label": "benign",
+    "name": "benign_fastcopy_diff_v7_r09",
+    "post_kill_wait_sec": 30,
+    "sample_id": "benign_fastcopy_diff_v7_r09",
+    "workload": {
+      "scenario": "fastcopy_diff",
+      "selection": {
+        "min_files": 20,
+        "max_files": 60,
+        "max_total_bytes": 268435456,
+        "max_file_bytes": 8388608
+      },
+      "fastcopy": {
+        "mode": "Sync"
+      }
+    }
+  },
+  {
+    "_estimate_note": "FastCopy: копирование каталога",
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "duration_sec": 300,
+    "family": "fastcopy",
+    "label": "benign",
+    "name": "benign_fastcopy_diff_v7_r10",
+    "post_kill_wait_sec": 30,
+    "sample_id": "benign_fastcopy_diff_v7_r10",
+    "workload": {
+      "scenario": "fastcopy_diff",
+      "selection": {
+        "min_files": 200,
+        "max_files": 260,
+        "max_total_bytes": 268435456,
+        "max_file_bytes": 8388608
+      },
+      "fastcopy": {
+        "mode": "Diff"
+      }
+    }
+  },
+  {
+    "_estimate_note": "FastCopy: копирование каталога",
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "duration_sec": 300,
+    "family": "fastcopy",
+    "label": "benign",
+    "name": "benign_fastcopy_diff_v7_r11",
+    "post_kill_wait_sec": 30,
+    "sample_id": "benign_fastcopy_diff_v7_r11",
+    "workload": {
+      "scenario": "fastcopy_diff",
+      "selection": {
+        "min_files": 500,
+        "max_files": 800,
+        "max_total_bytes": 536870912,
+        "max_file_bytes": 8388608
+      },
+      "fastcopy": {
+        "mode": "Diff"
+      }
+    }
+  },
+  {
+    "_estimate_note": "FastCopy: копирование каталога",
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "duration_sec": 300,
+    "family": "fastcopy",
+    "label": "benign",
+    "name": "benign_fastcopy_diff_v7_r12",
+    "post_kill_wait_sec": 30,
+    "sample_id": "benign_fastcopy_diff_v7_r12",
+    "workload": {
+      "scenario": "fastcopy_diff",
+      "selection": {
+        "min_files": 1,
+        "max_files": 3,
+        "max_total_bytes": 734003200,
+        "max_file_bytes": 335544320,
+        "extensions": [
+          ".bin",
+          ".img",
+          ".vmdk",
+          ".dmp"
+        ]
+      },
+      "fastcopy": {
+        "mode": "Diff"
+      }
+    }
+  },
+  {
+    "_estimate_note": "Robocopy: крупные файлы / много файлов",
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "duration_sec": 300,
+    "family": "robocopy_builtin",
+    "label": "benign",
+    "name": "benign_robocopy_mirror_v7_r01",
+    "post_kill_wait_sec": 30,
+    "sample_id": "benign_robocopy_mirror_v7_r01",
+    "workload": {
+      "scenario": "robocopy_mirror",
+      "selection": {
+        "min_files": 1,
+        "max_files": 3,
+        "max_total_bytes": 734003200,
+        "max_file_bytes": 335544320,
+        "extensions": [
+          ".bin",
+          ".img",
+          ".vmdk",
+          ".dmp"
+        ]
+      }
+    }
+  },
+  {
+    "_estimate_note": "Robocopy: крупные файлы / много файлов",
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "duration_sec": 300,
+    "family": "robocopy_builtin",
+    "label": "benign",
+    "name": "benign_robocopy_mirror_v7_r02",
+    "post_kill_wait_sec": 30,
+    "sample_id": "benign_robocopy_mirror_v7_r02",
+    "workload": {
+      "scenario": "robocopy_mirror",
+      "selection": {
+        "min_files": 500,
+        "max_files": 800,
+        "max_total_bytes": 536870912,
+        "max_file_bytes": 8388608
+      }
+    }
+  },
+  {
+    "_estimate_note": "Robocopy: крупные файлы / много файлов",
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "duration_sec": 300,
+    "family": "robocopy_builtin",
+    "label": "benign",
+    "name": "benign_robocopy_mirror_v7_r03",
+    "post_kill_wait_sec": 30,
+    "sample_id": "benign_robocopy_mirror_v7_r03",
+    "workload": {
+      "scenario": "robocopy_mirror",
+      "selection": {
+        "min_files": 1,
+        "max_files": 3,
+        "max_total_bytes": 734003200,
+        "max_file_bytes": 335544320,
+        "extensions": [
+          ".bin",
+          ".img",
+          ".vmdk",
+          ".dmp"
+        ]
+      }
+    }
+  },
+  {
+    "_estimate_note": "Robocopy: крупные файлы / много файлов",
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "duration_sec": 300,
+    "family": "robocopy_builtin",
+    "label": "benign",
+    "name": "benign_robocopy_mirror_v7_r04",
+    "post_kill_wait_sec": 30,
+    "sample_id": "benign_robocopy_mirror_v7_r04",
+    "workload": {
+      "scenario": "robocopy_mirror",
+      "selection": {
+        "min_files": 500,
+        "max_files": 800,
+        "max_total_bytes": 536870912,
+        "max_file_bytes": 8388608
+      }
+    }
+  },
+  {
+    "_estimate_note": "Robocopy: крупные файлы / много файлов",
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "duration_sec": 300,
+    "family": "robocopy_builtin",
+    "label": "benign",
+    "name": "benign_robocopy_mirror_v7_r05",
+    "post_kill_wait_sec": 30,
+    "sample_id": "benign_robocopy_mirror_v7_r05",
+    "workload": {
+      "scenario": "robocopy_mirror",
+      "selection": {
+        "min_files": 1,
+        "max_files": 3,
+        "max_total_bytes": 734003200,
+        "max_file_bytes": 335544320,
+        "extensions": [
+          ".bin",
+          ".img",
+          ".vmdk",
+          ".dmp"
+        ]
+      }
+    }
+  },
+  {
+    "_estimate_note": "xcopy: крупные файлы / много файлов",
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "duration_sec": 300,
+    "family": "xcopy_builtin",
+    "label": "benign",
+    "name": "benign_xcopy_tree_v7_r01",
+    "post_kill_wait_sec": 30,
+    "sample_id": "benign_xcopy_tree_v7_r01",
+    "workload": {
+      "scenario": "xcopy_tree",
+      "selection": {
+        "min_files": 1,
+        "max_files": 3,
+        "max_total_bytes": 734003200,
+        "max_file_bytes": 335544320,
+        "extensions": [
+          ".bin",
+          ".img",
+          ".vmdk",
+          ".dmp"
+        ]
+      }
+    }
+  },
+  {
+    "_estimate_note": "xcopy: крупные файлы / много файлов",
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "duration_sec": 300,
+    "family": "xcopy_builtin",
+    "label": "benign",
+    "name": "benign_xcopy_tree_v7_r02",
+    "post_kill_wait_sec": 30,
+    "sample_id": "benign_xcopy_tree_v7_r02",
+    "workload": {
+      "scenario": "xcopy_tree",
+      "selection": {
+        "min_files": 500,
+        "max_files": 800,
+        "max_total_bytes": 536870912,
+        "max_file_bytes": 8388608
+      }
+    }
+  },
+  {
+    "_estimate_note": "xcopy: крупные файлы / много файлов",
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "duration_sec": 300,
+    "family": "xcopy_builtin",
+    "label": "benign",
+    "name": "benign_xcopy_tree_v7_r03",
+    "post_kill_wait_sec": 30,
+    "sample_id": "benign_xcopy_tree_v7_r03",
+    "workload": {
+      "scenario": "xcopy_tree",
+      "selection": {
+        "min_files": 1,
+        "max_files": 3,
+        "max_total_bytes": 734003200,
+        "max_file_bytes": 335544320,
+        "extensions": [
+          ".bin",
+          ".img",
+          ".vmdk",
+          ".dmp"
+        ]
+      }
+    }
+  },
+  {
+    "_estimate_note": "xcopy: крупные файлы / много файлов",
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "duration_sec": 300,
+    "family": "xcopy_builtin",
+    "label": "benign",
+    "name": "benign_xcopy_tree_v7_r04",
+    "post_kill_wait_sec": 30,
+    "sample_id": "benign_xcopy_tree_v7_r04",
+    "workload": {
+      "scenario": "xcopy_tree",
+      "selection": {
+        "min_files": 500,
+        "max_files": 800,
+        "max_total_bytes": 536870912,
+        "max_file_bytes": 8388608
+      }
+    }
+  },
+  {
+    "_estimate_note": "xcopy: крупные файлы / много файлов",
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "duration_sec": 300,
+    "family": "xcopy_builtin",
+    "label": "benign",
+    "name": "benign_xcopy_tree_v7_r05",
+    "post_kill_wait_sec": 30,
+    "sample_id": "benign_xcopy_tree_v7_r05",
+    "workload": {
+      "scenario": "xcopy_tree",
+      "selection": {
+        "min_files": 1,
+        "max_files": 3,
+        "max_total_bytes": 734003200,
+        "max_file_bytes": 335544320,
+        "extensions": [
+          ".bin",
+          ".img",
+          ".vmdk",
+          ".dmp"
+        ]
+      }
+    }
+  }
+]

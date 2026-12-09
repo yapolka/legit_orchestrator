@@ -1,0 +1,2348 @@
+[
+  {
+    "_estimate_note": "pdfcpu AES/RC4",
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "duration_sec": 300,
+    "family": "pdfcpu_pdf_encryption",
+    "label": "benign",
+    "name": "benign_pdfcpu_encrypt_v8_r01",
+    "post_kill_wait_sec": 30,
+    "sample_id": "benign_pdfcpu_encrypt_v8_r01",
+    "workload": {
+      "scenario": "pdfcpu_encrypt_pdfs",
+      "selection": {
+        "min_files": 3,
+        "max_files": 8,
+        "max_total_bytes": 268435456,
+        "max_file_bytes": 8388608,
+        "extensions": [
+          ".pdf"
+        ]
+      },
+      "pdfcpu": {
+        "mode": "aes",
+        "key": "256"
+      }
+    }
+  },
+  {
+    "_estimate_note": "pdfcpu AES/RC4",
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "duration_sec": 300,
+    "family": "pdfcpu_pdf_encryption",
+    "label": "benign",
+    "name": "benign_pdfcpu_encrypt_v8_r02",
+    "post_kill_wait_sec": 30,
+    "sample_id": "benign_pdfcpu_encrypt_v8_r02",
+    "workload": {
+      "scenario": "pdfcpu_encrypt_pdfs",
+      "selection": {
+        "min_files": 10,
+        "max_files": 40,
+        "max_total_bytes": 268435456,
+        "max_file_bytes": 8388608,
+        "extensions": [
+          ".pdf"
+        ]
+      },
+      "pdfcpu": {
+        "mode": "aes",
+        "key": "256"
+      }
+    }
+  },
+  {
+    "_estimate_note": "pdfcpu AES/RC4",
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "duration_sec": 300,
+    "family": "pdfcpu_pdf_encryption",
+    "label": "benign",
+    "name": "benign_pdfcpu_encrypt_v8_r03",
+    "post_kill_wait_sec": 30,
+    "sample_id": "benign_pdfcpu_encrypt_v8_r03",
+    "workload": {
+      "scenario": "pdfcpu_encrypt_pdfs",
+      "selection": {
+        "min_files": 10,
+        "max_files": 40,
+        "max_total_bytes": 268435456,
+        "max_file_bytes": 8388608,
+        "extensions": [
+          ".pdf"
+        ]
+      },
+      "pdfcpu": {
+        "mode": "aes",
+        "key": "128"
+      }
+    }
+  },
+  {
+    "_estimate_note": "pdfcpu AES/RC4",
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "duration_sec": 300,
+    "family": "pdfcpu_pdf_encryption",
+    "label": "benign",
+    "name": "benign_pdfcpu_encrypt_v8_r04",
+    "post_kill_wait_sec": 30,
+    "sample_id": "benign_pdfcpu_encrypt_v8_r04",
+    "workload": {
+      "scenario": "pdfcpu_encrypt_pdfs",
+      "selection": {
+        "min_files": 40,
+        "max_files": 80,
+        "max_total_bytes": 268435456,
+        "max_file_bytes": 8388608,
+        "extensions": [
+          ".pdf"
+        ]
+      },
+      "pdfcpu": {
+        "mode": "rc4",
+        "key": "128"
+      }
+    }
+  },
+  {
+    "_estimate_note": "pdfcpu AES/RC4",
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "duration_sec": 300,
+    "family": "pdfcpu_pdf_encryption",
+    "label": "benign",
+    "name": "benign_pdfcpu_encrypt_v8_r05",
+    "post_kill_wait_sec": 30,
+    "sample_id": "benign_pdfcpu_encrypt_v8_r05",
+    "workload": {
+      "scenario": "pdfcpu_encrypt_pdfs",
+      "selection": {
+        "min_files": 3,
+        "max_files": 8,
+        "max_total_bytes": 268435456,
+        "max_file_bytes": 8388608,
+        "extensions": [
+          ".pdf"
+        ]
+      },
+      "pdfcpu": {
+        "mode": "aes",
+        "key": "256"
+      }
+    }
+  },
+  {
+    "_estimate_note": "pdfcpu AES/RC4",
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "duration_sec": 300,
+    "family": "pdfcpu_pdf_encryption",
+    "label": "benign",
+    "name": "benign_pdfcpu_encrypt_v8_r06",
+    "post_kill_wait_sec": 30,
+    "sample_id": "benign_pdfcpu_encrypt_v8_r06",
+    "workload": {
+      "scenario": "pdfcpu_encrypt_pdfs",
+      "selection": {
+        "min_files": 10,
+        "max_files": 40,
+        "max_total_bytes": 268435456,
+        "max_file_bytes": 8388608,
+        "extensions": [
+          ".pdf"
+        ]
+      },
+      "pdfcpu": {
+        "mode": "aes",
+        "key": "256"
+      }
+    }
+  },
+  {
+    "_estimate_note": "pdfcpu AES/RC4",
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "duration_sec": 300,
+    "family": "pdfcpu_pdf_encryption",
+    "label": "benign",
+    "name": "benign_pdfcpu_encrypt_v8_r07",
+    "post_kill_wait_sec": 30,
+    "sample_id": "benign_pdfcpu_encrypt_v8_r07",
+    "workload": {
+      "scenario": "pdfcpu_encrypt_pdfs",
+      "selection": {
+        "min_files": 40,
+        "max_files": 80,
+        "max_total_bytes": 268435456,
+        "max_file_bytes": 8388608,
+        "extensions": [
+          ".pdf"
+        ]
+      },
+      "pdfcpu": {
+        "mode": "aes",
+        "key": "128"
+      }
+    }
+  },
+  {
+    "_estimate_note": "pdfcpu AES/RC4",
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "duration_sec": 300,
+    "family": "pdfcpu_pdf_encryption",
+    "label": "benign",
+    "name": "benign_pdfcpu_encrypt_v8_r08",
+    "post_kill_wait_sec": 30,
+    "sample_id": "benign_pdfcpu_encrypt_v8_r08",
+    "workload": {
+      "scenario": "pdfcpu_encrypt_pdfs",
+      "selection": {
+        "min_files": 10,
+        "max_files": 40,
+        "max_total_bytes": 268435456,
+        "max_file_bytes": 8388608,
+        "extensions": [
+          ".pdf"
+        ]
+      },
+      "pdfcpu": {
+        "mode": "rc4",
+        "key": "128"
+      }
+    }
+  },
+  {
+    "_estimate_note": "pdfcpu AES/RC4",
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "duration_sec": 300,
+    "family": "pdfcpu_pdf_encryption",
+    "label": "benign",
+    "name": "benign_pdfcpu_encrypt_v8_r09",
+    "post_kill_wait_sec": 30,
+    "sample_id": "benign_pdfcpu_encrypt_v8_r09",
+    "workload": {
+      "scenario": "pdfcpu_encrypt_pdfs",
+      "selection": {
+        "min_files": 3,
+        "max_files": 8,
+        "max_total_bytes": 268435456,
+        "max_file_bytes": 8388608,
+        "extensions": [
+          ".pdf"
+        ]
+      },
+      "pdfcpu": {
+        "mode": "aes",
+        "key": "256"
+      }
+    }
+  },
+  {
+    "_estimate_note": "pdfcpu AES/RC4",
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "duration_sec": 300,
+    "family": "pdfcpu_pdf_encryption",
+    "label": "benign",
+    "name": "benign_pdfcpu_encrypt_v8_r10",
+    "post_kill_wait_sec": 30,
+    "sample_id": "benign_pdfcpu_encrypt_v8_r10",
+    "workload": {
+      "scenario": "pdfcpu_encrypt_pdfs",
+      "selection": {
+        "min_files": 10,
+        "max_files": 40,
+        "max_total_bytes": 268435456,
+        "max_file_bytes": 8388608,
+        "extensions": [
+          ".pdf"
+        ]
+      },
+      "pdfcpu": {
+        "mode": "aes",
+        "key": "256"
+      }
+    }
+  },
+  {
+    "_estimate_note": "pdfcpu AES/RC4",
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "duration_sec": 300,
+    "family": "pdfcpu_pdf_encryption",
+    "label": "benign",
+    "name": "benign_pdfcpu_encrypt_v8_r11",
+    "post_kill_wait_sec": 30,
+    "sample_id": "benign_pdfcpu_encrypt_v8_r11",
+    "workload": {
+      "scenario": "pdfcpu_encrypt_pdfs",
+      "selection": {
+        "min_files": 10,
+        "max_files": 40,
+        "max_total_bytes": 268435456,
+        "max_file_bytes": 8388608,
+        "extensions": [
+          ".pdf"
+        ]
+      },
+      "pdfcpu": {
+        "mode": "aes",
+        "key": "128"
+      }
+    }
+  },
+  {
+    "_estimate_note": "pdfcpu AES/RC4",
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "duration_sec": 300,
+    "family": "pdfcpu_pdf_encryption",
+    "label": "benign",
+    "name": "benign_pdfcpu_encrypt_v8_r12",
+    "post_kill_wait_sec": 30,
+    "sample_id": "benign_pdfcpu_encrypt_v8_r12",
+    "workload": {
+      "scenario": "pdfcpu_encrypt_pdfs",
+      "selection": {
+        "min_files": 40,
+        "max_files": 80,
+        "max_total_bytes": 268435456,
+        "max_file_bytes": 8388608,
+        "extensions": [
+          ".pdf"
+        ]
+      },
+      "pdfcpu": {
+        "mode": "rc4",
+        "key": "128"
+      }
+    }
+  },
+  {
+    "_estimate_note": "pdfcpu AES/RC4",
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "duration_sec": 300,
+    "family": "pdfcpu_pdf_encryption",
+    "label": "benign",
+    "name": "benign_pdfcpu_encrypt_v8_r13",
+    "post_kill_wait_sec": 30,
+    "sample_id": "benign_pdfcpu_encrypt_v8_r13",
+    "workload": {
+      "scenario": "pdfcpu_encrypt_pdfs",
+      "selection": {
+        "min_files": 3,
+        "max_files": 8,
+        "max_total_bytes": 268435456,
+        "max_file_bytes": 8388608,
+        "extensions": [
+          ".pdf"
+        ]
+      },
+      "pdfcpu": {
+        "mode": "aes",
+        "key": "256"
+      }
+    }
+  },
+  {
+    "_estimate_note": "pdfcpu AES/RC4",
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "duration_sec": 300,
+    "family": "pdfcpu_pdf_encryption",
+    "label": "benign",
+    "name": "benign_pdfcpu_encrypt_v8_r14",
+    "post_kill_wait_sec": 30,
+    "sample_id": "benign_pdfcpu_encrypt_v8_r14",
+    "workload": {
+      "scenario": "pdfcpu_encrypt_pdfs",
+      "selection": {
+        "min_files": 10,
+        "max_files": 40,
+        "max_total_bytes": 268435456,
+        "max_file_bytes": 8388608,
+        "extensions": [
+          ".pdf"
+        ]
+      },
+      "pdfcpu": {
+        "mode": "aes",
+        "key": "256"
+      }
+    }
+  },
+  {
+    "_estimate_note": "pdfcpu AES/RC4",
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "duration_sec": 300,
+    "family": "pdfcpu_pdf_encryption",
+    "label": "benign",
+    "name": "benign_pdfcpu_encrypt_v8_r15",
+    "post_kill_wait_sec": 30,
+    "sample_id": "benign_pdfcpu_encrypt_v8_r15",
+    "workload": {
+      "scenario": "pdfcpu_encrypt_pdfs",
+      "selection": {
+        "min_files": 40,
+        "max_files": 80,
+        "max_total_bytes": 268435456,
+        "max_file_bytes": 8388608,
+        "extensions": [
+          ".pdf"
+        ]
+      },
+      "pdfcpu": {
+        "mode": "aes",
+        "key": "128"
+      }
+    }
+  },
+  {
+    "_estimate_note": "pdfcpu AES/RC4",
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "duration_sec": 300,
+    "family": "pdfcpu_pdf_encryption",
+    "label": "benign",
+    "name": "benign_pdfcpu_encrypt_v8_r16",
+    "post_kill_wait_sec": 30,
+    "sample_id": "benign_pdfcpu_encrypt_v8_r16",
+    "workload": {
+      "scenario": "pdfcpu_encrypt_pdfs",
+      "selection": {
+        "min_files": 10,
+        "max_files": 40,
+        "max_total_bytes": 268435456,
+        "max_file_bytes": 8388608,
+        "extensions": [
+          ".pdf"
+        ]
+      },
+      "pdfcpu": {
+        "mode": "rc4",
+        "key": "128"
+      }
+    }
+  },
+  {
+    "_estimate_note": "pdfcpu AES/RC4",
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "duration_sec": 300,
+    "family": "pdfcpu_pdf_encryption",
+    "label": "benign",
+    "name": "benign_pdfcpu_encrypt_v8_r17",
+    "post_kill_wait_sec": 30,
+    "sample_id": "benign_pdfcpu_encrypt_v8_r17",
+    "workload": {
+      "scenario": "pdfcpu_encrypt_pdfs",
+      "selection": {
+        "min_files": 3,
+        "max_files": 8,
+        "max_total_bytes": 268435456,
+        "max_file_bytes": 8388608,
+        "extensions": [
+          ".pdf"
+        ]
+      },
+      "pdfcpu": {
+        "mode": "aes",
+        "key": "256"
+      }
+    }
+  },
+  {
+    "_estimate_note": "pdfcpu AES/RC4",
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "duration_sec": 300,
+    "family": "pdfcpu_pdf_encryption",
+    "label": "benign",
+    "name": "benign_pdfcpu_encrypt_v8_r18",
+    "post_kill_wait_sec": 30,
+    "sample_id": "benign_pdfcpu_encrypt_v8_r18",
+    "workload": {
+      "scenario": "pdfcpu_encrypt_pdfs",
+      "selection": {
+        "min_files": 10,
+        "max_files": 40,
+        "max_total_bytes": 268435456,
+        "max_file_bytes": 8388608,
+        "extensions": [
+          ".pdf"
+        ]
+      },
+      "pdfcpu": {
+        "mode": "aes",
+        "key": "256"
+      }
+    }
+  },
+  {
+    "_estimate_note": "pdfcpu AES/RC4",
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "duration_sec": 300,
+    "family": "pdfcpu_pdf_encryption",
+    "label": "benign",
+    "name": "benign_pdfcpu_encrypt_v8_r19",
+    "post_kill_wait_sec": 30,
+    "sample_id": "benign_pdfcpu_encrypt_v8_r19",
+    "workload": {
+      "scenario": "pdfcpu_encrypt_pdfs",
+      "selection": {
+        "min_files": 10,
+        "max_files": 40,
+        "max_total_bytes": 268435456,
+        "max_file_bytes": 8388608,
+        "extensions": [
+          ".pdf"
+        ]
+      },
+      "pdfcpu": {
+        "mode": "aes",
+        "key": "128"
+      }
+    }
+  },
+  {
+    "_estimate_note": "pdfcpu AES/RC4",
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "duration_sec": 300,
+    "family": "pdfcpu_pdf_encryption",
+    "label": "benign",
+    "name": "benign_pdfcpu_encrypt_v8_r20",
+    "post_kill_wait_sec": 30,
+    "sample_id": "benign_pdfcpu_encrypt_v8_r20",
+    "workload": {
+      "scenario": "pdfcpu_encrypt_pdfs",
+      "selection": {
+        "min_files": 40,
+        "max_files": 80,
+        "max_total_bytes": 268435456,
+        "max_file_bytes": 8388608,
+        "extensions": [
+          ".pdf"
+        ]
+      },
+      "pdfcpu": {
+        "mode": "rc4",
+        "key": "128"
+      }
+    }
+  },
+  {
+    "_estimate_note": "pdfcpu AES/RC4",
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "duration_sec": 300,
+    "family": "pdfcpu_pdf_encryption",
+    "label": "benign",
+    "name": "benign_pdfcpu_encrypt_v8_r21",
+    "post_kill_wait_sec": 30,
+    "sample_id": "benign_pdfcpu_encrypt_v8_r21",
+    "workload": {
+      "scenario": "pdfcpu_encrypt_pdfs",
+      "selection": {
+        "min_files": 3,
+        "max_files": 8,
+        "max_total_bytes": 268435456,
+        "max_file_bytes": 8388608,
+        "extensions": [
+          ".pdf"
+        ]
+      },
+      "pdfcpu": {
+        "mode": "aes",
+        "key": "256"
+      }
+    }
+  },
+  {
+    "_estimate_note": "pdfcpu AES/RC4",
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "duration_sec": 300,
+    "family": "pdfcpu_pdf_encryption",
+    "label": "benign",
+    "name": "benign_pdfcpu_encrypt_v8_r22",
+    "post_kill_wait_sec": 30,
+    "sample_id": "benign_pdfcpu_encrypt_v8_r22",
+    "workload": {
+      "scenario": "pdfcpu_encrypt_pdfs",
+      "selection": {
+        "min_files": 10,
+        "max_files": 40,
+        "max_total_bytes": 268435456,
+        "max_file_bytes": 8388608,
+        "extensions": [
+          ".pdf"
+        ]
+      },
+      "pdfcpu": {
+        "mode": "aes",
+        "key": "256"
+      }
+    }
+  },
+  {
+    "_estimate_note": "pdfcpu AES/RC4",
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "duration_sec": 300,
+    "family": "pdfcpu_pdf_encryption",
+    "label": "benign",
+    "name": "benign_pdfcpu_encrypt_v8_r23",
+    "post_kill_wait_sec": 30,
+    "sample_id": "benign_pdfcpu_encrypt_v8_r23",
+    "workload": {
+      "scenario": "pdfcpu_encrypt_pdfs",
+      "selection": {
+        "min_files": 40,
+        "max_files": 80,
+        "max_total_bytes": 268435456,
+        "max_file_bytes": 8388608,
+        "extensions": [
+          ".pdf"
+        ]
+      },
+      "pdfcpu": {
+        "mode": "aes",
+        "key": "128"
+      }
+    }
+  },
+  {
+    "_estimate_note": "pdfcpu AES/RC4",
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "duration_sec": 300,
+    "family": "pdfcpu_pdf_encryption",
+    "label": "benign",
+    "name": "benign_pdfcpu_encrypt_v8_r24",
+    "post_kill_wait_sec": 30,
+    "sample_id": "benign_pdfcpu_encrypt_v8_r24",
+    "workload": {
+      "scenario": "pdfcpu_encrypt_pdfs",
+      "selection": {
+        "min_files": 10,
+        "max_files": 40,
+        "max_total_bytes": 268435456,
+        "max_file_bytes": 8388608,
+        "extensions": [
+          ".pdf"
+        ]
+      },
+      "pdfcpu": {
+        "mode": "rc4",
+        "key": "128"
+      }
+    }
+  },
+  {
+    "_estimate_note": "Ghostscript encrypt",
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "duration_sec": 300,
+    "family": "ghostscript_pdf_encryption",
+    "label": "benign",
+    "name": "benign_gs_pdf_encrypt_v8_r01",
+    "post_kill_wait_sec": 30,
+    "sample_id": "benign_gs_pdf_encrypt_v8_r01",
+    "workload": {
+      "scenario": "ghostscript_pdf_inplace",
+      "selection": {
+        "min_files": 3,
+        "max_files": 6,
+        "max_total_bytes": 268435456,
+        "max_file_bytes": 8388608,
+        "extensions": [
+          ".pdf"
+        ]
+      },
+      "ghostscript": {
+        "action": "encrypt",
+        "key_length": "128"
+      }
+    }
+  },
+  {
+    "_estimate_note": "Ghostscript encrypt",
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "duration_sec": 300,
+    "family": "ghostscript_pdf_encryption",
+    "label": "benign",
+    "name": "benign_gs_pdf_encrypt_v8_r02",
+    "post_kill_wait_sec": 30,
+    "sample_id": "benign_gs_pdf_encrypt_v8_r02",
+    "workload": {
+      "scenario": "ghostscript_pdf_inplace",
+      "selection": {
+        "min_files": 8,
+        "max_files": 20,
+        "max_total_bytes": 268435456,
+        "max_file_bytes": 8388608,
+        "extensions": [
+          ".pdf"
+        ]
+      },
+      "ghostscript": {
+        "action": "encrypt",
+        "key_length": "128"
+      }
+    }
+  },
+  {
+    "_estimate_note": "Ghostscript encrypt",
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "duration_sec": 300,
+    "family": "ghostscript_pdf_encryption",
+    "label": "benign",
+    "name": "benign_gs_pdf_encrypt_v8_r03",
+    "post_kill_wait_sec": 30,
+    "sample_id": "benign_gs_pdf_encrypt_v8_r03",
+    "workload": {
+      "scenario": "ghostscript_pdf_inplace",
+      "selection": {
+        "min_files": 8,
+        "max_files": 20,
+        "max_total_bytes": 268435456,
+        "max_file_bytes": 8388608,
+        "extensions": [
+          ".pdf"
+        ]
+      },
+      "ghostscript": {
+        "action": "encrypt",
+        "key_length": "40"
+      }
+    }
+  },
+  {
+    "_estimate_note": "Ghostscript encrypt",
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "duration_sec": 300,
+    "family": "ghostscript_pdf_encryption",
+    "label": "benign",
+    "name": "benign_gs_pdf_encrypt_v8_r04",
+    "post_kill_wait_sec": 30,
+    "sample_id": "benign_gs_pdf_encrypt_v8_r04",
+    "workload": {
+      "scenario": "ghostscript_pdf_inplace",
+      "selection": {
+        "min_files": 20,
+        "max_files": 35,
+        "max_total_bytes": 268435456,
+        "max_file_bytes": 8388608,
+        "extensions": [
+          ".pdf"
+        ]
+      },
+      "ghostscript": {
+        "action": "encrypt",
+        "key_length": "128"
+      }
+    }
+  },
+  {
+    "_estimate_note": "Ghostscript encrypt",
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "duration_sec": 300,
+    "family": "ghostscript_pdf_encryption",
+    "label": "benign",
+    "name": "benign_gs_pdf_encrypt_v8_r05",
+    "post_kill_wait_sec": 30,
+    "sample_id": "benign_gs_pdf_encrypt_v8_r05",
+    "workload": {
+      "scenario": "ghostscript_pdf_inplace",
+      "selection": {
+        "min_files": 3,
+        "max_files": 6,
+        "max_total_bytes": 268435456,
+        "max_file_bytes": 8388608,
+        "extensions": [
+          ".pdf"
+        ]
+      },
+      "ghostscript": {
+        "action": "encrypt",
+        "key_length": "128"
+      }
+    }
+  },
+  {
+    "_estimate_note": "Ghostscript encrypt",
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "duration_sec": 300,
+    "family": "ghostscript_pdf_encryption",
+    "label": "benign",
+    "name": "benign_gs_pdf_encrypt_v8_r06",
+    "post_kill_wait_sec": 30,
+    "sample_id": "benign_gs_pdf_encrypt_v8_r06",
+    "workload": {
+      "scenario": "ghostscript_pdf_inplace",
+      "selection": {
+        "min_files": 8,
+        "max_files": 20,
+        "max_total_bytes": 268435456,
+        "max_file_bytes": 8388608,
+        "extensions": [
+          ".pdf"
+        ]
+      },
+      "ghostscript": {
+        "action": "encrypt",
+        "key_length": "40"
+      }
+    }
+  },
+  {
+    "_estimate_note": "Ghostscript encrypt",
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "duration_sec": 300,
+    "family": "ghostscript_pdf_encryption",
+    "label": "benign",
+    "name": "benign_gs_pdf_encrypt_v8_r07",
+    "post_kill_wait_sec": 30,
+    "sample_id": "benign_gs_pdf_encrypt_v8_r07",
+    "workload": {
+      "scenario": "ghostscript_pdf_inplace",
+      "selection": {
+        "min_files": 20,
+        "max_files": 35,
+        "max_total_bytes": 268435456,
+        "max_file_bytes": 8388608,
+        "extensions": [
+          ".pdf"
+        ]
+      },
+      "ghostscript": {
+        "action": "encrypt",
+        "key_length": "128"
+      }
+    }
+  },
+  {
+    "_estimate_note": "Ghostscript encrypt",
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "duration_sec": 300,
+    "family": "ghostscript_pdf_encryption",
+    "label": "benign",
+    "name": "benign_gs_pdf_encrypt_v8_r08",
+    "post_kill_wait_sec": 30,
+    "sample_id": "benign_gs_pdf_encrypt_v8_r08",
+    "workload": {
+      "scenario": "ghostscript_pdf_inplace",
+      "selection": {
+        "min_files": 8,
+        "max_files": 20,
+        "max_total_bytes": 268435456,
+        "max_file_bytes": 8388608,
+        "extensions": [
+          ".pdf"
+        ]
+      },
+      "ghostscript": {
+        "action": "encrypt",
+        "key_length": "128"
+      }
+    }
+  },
+  {
+    "_estimate_note": "Ghostscript encrypt",
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "duration_sec": 300,
+    "family": "ghostscript_pdf_encryption",
+    "label": "benign",
+    "name": "benign_gs_pdf_encrypt_v8_r09",
+    "post_kill_wait_sec": 30,
+    "sample_id": "benign_gs_pdf_encrypt_v8_r09",
+    "workload": {
+      "scenario": "ghostscript_pdf_inplace",
+      "selection": {
+        "min_files": 3,
+        "max_files": 6,
+        "max_total_bytes": 268435456,
+        "max_file_bytes": 8388608,
+        "extensions": [
+          ".pdf"
+        ]
+      },
+      "ghostscript": {
+        "action": "encrypt",
+        "key_length": "40"
+      }
+    }
+  },
+  {
+    "_estimate_note": "Ghostscript encrypt",
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "duration_sec": 300,
+    "family": "ghostscript_pdf_encryption",
+    "label": "benign",
+    "name": "benign_gs_pdf_encrypt_v8_r10",
+    "post_kill_wait_sec": 30,
+    "sample_id": "benign_gs_pdf_encrypt_v8_r10",
+    "workload": {
+      "scenario": "ghostscript_pdf_inplace",
+      "selection": {
+        "min_files": 8,
+        "max_files": 20,
+        "max_total_bytes": 268435456,
+        "max_file_bytes": 8388608,
+        "extensions": [
+          ".pdf"
+        ]
+      },
+      "ghostscript": {
+        "action": "encrypt",
+        "key_length": "128"
+      }
+    }
+  },
+  {
+    "_estimate_note": "Ghostscript encrypt",
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "duration_sec": 300,
+    "family": "ghostscript_pdf_encryption",
+    "label": "benign",
+    "name": "benign_gs_pdf_encrypt_v8_r11",
+    "post_kill_wait_sec": 30,
+    "sample_id": "benign_gs_pdf_encrypt_v8_r11",
+    "workload": {
+      "scenario": "ghostscript_pdf_inplace",
+      "selection": {
+        "min_files": 8,
+        "max_files": 20,
+        "max_total_bytes": 268435456,
+        "max_file_bytes": 8388608,
+        "extensions": [
+          ".pdf"
+        ]
+      },
+      "ghostscript": {
+        "action": "encrypt",
+        "key_length": "128"
+      }
+    }
+  },
+  {
+    "_estimate_note": "Ghostscript encrypt",
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "duration_sec": 300,
+    "family": "ghostscript_pdf_encryption",
+    "label": "benign",
+    "name": "benign_gs_pdf_encrypt_v8_r12",
+    "post_kill_wait_sec": 30,
+    "sample_id": "benign_gs_pdf_encrypt_v8_r12",
+    "workload": {
+      "scenario": "ghostscript_pdf_inplace",
+      "selection": {
+        "min_files": 20,
+        "max_files": 35,
+        "max_total_bytes": 268435456,
+        "max_file_bytes": 8388608,
+        "extensions": [
+          ".pdf"
+        ]
+      },
+      "ghostscript": {
+        "action": "encrypt",
+        "key_length": "40"
+      }
+    }
+  },
+  {
+    "_estimate_note": "Ghostscript encrypt",
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "duration_sec": 300,
+    "family": "ghostscript_pdf_encryption",
+    "label": "benign",
+    "name": "benign_gs_pdf_encrypt_v8_r13",
+    "post_kill_wait_sec": 30,
+    "sample_id": "benign_gs_pdf_encrypt_v8_r13",
+    "workload": {
+      "scenario": "ghostscript_pdf_inplace",
+      "selection": {
+        "min_files": 3,
+        "max_files": 6,
+        "max_total_bytes": 268435456,
+        "max_file_bytes": 8388608,
+        "extensions": [
+          ".pdf"
+        ]
+      },
+      "ghostscript": {
+        "action": "encrypt",
+        "key_length": "128"
+      }
+    }
+  },
+  {
+    "_estimate_note": "Ghostscript encrypt",
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "duration_sec": 300,
+    "family": "ghostscript_pdf_encryption",
+    "label": "benign",
+    "name": "benign_gs_pdf_encrypt_v8_r14",
+    "post_kill_wait_sec": 30,
+    "sample_id": "benign_gs_pdf_encrypt_v8_r14",
+    "workload": {
+      "scenario": "ghostscript_pdf_inplace",
+      "selection": {
+        "min_files": 8,
+        "max_files": 20,
+        "max_total_bytes": 268435456,
+        "max_file_bytes": 8388608,
+        "extensions": [
+          ".pdf"
+        ]
+      },
+      "ghostscript": {
+        "action": "encrypt",
+        "key_length": "128"
+      }
+    }
+  },
+  {
+    "_estimate_note": "Ghostscript encrypt",
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "duration_sec": 300,
+    "family": "ghostscript_pdf_encryption",
+    "label": "benign",
+    "name": "benign_gs_pdf_encrypt_v8_r15",
+    "post_kill_wait_sec": 30,
+    "sample_id": "benign_gs_pdf_encrypt_v8_r15",
+    "workload": {
+      "scenario": "ghostscript_pdf_inplace",
+      "selection": {
+        "min_files": 20,
+        "max_files": 35,
+        "max_total_bytes": 268435456,
+        "max_file_bytes": 8388608,
+        "extensions": [
+          ".pdf"
+        ]
+      },
+      "ghostscript": {
+        "action": "encrypt",
+        "key_length": "40"
+      }
+    }
+  },
+  {
+    "_estimate_note": "Ghostscript encrypt",
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "duration_sec": 300,
+    "family": "ghostscript_pdf_encryption",
+    "label": "benign",
+    "name": "benign_gs_pdf_encrypt_v8_r16",
+    "post_kill_wait_sec": 30,
+    "sample_id": "benign_gs_pdf_encrypt_v8_r16",
+    "workload": {
+      "scenario": "ghostscript_pdf_inplace",
+      "selection": {
+        "min_files": 8,
+        "max_files": 20,
+        "max_total_bytes": 268435456,
+        "max_file_bytes": 8388608,
+        "extensions": [
+          ".pdf"
+        ]
+      },
+      "ghostscript": {
+        "action": "encrypt",
+        "key_length": "128"
+      }
+    }
+  },
+  {
+    "_estimate_note": "Ghostscript optimize (не шифрует)",
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "duration_sec": 300,
+    "family": "ghostscript_pdf_rewrite",
+    "label": "benign",
+    "name": "benign_gs_pdf_optimize_v8_r01",
+    "post_kill_wait_sec": 30,
+    "sample_id": "benign_gs_pdf_optimize_v8_r01",
+    "workload": {
+      "scenario": "ghostscript_pdf_inplace",
+      "selection": {
+        "min_files": 3,
+        "max_files": 6,
+        "max_total_bytes": 268435456,
+        "max_file_bytes": 8388608,
+        "extensions": [
+          ".pdf"
+        ]
+      },
+      "ghostscript": {
+        "action": "optimize",
+        "preset": "ebook"
+      }
+    }
+  },
+  {
+    "_estimate_note": "Ghostscript optimize (не шифрует)",
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "duration_sec": 300,
+    "family": "ghostscript_pdf_rewrite",
+    "label": "benign",
+    "name": "benign_gs_pdf_optimize_v8_r02",
+    "post_kill_wait_sec": 30,
+    "sample_id": "benign_gs_pdf_optimize_v8_r02",
+    "workload": {
+      "scenario": "ghostscript_pdf_inplace",
+      "selection": {
+        "min_files": 8,
+        "max_files": 20,
+        "max_total_bytes": 268435456,
+        "max_file_bytes": 8388608,
+        "extensions": [
+          ".pdf"
+        ]
+      },
+      "ghostscript": {
+        "action": "optimize",
+        "preset": "screen"
+      }
+    }
+  },
+  {
+    "_estimate_note": "Ghostscript optimize (не шифрует)",
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "duration_sec": 300,
+    "family": "ghostscript_pdf_rewrite",
+    "label": "benign",
+    "name": "benign_gs_pdf_optimize_v8_r03",
+    "post_kill_wait_sec": 30,
+    "sample_id": "benign_gs_pdf_optimize_v8_r03",
+    "workload": {
+      "scenario": "ghostscript_pdf_inplace",
+      "selection": {
+        "min_files": 3,
+        "max_files": 6,
+        "max_total_bytes": 268435456,
+        "max_file_bytes": 8388608,
+        "extensions": [
+          ".pdf"
+        ]
+      },
+      "ghostscript": {
+        "action": "optimize",
+        "preset": "printer"
+      }
+    }
+  },
+  {
+    "_estimate_note": "Ghostscript optimize (не шифрует)",
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "duration_sec": 300,
+    "family": "ghostscript_pdf_rewrite",
+    "label": "benign",
+    "name": "benign_gs_pdf_optimize_v8_r04",
+    "post_kill_wait_sec": 30,
+    "sample_id": "benign_gs_pdf_optimize_v8_r04",
+    "workload": {
+      "scenario": "ghostscript_pdf_inplace",
+      "selection": {
+        "min_files": 8,
+        "max_files": 20,
+        "max_total_bytes": 268435456,
+        "max_file_bytes": 8388608,
+        "extensions": [
+          ".pdf"
+        ]
+      },
+      "ghostscript": {
+        "action": "optimize",
+        "preset": "ebook"
+      }
+    }
+  },
+  {
+    "_estimate_note": "Exiv2 set",
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "duration_sec": 300,
+    "family": "exiv2_metadata",
+    "label": "benign",
+    "name": "benign_exiv2_set_v8_r01",
+    "post_kill_wait_sec": 30,
+    "sample_id": "benign_exiv2_set_v8_r01",
+    "workload": {
+      "scenario": "exiv2_modify_inplace",
+      "selection": {
+        "min_files": 3,
+        "max_files": 8,
+        "max_total_bytes": 268435456,
+        "max_file_bytes": 8388608,
+        "extensions": [
+          ".jpg",
+          ".png"
+        ]
+      },
+      "exiv2": {
+        "action": "set"
+      }
+    }
+  },
+  {
+    "_estimate_note": "Exiv2 set",
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "duration_sec": 300,
+    "family": "exiv2_metadata",
+    "label": "benign",
+    "name": "benign_exiv2_set_v8_r02",
+    "post_kill_wait_sec": 30,
+    "sample_id": "benign_exiv2_set_v8_r02",
+    "workload": {
+      "scenario": "exiv2_modify_inplace",
+      "selection": {
+        "min_files": 10,
+        "max_files": 40,
+        "max_total_bytes": 268435456,
+        "max_file_bytes": 8388608,
+        "extensions": [
+          ".jpg",
+          ".png"
+        ]
+      },
+      "exiv2": {
+        "action": "set"
+      }
+    }
+  },
+  {
+    "_estimate_note": "Exiv2 set",
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "duration_sec": 300,
+    "family": "exiv2_metadata",
+    "label": "benign",
+    "name": "benign_exiv2_set_v8_r03",
+    "post_kill_wait_sec": 30,
+    "sample_id": "benign_exiv2_set_v8_r03",
+    "workload": {
+      "scenario": "exiv2_modify_inplace",
+      "selection": {
+        "min_files": 40,
+        "max_files": 100,
+        "max_total_bytes": 268435456,
+        "max_file_bytes": 8388608,
+        "extensions": [
+          ".jpg",
+          ".png"
+        ]
+      },
+      "exiv2": {
+        "action": "set"
+      }
+    }
+  },
+  {
+    "_estimate_note": "Exiv2 set",
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "duration_sec": 300,
+    "family": "exiv2_metadata",
+    "label": "benign",
+    "name": "benign_exiv2_set_v8_r04",
+    "post_kill_wait_sec": 30,
+    "sample_id": "benign_exiv2_set_v8_r04",
+    "workload": {
+      "scenario": "exiv2_modify_inplace",
+      "selection": {
+        "min_files": 10,
+        "max_files": 40,
+        "max_total_bytes": 268435456,
+        "max_file_bytes": 8388608,
+        "extensions": [
+          ".jpg",
+          ".png"
+        ]
+      },
+      "exiv2": {
+        "action": "set"
+      }
+    }
+  },
+  {
+    "_estimate_note": "Exiv2 set",
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "duration_sec": 300,
+    "family": "exiv2_metadata",
+    "label": "benign",
+    "name": "benign_exiv2_set_v8_r05",
+    "post_kill_wait_sec": 30,
+    "sample_id": "benign_exiv2_set_v8_r05",
+    "workload": {
+      "scenario": "exiv2_modify_inplace",
+      "selection": {
+        "min_files": 3,
+        "max_files": 8,
+        "max_total_bytes": 268435456,
+        "max_file_bytes": 8388608,
+        "extensions": [
+          ".jpg",
+          ".png"
+        ]
+      },
+      "exiv2": {
+        "action": "set"
+      }
+    }
+  },
+  {
+    "_estimate_note": "Exiv2 set",
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "duration_sec": 300,
+    "family": "exiv2_metadata",
+    "label": "benign",
+    "name": "benign_exiv2_set_v8_r06",
+    "post_kill_wait_sec": 30,
+    "sample_id": "benign_exiv2_set_v8_r06",
+    "workload": {
+      "scenario": "exiv2_modify_inplace",
+      "selection": {
+        "min_files": 10,
+        "max_files": 40,
+        "max_total_bytes": 268435456,
+        "max_file_bytes": 8388608,
+        "extensions": [
+          ".jpg",
+          ".png"
+        ]
+      },
+      "exiv2": {
+        "action": "set"
+      }
+    }
+  },
+  {
+    "_estimate_note": "Exiv2 set",
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "duration_sec": 300,
+    "family": "exiv2_metadata",
+    "label": "benign",
+    "name": "benign_exiv2_set_v8_r07",
+    "post_kill_wait_sec": 30,
+    "sample_id": "benign_exiv2_set_v8_r07",
+    "workload": {
+      "scenario": "exiv2_modify_inplace",
+      "selection": {
+        "min_files": 40,
+        "max_files": 100,
+        "max_total_bytes": 268435456,
+        "max_file_bytes": 8388608,
+        "extensions": [
+          ".jpg",
+          ".png"
+        ]
+      },
+      "exiv2": {
+        "action": "set"
+      }
+    }
+  },
+  {
+    "_estimate_note": "Exiv2 set",
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "duration_sec": 300,
+    "family": "exiv2_metadata",
+    "label": "benign",
+    "name": "benign_exiv2_set_v8_r08",
+    "post_kill_wait_sec": 30,
+    "sample_id": "benign_exiv2_set_v8_r08",
+    "workload": {
+      "scenario": "exiv2_modify_inplace",
+      "selection": {
+        "min_files": 10,
+        "max_files": 40,
+        "max_total_bytes": 268435456,
+        "max_file_bytes": 8388608,
+        "extensions": [
+          ".jpg",
+          ".png"
+        ]
+      },
+      "exiv2": {
+        "action": "set"
+      }
+    }
+  },
+  {
+    "_estimate_note": "Exiv2 set",
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "duration_sec": 300,
+    "family": "exiv2_metadata",
+    "label": "benign",
+    "name": "benign_exiv2_set_v8_r09",
+    "post_kill_wait_sec": 30,
+    "sample_id": "benign_exiv2_set_v8_r09",
+    "workload": {
+      "scenario": "exiv2_modify_inplace",
+      "selection": {
+        "min_files": 3,
+        "max_files": 8,
+        "max_total_bytes": 268435456,
+        "max_file_bytes": 8388608,
+        "extensions": [
+          ".jpg",
+          ".png"
+        ]
+      },
+      "exiv2": {
+        "action": "set"
+      }
+    }
+  },
+  {
+    "_estimate_note": "Exiv2 set",
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "duration_sec": 300,
+    "family": "exiv2_metadata",
+    "label": "benign",
+    "name": "benign_exiv2_set_v8_r10",
+    "post_kill_wait_sec": 30,
+    "sample_id": "benign_exiv2_set_v8_r10",
+    "workload": {
+      "scenario": "exiv2_modify_inplace",
+      "selection": {
+        "min_files": 10,
+        "max_files": 40,
+        "max_total_bytes": 268435456,
+        "max_file_bytes": 8388608,
+        "extensions": [
+          ".jpg",
+          ".png"
+        ]
+      },
+      "exiv2": {
+        "action": "set"
+      }
+    }
+  },
+  {
+    "_estimate_note": "Exiv2 set",
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "duration_sec": 300,
+    "family": "exiv2_metadata",
+    "label": "benign",
+    "name": "benign_exiv2_set_v8_r11",
+    "post_kill_wait_sec": 30,
+    "sample_id": "benign_exiv2_set_v8_r11",
+    "workload": {
+      "scenario": "exiv2_modify_inplace",
+      "selection": {
+        "min_files": 40,
+        "max_files": 100,
+        "max_total_bytes": 268435456,
+        "max_file_bytes": 8388608,
+        "extensions": [
+          ".jpg",
+          ".png"
+        ]
+      },
+      "exiv2": {
+        "action": "set"
+      }
+    }
+  },
+  {
+    "_estimate_note": "Exiv2 set",
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "duration_sec": 300,
+    "family": "exiv2_metadata",
+    "label": "benign",
+    "name": "benign_exiv2_set_v8_r12",
+    "post_kill_wait_sec": 30,
+    "sample_id": "benign_exiv2_set_v8_r12",
+    "workload": {
+      "scenario": "exiv2_modify_inplace",
+      "selection": {
+        "min_files": 10,
+        "max_files": 40,
+        "max_total_bytes": 268435456,
+        "max_file_bytes": 8388608,
+        "extensions": [
+          ".jpg",
+          ".png"
+        ]
+      },
+      "exiv2": {
+        "action": "set"
+      }
+    }
+  },
+  {
+    "_estimate_note": "Exiv2 rm",
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "duration_sec": 300,
+    "family": "exiv2_metadata",
+    "label": "benign",
+    "name": "benign_exiv2_strip_v8_r01",
+    "post_kill_wait_sec": 30,
+    "sample_id": "benign_exiv2_strip_v8_r01",
+    "workload": {
+      "scenario": "exiv2_modify_inplace",
+      "selection": {
+        "min_files": 10,
+        "max_files": 40,
+        "max_total_bytes": 268435456,
+        "max_file_bytes": 8388608,
+        "extensions": [
+          ".jpg",
+          ".png"
+        ]
+      },
+      "exiv2": {
+        "action": "strip"
+      }
+    }
+  },
+  {
+    "_estimate_note": "Exiv2 rm",
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "duration_sec": 300,
+    "family": "exiv2_metadata",
+    "label": "benign",
+    "name": "benign_exiv2_strip_v8_r02",
+    "post_kill_wait_sec": 30,
+    "sample_id": "benign_exiv2_strip_v8_r02",
+    "workload": {
+      "scenario": "exiv2_modify_inplace",
+      "selection": {
+        "min_files": 40,
+        "max_files": 100,
+        "max_total_bytes": 268435456,
+        "max_file_bytes": 8388608,
+        "extensions": [
+          ".jpg",
+          ".png"
+        ]
+      },
+      "exiv2": {
+        "action": "strip"
+      }
+    }
+  },
+  {
+    "_estimate_note": "Exiv2 rm",
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "duration_sec": 300,
+    "family": "exiv2_metadata",
+    "label": "benign",
+    "name": "benign_exiv2_strip_v8_r03",
+    "post_kill_wait_sec": 30,
+    "sample_id": "benign_exiv2_strip_v8_r03",
+    "workload": {
+      "scenario": "exiv2_modify_inplace",
+      "selection": {
+        "min_files": 10,
+        "max_files": 40,
+        "max_total_bytes": 268435456,
+        "max_file_bytes": 8388608,
+        "extensions": [
+          ".jpg",
+          ".png"
+        ]
+      },
+      "exiv2": {
+        "action": "strip"
+      }
+    }
+  },
+  {
+    "_estimate_note": "Exiv2 rm",
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "duration_sec": 300,
+    "family": "exiv2_metadata",
+    "label": "benign",
+    "name": "benign_exiv2_strip_v8_r04",
+    "post_kill_wait_sec": 30,
+    "sample_id": "benign_exiv2_strip_v8_r04",
+    "workload": {
+      "scenario": "exiv2_modify_inplace",
+      "selection": {
+        "min_files": 40,
+        "max_files": 100,
+        "max_total_bytes": 268435456,
+        "max_file_bytes": 8388608,
+        "extensions": [
+          ".jpg",
+          ".png"
+        ]
+      },
+      "exiv2": {
+        "action": "strip"
+      }
+    }
+  },
+  {
+    "_estimate_note": "mogrify in place",
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "duration_sec": 300,
+    "family": "imagemagick_mogrify",
+    "label": "benign",
+    "name": "benign_mogrify_v8_r01",
+    "post_kill_wait_sec": 30,
+    "sample_id": "benign_mogrify_v8_r01",
+    "workload": {
+      "scenario": "imagemagick_mogrify_inplace",
+      "selection": {
+        "min_files": 3,
+        "max_files": 8,
+        "max_total_bytes": 268435456,
+        "max_file_bytes": 8388608,
+        "extensions": [
+          ".jpg",
+          ".png"
+        ]
+      },
+      "mogrify": {
+        "op": "strip",
+        "invocation": "per_file"
+      }
+    }
+  },
+  {
+    "_estimate_note": "mogrify in place",
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "duration_sec": 300,
+    "family": "imagemagick_mogrify",
+    "label": "benign",
+    "name": "benign_mogrify_v8_r02",
+    "post_kill_wait_sec": 30,
+    "sample_id": "benign_mogrify_v8_r02",
+    "workload": {
+      "scenario": "imagemagick_mogrify_inplace",
+      "selection": {
+        "min_files": 10,
+        "max_files": 40,
+        "max_total_bytes": 268435456,
+        "max_file_bytes": 8388608,
+        "extensions": [
+          ".jpg",
+          ".png"
+        ]
+      },
+      "mogrify": {
+        "op": "comment",
+        "invocation": "per_file"
+      }
+    }
+  },
+  {
+    "_estimate_note": "mogrify in place",
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "duration_sec": 300,
+    "family": "imagemagick_mogrify",
+    "label": "benign",
+    "name": "benign_mogrify_v8_r03",
+    "post_kill_wait_sec": 30,
+    "sample_id": "benign_mogrify_v8_r03",
+    "workload": {
+      "scenario": "imagemagick_mogrify_inplace",
+      "selection": {
+        "min_files": 40,
+        "max_files": 100,
+        "max_total_bytes": 268435456,
+        "max_file_bytes": 8388608,
+        "extensions": [
+          ".jpg",
+          ".png"
+        ]
+      },
+      "mogrify": {
+        "op": "quality",
+        "invocation": "per_file"
+      }
+    }
+  },
+  {
+    "_estimate_note": "mogrify in place",
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "duration_sec": 300,
+    "family": "imagemagick_mogrify",
+    "label": "benign",
+    "name": "benign_mogrify_v8_r04",
+    "post_kill_wait_sec": 30,
+    "sample_id": "benign_mogrify_v8_r04",
+    "workload": {
+      "scenario": "imagemagick_mogrify_inplace",
+      "selection": {
+        "min_files": 10,
+        "max_files": 40,
+        "max_total_bytes": 268435456,
+        "max_file_bytes": 8388608,
+        "extensions": [
+          ".jpg",
+          ".png"
+        ]
+      },
+      "mogrify": {
+        "op": "resize",
+        "invocation": "per_file"
+      }
+    }
+  },
+  {
+    "_estimate_note": "mogrify in place",
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "duration_sec": 300,
+    "family": "imagemagick_mogrify",
+    "label": "benign",
+    "name": "benign_mogrify_v8_r05",
+    "post_kill_wait_sec": 30,
+    "sample_id": "benign_mogrify_v8_r05",
+    "workload": {
+      "scenario": "imagemagick_mogrify_inplace",
+      "selection": {
+        "min_files": 3,
+        "max_files": 8,
+        "max_total_bytes": 268435456,
+        "max_file_bytes": 8388608,
+        "extensions": [
+          ".jpg",
+          ".png"
+        ]
+      },
+      "mogrify": {
+        "op": "strip",
+        "invocation": "single"
+      }
+    }
+  },
+  {
+    "_estimate_note": "mogrify in place",
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "duration_sec": 300,
+    "family": "imagemagick_mogrify",
+    "label": "benign",
+    "name": "benign_mogrify_v8_r06",
+    "post_kill_wait_sec": 30,
+    "sample_id": "benign_mogrify_v8_r06",
+    "workload": {
+      "scenario": "imagemagick_mogrify_inplace",
+      "selection": {
+        "min_files": 20,
+        "max_files": 60,
+        "max_total_bytes": 268435456,
+        "max_file_bytes": 8388608,
+        "extensions": [
+          ".jpg",
+          ".png"
+        ]
+      },
+      "mogrify": {
+        "op": "comment",
+        "invocation": "single"
+      }
+    }
+  },
+  {
+    "_estimate_note": "mogrify in place",
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "duration_sec": 300,
+    "family": "imagemagick_mogrify",
+    "label": "benign",
+    "name": "benign_mogrify_v8_r07",
+    "post_kill_wait_sec": 30,
+    "sample_id": "benign_mogrify_v8_r07",
+    "workload": {
+      "scenario": "imagemagick_mogrify_inplace",
+      "selection": {
+        "min_files": 80,
+        "max_files": 150,
+        "max_total_bytes": 268435456,
+        "max_file_bytes": 8388608,
+        "extensions": [
+          ".jpg",
+          ".png"
+        ]
+      },
+      "mogrify": {
+        "op": "quality",
+        "invocation": "single"
+      }
+    }
+  },
+  {
+    "_estimate_note": "mogrify in place",
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "duration_sec": 300,
+    "family": "imagemagick_mogrify",
+    "label": "benign",
+    "name": "benign_mogrify_v8_r08",
+    "post_kill_wait_sec": 30,
+    "sample_id": "benign_mogrify_v8_r08",
+    "workload": {
+      "scenario": "imagemagick_mogrify_inplace",
+      "selection": {
+        "min_files": 20,
+        "max_files": 60,
+        "max_total_bytes": 268435456,
+        "max_file_bytes": 8388608,
+        "extensions": [
+          ".jpg",
+          ".png"
+        ]
+      },
+      "mogrify": {
+        "op": "resize",
+        "invocation": "single"
+      }
+    }
+  },
+  {
+    "_estimate_note": "mogrify in place",
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "duration_sec": 300,
+    "family": "imagemagick_mogrify",
+    "label": "benign",
+    "name": "benign_mogrify_v8_r09",
+    "post_kill_wait_sec": 30,
+    "sample_id": "benign_mogrify_v8_r09",
+    "workload": {
+      "scenario": "imagemagick_mogrify_inplace",
+      "selection": {
+        "min_files": 3,
+        "max_files": 8,
+        "max_total_bytes": 268435456,
+        "max_file_bytes": 8388608,
+        "extensions": [
+          ".jpg",
+          ".png"
+        ]
+      },
+      "mogrify": {
+        "op": "strip",
+        "invocation": "per_file"
+      }
+    }
+  },
+  {
+    "_estimate_note": "mogrify in place",
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "duration_sec": 300,
+    "family": "imagemagick_mogrify",
+    "label": "benign",
+    "name": "benign_mogrify_v8_r10",
+    "post_kill_wait_sec": 30,
+    "sample_id": "benign_mogrify_v8_r10",
+    "workload": {
+      "scenario": "imagemagick_mogrify_inplace",
+      "selection": {
+        "min_files": 10,
+        "max_files": 40,
+        "max_total_bytes": 268435456,
+        "max_file_bytes": 8388608,
+        "extensions": [
+          ".jpg",
+          ".png"
+        ]
+      },
+      "mogrify": {
+        "op": "comment",
+        "invocation": "per_file"
+      }
+    }
+  },
+  {
+    "_estimate_note": "mogrify in place",
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "duration_sec": 300,
+    "family": "imagemagick_mogrify",
+    "label": "benign",
+    "name": "benign_mogrify_v8_r11",
+    "post_kill_wait_sec": 30,
+    "sample_id": "benign_mogrify_v8_r11",
+    "workload": {
+      "scenario": "imagemagick_mogrify_inplace",
+      "selection": {
+        "min_files": 40,
+        "max_files": 100,
+        "max_total_bytes": 268435456,
+        "max_file_bytes": 8388608,
+        "extensions": [
+          ".jpg",
+          ".png"
+        ]
+      },
+      "mogrify": {
+        "op": "quality",
+        "invocation": "per_file"
+      }
+    }
+  },
+  {
+    "_estimate_note": "mogrify in place",
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "duration_sec": 300,
+    "family": "imagemagick_mogrify",
+    "label": "benign",
+    "name": "benign_mogrify_v8_r12",
+    "post_kill_wait_sec": 30,
+    "sample_id": "benign_mogrify_v8_r12",
+    "workload": {
+      "scenario": "imagemagick_mogrify_inplace",
+      "selection": {
+        "min_files": 10,
+        "max_files": 40,
+        "max_total_bytes": 268435456,
+        "max_file_bytes": 8388608,
+        "extensions": [
+          ".jpg",
+          ".png"
+        ]
+      },
+      "mogrify": {
+        "op": "resize",
+        "invocation": "per_file"
+      }
+    }
+  },
+  {
+    "_estimate_note": "PS/.NET/tar zip",
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "duration_sec": 300,
+    "family": "powershell_archive",
+    "label": "benign",
+    "name": "benign_ps_archive_v8_r01",
+    "post_kill_wait_sec": 30,
+    "sample_id": "benign_ps_archive_v8_r01",
+    "workload": {
+      "scenario": "ps_archive_variants",
+      "selection": {
+        "min_files": 10,
+        "max_files": 40,
+        "max_total_bytes": 268435456,
+        "max_file_bytes": 8388608
+      },
+      "ps_archive": {
+        "variant": "compress_fastest"
+      }
+    }
+  },
+  {
+    "_estimate_note": "PS/.NET/tar zip",
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "duration_sec": 300,
+    "family": "powershell_archive",
+    "label": "benign",
+    "name": "benign_ps_archive_v8_r02",
+    "post_kill_wait_sec": 30,
+    "sample_id": "benign_ps_archive_v8_r02",
+    "workload": {
+      "scenario": "ps_archive_variants",
+      "selection": {
+        "min_files": 60,
+        "max_files": 150,
+        "max_total_bytes": 268435456,
+        "max_file_bytes": 8388608
+      },
+      "ps_archive": {
+        "variant": "compress_optimal"
+      }
+    }
+  },
+  {
+    "_estimate_note": "PS/.NET/tar zip",
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "duration_sec": 300,
+    "family": "powershell_archive",
+    "label": "benign",
+    "name": "benign_ps_archive_v8_r03",
+    "post_kill_wait_sec": 30,
+    "sample_id": "benign_ps_archive_v8_r03",
+    "workload": {
+      "scenario": "ps_archive_variants",
+      "selection": {
+        "min_files": 3,
+        "max_files": 8,
+        "max_total_bytes": 268435456,
+        "max_file_bytes": 8388608
+      },
+      "ps_archive": {
+        "variant": "compress_store"
+      }
+    }
+  },
+  {
+    "_estimate_note": "PS/.NET/tar zip",
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "duration_sec": 300,
+    "family": "powershell_archive",
+    "label": "benign",
+    "name": "benign_ps_archive_v8_r04",
+    "post_kill_wait_sec": 30,
+    "sample_id": "benign_ps_archive_v8_r04",
+    "workload": {
+      "scenario": "ps_archive_variants",
+      "selection": {
+        "min_files": 20,
+        "max_files": 40,
+        "max_total_bytes": 268435456,
+        "max_file_bytes": 8388608
+      },
+      "ps_archive": {
+        "variant": "compress_perfile"
+      }
+    }
+  },
+  {
+    "_estimate_note": "PS/.NET/tar zip",
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "duration_sec": 300,
+    "family": "powershell_archive",
+    "label": "benign",
+    "name": "benign_ps_archive_v8_r05",
+    "post_kill_wait_sec": 30,
+    "sample_id": "benign_ps_archive_v8_r05",
+    "workload": {
+      "scenario": "ps_archive_variants",
+      "selection": {
+        "min_files": 8,
+        "max_files": 20,
+        "max_total_bytes": 268435456,
+        "max_file_bytes": 8388608
+      },
+      "ps_archive": {
+        "variant": "compress_update"
+      }
+    }
+  },
+  {
+    "_estimate_note": "PS/.NET/tar zip",
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "duration_sec": 300,
+    "family": "powershell_archive",
+    "label": "benign",
+    "name": "benign_ps_archive_v8_r06",
+    "post_kill_wait_sec": 30,
+    "sample_id": "benign_ps_archive_v8_r06",
+    "workload": {
+      "scenario": "ps_archive_variants",
+      "selection": {
+        "min_files": 3,
+        "max_files": 8,
+        "max_total_bytes": 268435456,
+        "max_file_bytes": 8388608
+      },
+      "ps_archive": {
+        "variant": "dotnet_zip"
+      }
+    }
+  },
+  {
+    "_estimate_note": "PS/.NET/tar zip",
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "duration_sec": 300,
+    "family": "powershell_archive",
+    "label": "benign",
+    "name": "benign_ps_archive_v8_r07",
+    "post_kill_wait_sec": 30,
+    "sample_id": "benign_ps_archive_v8_r07",
+    "workload": {
+      "scenario": "ps_archive_variants",
+      "selection": {
+        "min_files": 60,
+        "max_files": 150,
+        "max_total_bytes": 268435456,
+        "max_file_bytes": 8388608
+      },
+      "ps_archive": {
+        "variant": "tar_zip"
+      }
+    }
+  },
+  {
+    "_estimate_note": "PS/.NET/tar zip",
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "duration_sec": 300,
+    "family": "powershell_archive",
+    "label": "benign",
+    "name": "benign_ps_archive_v8_r08",
+    "post_kill_wait_sec": 30,
+    "sample_id": "benign_ps_archive_v8_r08",
+    "workload": {
+      "scenario": "ps_archive_variants",
+      "selection": {
+        "min_files": 10,
+        "max_files": 40,
+        "max_total_bytes": 268435456,
+        "max_file_bytes": 8388608
+      },
+      "ps_archive": {
+        "variant": "compress_fastest"
+      }
+    }
+  },
+  {
+    "_estimate_note": "PS/.NET/tar zip",
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "duration_sec": 300,
+    "family": "powershell_archive",
+    "label": "benign",
+    "name": "benign_ps_archive_v8_r09",
+    "post_kill_wait_sec": 30,
+    "sample_id": "benign_ps_archive_v8_r09",
+    "workload": {
+      "scenario": "ps_archive_variants",
+      "selection": {
+        "min_files": 200,
+        "max_files": 299,
+        "max_total_bytes": 268435456,
+        "max_file_bytes": 8388608
+      },
+      "ps_archive": {
+        "variant": "compress_optimal"
+      }
+    }
+  },
+  {
+    "_estimate_note": "PS/.NET/tar zip",
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "duration_sec": 300,
+    "family": "powershell_archive",
+    "label": "benign",
+    "name": "benign_ps_archive_v8_r10",
+    "post_kill_wait_sec": 30,
+    "sample_id": "benign_ps_archive_v8_r10",
+    "workload": {
+      "scenario": "ps_archive_variants",
+      "selection": {
+        "min_files": 10,
+        "max_files": 40,
+        "max_total_bytes": 268435456,
+        "max_file_bytes": 8388608
+      },
+      "ps_archive": {
+        "variant": "compress_store"
+      }
+    }
+  },
+  {
+    "_estimate_note": "PS/.NET/tar zip",
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "duration_sec": 300,
+    "family": "powershell_archive",
+    "label": "benign",
+    "name": "benign_ps_archive_v8_r11",
+    "post_kill_wait_sec": 30,
+    "sample_id": "benign_ps_archive_v8_r11",
+    "workload": {
+      "scenario": "ps_archive_variants",
+      "selection": {
+        "min_files": 20,
+        "max_files": 40,
+        "max_total_bytes": 268435456,
+        "max_file_bytes": 8388608
+      },
+      "ps_archive": {
+        "variant": "compress_perfile"
+      }
+    }
+  },
+  {
+    "_estimate_note": "PS/.NET/tar zip",
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "duration_sec": 300,
+    "family": "powershell_archive",
+    "label": "benign",
+    "name": "benign_ps_archive_v8_r12",
+    "post_kill_wait_sec": 30,
+    "sample_id": "benign_ps_archive_v8_r12",
+    "workload": {
+      "scenario": "ps_archive_variants",
+      "selection": {
+        "min_files": 3,
+        "max_files": 8,
+        "max_total_bytes": 268435456,
+        "max_file_bytes": 8388608
+      },
+      "ps_archive": {
+        "variant": "compress_update"
+      }
+    }
+  },
+  {
+    "_estimate_note": "PS/.NET/tar zip",
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "duration_sec": 300,
+    "family": "powershell_archive",
+    "label": "benign",
+    "name": "benign_ps_archive_v8_r13",
+    "post_kill_wait_sec": 30,
+    "sample_id": "benign_ps_archive_v8_r13",
+    "workload": {
+      "scenario": "ps_archive_variants",
+      "selection": {
+        "min_files": 200,
+        "max_files": 299,
+        "max_total_bytes": 268435456,
+        "max_file_bytes": 8388608
+      },
+      "ps_archive": {
+        "variant": "dotnet_zip"
+      }
+    }
+  },
+  {
+    "_estimate_note": "PS/.NET/tar zip",
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "duration_sec": 300,
+    "family": "powershell_archive",
+    "label": "benign",
+    "name": "benign_ps_archive_v8_r14",
+    "post_kill_wait_sec": 30,
+    "sample_id": "benign_ps_archive_v8_r14",
+    "workload": {
+      "scenario": "ps_archive_variants",
+      "selection": {
+        "min_files": 10,
+        "max_files": 40,
+        "max_total_bytes": 268435456,
+        "max_file_bytes": 8388608
+      },
+      "ps_archive": {
+        "variant": "tar_zip"
+      }
+    }
+  },
+  {
+    "_estimate_note": "PS/.NET/tar zip",
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "duration_sec": 300,
+    "family": "powershell_archive",
+    "label": "benign",
+    "name": "benign_ps_archive_v8_r15",
+    "post_kill_wait_sec": 30,
+    "sample_id": "benign_ps_archive_v8_r15",
+    "workload": {
+      "scenario": "ps_archive_variants",
+      "selection": {
+        "min_files": 3,
+        "max_files": 8,
+        "max_total_bytes": 268435456,
+        "max_file_bytes": 8388608
+      },
+      "ps_archive": {
+        "variant": "compress_fastest"
+      }
+    }
+  },
+  {
+    "_estimate_note": "PS/.NET/tar zip",
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "duration_sec": 300,
+    "family": "powershell_archive",
+    "label": "benign",
+    "name": "benign_ps_archive_v8_r16",
+    "post_kill_wait_sec": 30,
+    "sample_id": "benign_ps_archive_v8_r16",
+    "workload": {
+      "scenario": "ps_archive_variants",
+      "selection": {
+        "min_files": 60,
+        "max_files": 150,
+        "max_total_bytes": 268435456,
+        "max_file_bytes": 8388608
+      },
+      "ps_archive": {
+        "variant": "compress_optimal"
+      }
+    }
+  },
+  {
+    "_estimate_note": "PS/.NET/tar zip",
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "duration_sec": 300,
+    "family": "powershell_archive",
+    "label": "benign",
+    "name": "benign_ps_archive_v8_r17",
+    "post_kill_wait_sec": 30,
+    "sample_id": "benign_ps_archive_v8_r17",
+    "workload": {
+      "scenario": "ps_archive_variants",
+      "selection": {
+        "min_files": 10,
+        "max_files": 40,
+        "max_total_bytes": 268435456,
+        "max_file_bytes": 8388608
+      },
+      "ps_archive": {
+        "variant": "compress_store"
+      }
+    }
+  },
+  {
+    "_estimate_note": "PS/.NET/tar zip",
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "duration_sec": 300,
+    "family": "powershell_archive",
+    "label": "benign",
+    "name": "benign_ps_archive_v8_r18",
+    "post_kill_wait_sec": 30,
+    "sample_id": "benign_ps_archive_v8_r18",
+    "workload": {
+      "scenario": "ps_archive_variants",
+      "selection": {
+        "min_files": 20,
+        "max_files": 40,
+        "max_total_bytes": 268435456,
+        "max_file_bytes": 8388608
+      },
+      "ps_archive": {
+        "variant": "compress_perfile"
+      }
+    }
+  },
+  {
+    "_estimate_note": "PS/.NET/tar zip",
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "duration_sec": 300,
+    "family": "powershell_archive",
+    "label": "benign",
+    "name": "benign_ps_archive_v8_r19",
+    "post_kill_wait_sec": 30,
+    "sample_id": "benign_ps_archive_v8_r19",
+    "workload": {
+      "scenario": "ps_archive_variants",
+      "selection": {
+        "min_files": 8,
+        "max_files": 20,
+        "max_total_bytes": 268435456,
+        "max_file_bytes": 8388608
+      },
+      "ps_archive": {
+        "variant": "compress_update"
+      }
+    }
+  },
+  {
+    "_estimate_note": "PS/.NET/tar zip",
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "duration_sec": 300,
+    "family": "powershell_archive",
+    "label": "benign",
+    "name": "benign_ps_archive_v8_r20",
+    "post_kill_wait_sec": 30,
+    "sample_id": "benign_ps_archive_v8_r20",
+    "workload": {
+      "scenario": "ps_archive_variants",
+      "selection": {
+        "min_files": 60,
+        "max_files": 150,
+        "max_total_bytes": 268435456,
+        "max_file_bytes": 8388608
+      },
+      "ps_archive": {
+        "variant": "dotnet_zip"
+      }
+    }
+  },
+  {
+    "_estimate_note": "PS/.NET/tar zip",
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "duration_sec": 300,
+    "family": "powershell_archive",
+    "label": "benign",
+    "name": "benign_ps_archive_v8_r21",
+    "post_kill_wait_sec": 30,
+    "sample_id": "benign_ps_archive_v8_r21",
+    "workload": {
+      "scenario": "ps_archive_variants",
+      "selection": {
+        "min_files": 3,
+        "max_files": 8,
+        "max_total_bytes": 268435456,
+        "max_file_bytes": 8388608
+      },
+      "ps_archive": {
+        "variant": "tar_zip"
+      }
+    }
+  }
+]

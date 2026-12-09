@@ -1,0 +1,1457 @@
+[
+  {
+    "sample_id": "benign_winrar_create_rar_encrypted_r01",
+    "name": "benign_winrar_create_rar_encrypted_r01",
+    "label": "benign",
+    "family": "winrar_archiver_encrypted",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "нет данных, по аналогии с 7zip -- сценарий опциональный (нужен установленный WinRAR)",
+    "workload": {
+      "scenario": "winrar_create_rar_encrypted",
+      "selection": {
+        "min_files": 90,
+        "max_files": 115,
+        "max_total_bytes": 268435456,
+        "max_file_bytes": 8388608
+      }
+    }
+  },
+  {
+    "sample_id": "benign_winrar_create_rar_encrypted_r02",
+    "name": "benign_winrar_create_rar_encrypted_r02",
+    "label": "benign",
+    "family": "winrar_archiver_encrypted",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "нет данных, по аналогии с 7zip -- сценарий опциональный (нужен установленный WinRAR)",
+    "workload": {
+      "scenario": "winrar_create_rar_encrypted",
+      "selection": {
+        "min_files": 90,
+        "max_files": 115,
+        "max_total_bytes": 268435456,
+        "max_file_bytes": 8388608
+      }
+    }
+  },
+  {
+    "sample_id": "benign_winrar_create_rar_encrypted_r03",
+    "name": "benign_winrar_create_rar_encrypted_r03",
+    "label": "benign",
+    "family": "winrar_archiver_encrypted",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "нет данных, по аналогии с 7zip -- сценарий опциональный (нужен установленный WinRAR)",
+    "workload": {
+      "scenario": "winrar_create_rar_encrypted",
+      "selection": {
+        "min_files": 90,
+        "max_files": 115,
+        "max_total_bytes": 268435456,
+        "max_file_bytes": 8388608
+      }
+    }
+  },
+  {
+    "sample_id": "benign_winrar_create_rar_encrypted_r04",
+    "name": "benign_winrar_create_rar_encrypted_r04",
+    "label": "benign",
+    "family": "winrar_archiver_encrypted",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "нет данных, по аналогии с 7zip -- сценарий опциональный (нужен установленный WinRAR)",
+    "workload": {
+      "scenario": "winrar_create_rar_encrypted",
+      "selection": {
+        "min_files": 90,
+        "max_files": 115,
+        "max_total_bytes": 268435456,
+        "max_file_bytes": 8388608
+      }
+    }
+  },
+  {
+    "sample_id": "benign_winrar_create_rar_encrypted_r05",
+    "name": "benign_winrar_create_rar_encrypted_r05",
+    "label": "benign",
+    "family": "winrar_archiver_encrypted",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "нет данных, по аналогии с 7zip -- сценарий опциональный (нужен установленный WinRAR)",
+    "workload": {
+      "scenario": "winrar_create_rar_encrypted",
+      "selection": {
+        "min_files": 90,
+        "max_files": 115,
+        "max_total_bytes": 268435456,
+        "max_file_bytes": 8388608
+      }
+    }
+  },
+  {
+    "sample_id": "benign_winrar_create_rar_encrypted_r06",
+    "name": "benign_winrar_create_rar_encrypted_r06",
+    "label": "benign",
+    "family": "winrar_archiver_encrypted",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "нет данных, по аналогии с 7zip -- сценарий опциональный (нужен установленный WinRAR)",
+    "workload": {
+      "scenario": "winrar_create_rar_encrypted",
+      "selection": {
+        "min_files": 90,
+        "max_files": 115,
+        "max_total_bytes": 268435456,
+        "max_file_bytes": 8388608
+      }
+    }
+  },
+  {
+    "sample_id": "benign_winrar_create_rar_encrypted_r07",
+    "name": "benign_winrar_create_rar_encrypted_r07",
+    "label": "benign",
+    "family": "winrar_archiver_encrypted",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "нет данных, по аналогии с 7zip -- сценарий опциональный (нужен установленный WinRAR)",
+    "workload": {
+      "scenario": "winrar_create_rar_encrypted",
+      "selection": {
+        "min_files": 90,
+        "max_files": 115,
+        "max_total_bytes": 268435456,
+        "max_file_bytes": 8388608
+      }
+    }
+  },
+  {
+    "sample_id": "benign_winrar_create_rar_encrypted_r08",
+    "name": "benign_winrar_create_rar_encrypted_r08",
+    "label": "benign",
+    "family": "winrar_archiver_encrypted",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "нет данных, по аналогии с 7zip -- сценарий опциональный (нужен установленный WinRAR)",
+    "workload": {
+      "scenario": "winrar_create_rar_encrypted",
+      "selection": {
+        "min_files": 90,
+        "max_files": 115,
+        "max_total_bytes": 268435456,
+        "max_file_bytes": 8388608
+      }
+    }
+  },
+  {
+    "sample_id": "benign_winrar_create_rar_encrypted_r09",
+    "name": "benign_winrar_create_rar_encrypted_r09",
+    "label": "benign",
+    "family": "winrar_archiver_encrypted",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "нет данных, по аналогии с 7zip -- сценарий опциональный (нужен установленный WinRAR)",
+    "workload": {
+      "scenario": "winrar_create_rar_encrypted",
+      "selection": {
+        "min_files": 90,
+        "max_files": 115,
+        "max_total_bytes": 268435456,
+        "max_file_bytes": 8388608
+      }
+    }
+  },
+  {
+    "sample_id": "benign_winrar_create_rar_encrypted_r10",
+    "name": "benign_winrar_create_rar_encrypted_r10",
+    "label": "benign",
+    "family": "winrar_archiver_encrypted",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "нет данных, по аналогии с 7zip -- сценарий опциональный (нужен установленный WinRAR)",
+    "workload": {
+      "scenario": "winrar_create_rar_encrypted",
+      "selection": {
+        "min_files": 90,
+        "max_files": 115,
+        "max_total_bytes": 268435456,
+        "max_file_bytes": 8388608
+      }
+    }
+  },
+  {
+    "sample_id": "benign_winrar_create_rar_encrypted_r11",
+    "name": "benign_winrar_create_rar_encrypted_r11",
+    "label": "benign",
+    "family": "winrar_archiver_encrypted",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "нет данных, по аналогии с 7zip -- сценарий опциональный (нужен установленный WinRAR)",
+    "workload": {
+      "scenario": "winrar_create_rar_encrypted",
+      "selection": {
+        "min_files": 90,
+        "max_files": 115,
+        "max_total_bytes": 268435456,
+        "max_file_bytes": 8388608
+      }
+    }
+  },
+  {
+    "sample_id": "benign_winrar_create_rar_encrypted_r12",
+    "name": "benign_winrar_create_rar_encrypted_r12",
+    "label": "benign",
+    "family": "winrar_archiver_encrypted",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "нет данных, по аналогии с 7zip -- сценарий опциональный (нужен установленный WinRAR)",
+    "workload": {
+      "scenario": "winrar_create_rar_encrypted",
+      "selection": {
+        "min_files": 90,
+        "max_files": 115,
+        "max_total_bytes": 268435456,
+        "max_file_bytes": 8388608
+      }
+    }
+  },
+  {
+    "sample_id": "benign_winrar_create_rar_encrypted_r13",
+    "name": "benign_winrar_create_rar_encrypted_r13",
+    "label": "benign",
+    "family": "winrar_archiver_encrypted",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "нет данных, по аналогии с 7zip -- сценарий опциональный (нужен установленный WinRAR)",
+    "workload": {
+      "scenario": "winrar_create_rar_encrypted",
+      "selection": {
+        "min_files": 90,
+        "max_files": 115,
+        "max_total_bytes": 268435456,
+        "max_file_bytes": 8388608
+      }
+    }
+  },
+  {
+    "sample_id": "benign_winrar_create_rar_encrypted_r14",
+    "name": "benign_winrar_create_rar_encrypted_r14",
+    "label": "benign",
+    "family": "winrar_archiver_encrypted",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "нет данных, по аналогии с 7zip -- сценарий опциональный (нужен установленный WinRAR)",
+    "workload": {
+      "scenario": "winrar_create_rar_encrypted",
+      "selection": {
+        "min_files": 90,
+        "max_files": 115,
+        "max_total_bytes": 268435456,
+        "max_file_bytes": 8388608
+      }
+    }
+  },
+  {
+    "sample_id": "benign_winrar_create_rar_encrypted_r15",
+    "name": "benign_winrar_create_rar_encrypted_r15",
+    "label": "benign",
+    "family": "winrar_archiver_encrypted",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "нет данных, по аналогии с 7zip -- сценарий опциональный (нужен установленный WinRAR)",
+    "workload": {
+      "scenario": "winrar_create_rar_encrypted",
+      "selection": {
+        "min_files": 90,
+        "max_files": 115,
+        "max_total_bytes": 268435456,
+        "max_file_bytes": 8388608
+      }
+    }
+  },
+  {
+    "sample_id": "benign_age_encrypt_files_r01",
+    "name": "benign_age_encrypt_files_r01",
+    "label": "benign",
+    "family": "age_encryption",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "ДРУГАЯ механика: не объём данных, а overhead создания процесса на файл (~80-150мс/файл) -- уже 20-35 файлов должно дать 2-3.5с; больше файлов означает не 'больше активности', а просто более длинное окно трассировки",
+    "workload": {
+      "scenario": "age_encrypt_files",
+      "selection": {
+        "min_files": 20,
+        "max_files": 35,
+        "max_total_bytes": 134217728,
+        "max_file_bytes": 8388608
+      }
+    }
+  },
+  {
+    "sample_id": "benign_age_encrypt_files_r02",
+    "name": "benign_age_encrypt_files_r02",
+    "label": "benign",
+    "family": "age_encryption",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "ДРУГАЯ механика: не объём данных, а overhead создания процесса на файл (~80-150мс/файл) -- уже 20-35 файлов должно дать 2-3.5с; больше файлов означает не 'больше активности', а просто более длинное окно трассировки",
+    "workload": {
+      "scenario": "age_encrypt_files",
+      "selection": {
+        "min_files": 20,
+        "max_files": 35,
+        "max_total_bytes": 134217728,
+        "max_file_bytes": 8388608
+      }
+    }
+  },
+  {
+    "sample_id": "benign_age_encrypt_files_r03",
+    "name": "benign_age_encrypt_files_r03",
+    "label": "benign",
+    "family": "age_encryption",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "ДРУГАЯ механика: не объём данных, а overhead создания процесса на файл (~80-150мс/файл) -- уже 20-35 файлов должно дать 2-3.5с; больше файлов означает не 'больше активности', а просто более длинное окно трассировки",
+    "workload": {
+      "scenario": "age_encrypt_files",
+      "selection": {
+        "min_files": 20,
+        "max_files": 35,
+        "max_total_bytes": 134217728,
+        "max_file_bytes": 8388608
+      }
+    }
+  },
+  {
+    "sample_id": "benign_age_encrypt_files_r04",
+    "name": "benign_age_encrypt_files_r04",
+    "label": "benign",
+    "family": "age_encryption",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "ДРУГАЯ механика: не объём данных, а overhead создания процесса на файл (~80-150мс/файл) -- уже 20-35 файлов должно дать 2-3.5с; больше файлов означает не 'больше активности', а просто более длинное окно трассировки",
+    "workload": {
+      "scenario": "age_encrypt_files",
+      "selection": {
+        "min_files": 20,
+        "max_files": 35,
+        "max_total_bytes": 134217728,
+        "max_file_bytes": 8388608
+      }
+    }
+  },
+  {
+    "sample_id": "benign_age_encrypt_files_r05",
+    "name": "benign_age_encrypt_files_r05",
+    "label": "benign",
+    "family": "age_encryption",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "ДРУГАЯ механика: не объём данных, а overhead создания процесса на файл (~80-150мс/файл) -- уже 20-35 файлов должно дать 2-3.5с; больше файлов означает не 'больше активности', а просто более длинное окно трассировки",
+    "workload": {
+      "scenario": "age_encrypt_files",
+      "selection": {
+        "min_files": 20,
+        "max_files": 35,
+        "max_total_bytes": 134217728,
+        "max_file_bytes": 8388608
+      }
+    }
+  },
+  {
+    "sample_id": "benign_age_encrypt_files_r06",
+    "name": "benign_age_encrypt_files_r06",
+    "label": "benign",
+    "family": "age_encryption",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "ДРУГАЯ механика: не объём данных, а overhead создания процесса на файл (~80-150мс/файл) -- уже 20-35 файлов должно дать 2-3.5с; больше файлов означает не 'больше активности', а просто более длинное окно трассировки",
+    "workload": {
+      "scenario": "age_encrypt_files",
+      "selection": {
+        "min_files": 20,
+        "max_files": 35,
+        "max_total_bytes": 134217728,
+        "max_file_bytes": 8388608
+      }
+    }
+  },
+  {
+    "sample_id": "benign_age_encrypt_files_r07",
+    "name": "benign_age_encrypt_files_r07",
+    "label": "benign",
+    "family": "age_encryption",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "ДРУГАЯ механика: не объём данных, а overhead создания процесса на файл (~80-150мс/файл) -- уже 20-35 файлов должно дать 2-3.5с; больше файлов означает не 'больше активности', а просто более длинное окно трассировки",
+    "workload": {
+      "scenario": "age_encrypt_files",
+      "selection": {
+        "min_files": 20,
+        "max_files": 35,
+        "max_total_bytes": 134217728,
+        "max_file_bytes": 8388608
+      }
+    }
+  },
+  {
+    "sample_id": "benign_age_encrypt_files_r08",
+    "name": "benign_age_encrypt_files_r08",
+    "label": "benign",
+    "family": "age_encryption",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "ДРУГАЯ механика: не объём данных, а overhead создания процесса на файл (~80-150мс/файл) -- уже 20-35 файлов должно дать 2-3.5с; больше файлов означает не 'больше активности', а просто более длинное окно трассировки",
+    "workload": {
+      "scenario": "age_encrypt_files",
+      "selection": {
+        "min_files": 20,
+        "max_files": 35,
+        "max_total_bytes": 134217728,
+        "max_file_bytes": 8388608
+      }
+    }
+  },
+  {
+    "sample_id": "benign_age_encrypt_files_r09",
+    "name": "benign_age_encrypt_files_r09",
+    "label": "benign",
+    "family": "age_encryption",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "ДРУГАЯ механика: не объём данных, а overhead создания процесса на файл (~80-150мс/файл) -- уже 20-35 файлов должно дать 2-3.5с; больше файлов означает не 'больше активности', а просто более длинное окно трассировки",
+    "workload": {
+      "scenario": "age_encrypt_files",
+      "selection": {
+        "min_files": 20,
+        "max_files": 35,
+        "max_total_bytes": 134217728,
+        "max_file_bytes": 8388608
+      }
+    }
+  },
+  {
+    "sample_id": "benign_age_encrypt_files_r10",
+    "name": "benign_age_encrypt_files_r10",
+    "label": "benign",
+    "family": "age_encryption",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "ДРУГАЯ механика: не объём данных, а overhead создания процесса на файл (~80-150мс/файл) -- уже 20-35 файлов должно дать 2-3.5с; больше файлов означает не 'больше активности', а просто более длинное окно трассировки",
+    "workload": {
+      "scenario": "age_encrypt_files",
+      "selection": {
+        "min_files": 20,
+        "max_files": 35,
+        "max_total_bytes": 134217728,
+        "max_file_bytes": 8388608
+      }
+    }
+  },
+  {
+    "sample_id": "benign_age_encrypt_files_r11",
+    "name": "benign_age_encrypt_files_r11",
+    "label": "benign",
+    "family": "age_encryption",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "ДРУГАЯ механика: не объём данных, а overhead создания процесса на файл (~80-150мс/файл) -- уже 20-35 файлов должно дать 2-3.5с; больше файлов означает не 'больше активности', а просто более длинное окно трассировки",
+    "workload": {
+      "scenario": "age_encrypt_files",
+      "selection": {
+        "min_files": 20,
+        "max_files": 35,
+        "max_total_bytes": 134217728,
+        "max_file_bytes": 8388608
+      }
+    }
+  },
+  {
+    "sample_id": "benign_age_encrypt_files_r12",
+    "name": "benign_age_encrypt_files_r12",
+    "label": "benign",
+    "family": "age_encryption",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "ДРУГАЯ механика: не объём данных, а overhead создания процесса на файл (~80-150мс/файл) -- уже 20-35 файлов должно дать 2-3.5с; больше файлов означает не 'больше активности', а просто более длинное окно трассировки",
+    "workload": {
+      "scenario": "age_encrypt_files",
+      "selection": {
+        "min_files": 20,
+        "max_files": 35,
+        "max_total_bytes": 134217728,
+        "max_file_bytes": 8388608
+      }
+    }
+  },
+  {
+    "sample_id": "benign_age_encrypt_files_r13",
+    "name": "benign_age_encrypt_files_r13",
+    "label": "benign",
+    "family": "age_encryption",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "ДРУГАЯ механика: не объём данных, а overhead создания процесса на файл (~80-150мс/файл) -- уже 20-35 файлов должно дать 2-3.5с; больше файлов означает не 'больше активности', а просто более длинное окно трассировки",
+    "workload": {
+      "scenario": "age_encrypt_files",
+      "selection": {
+        "min_files": 20,
+        "max_files": 35,
+        "max_total_bytes": 134217728,
+        "max_file_bytes": 8388608
+      }
+    }
+  },
+  {
+    "sample_id": "benign_age_encrypt_files_r14",
+    "name": "benign_age_encrypt_files_r14",
+    "label": "benign",
+    "family": "age_encryption",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "ДРУГАЯ механика: не объём данных, а overhead создания процесса на файл (~80-150мс/файл) -- уже 20-35 файлов должно дать 2-3.5с; больше файлов означает не 'больше активности', а просто более длинное окно трассировки",
+    "workload": {
+      "scenario": "age_encrypt_files",
+      "selection": {
+        "min_files": 20,
+        "max_files": 35,
+        "max_total_bytes": 134217728,
+        "max_file_bytes": 8388608
+      }
+    }
+  },
+  {
+    "sample_id": "benign_age_encrypt_files_r15",
+    "name": "benign_age_encrypt_files_r15",
+    "label": "benign",
+    "family": "age_encryption",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "ДРУГАЯ механика: не объём данных, а overhead создания процесса на файл (~80-150мс/файл) -- уже 20-35 файлов должно дать 2-3.5с; больше файлов означает не 'больше активности', а просто более длинное окно трассировки",
+    "workload": {
+      "scenario": "age_encrypt_files",
+      "selection": {
+        "min_files": 20,
+        "max_files": 35,
+        "max_total_bytes": 134217728,
+        "max_file_bytes": 8388608
+      }
+    }
+  },
+  {
+    "sample_id": "benign_gpg_encrypt_files_r01",
+    "name": "benign_gpg_encrypt_files_r01",
+    "label": "benign",
+    "family": "gpg_encryption",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "та же механика что и age_encrypt_files, GPG обычно чуть медленнее на файл",
+    "workload": {
+      "scenario": "gpg_encrypt_files",
+      "selection": {
+        "min_files": 15,
+        "max_files": 30,
+        "max_total_bytes": 134217728,
+        "max_file_bytes": 8388608
+      }
+    }
+  },
+  {
+    "sample_id": "benign_gpg_encrypt_files_r02",
+    "name": "benign_gpg_encrypt_files_r02",
+    "label": "benign",
+    "family": "gpg_encryption",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "та же механика что и age_encrypt_files, GPG обычно чуть медленнее на файл",
+    "workload": {
+      "scenario": "gpg_encrypt_files",
+      "selection": {
+        "min_files": 15,
+        "max_files": 30,
+        "max_total_bytes": 134217728,
+        "max_file_bytes": 8388608
+      }
+    }
+  },
+  {
+    "sample_id": "benign_gpg_encrypt_files_r03",
+    "name": "benign_gpg_encrypt_files_r03",
+    "label": "benign",
+    "family": "gpg_encryption",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "та же механика что и age_encrypt_files, GPG обычно чуть медленнее на файл",
+    "workload": {
+      "scenario": "gpg_encrypt_files",
+      "selection": {
+        "min_files": 15,
+        "max_files": 30,
+        "max_total_bytes": 134217728,
+        "max_file_bytes": 8388608
+      }
+    }
+  },
+  {
+    "sample_id": "benign_gpg_encrypt_files_r04",
+    "name": "benign_gpg_encrypt_files_r04",
+    "label": "benign",
+    "family": "gpg_encryption",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "та же механика что и age_encrypt_files, GPG обычно чуть медленнее на файл",
+    "workload": {
+      "scenario": "gpg_encrypt_files",
+      "selection": {
+        "min_files": 15,
+        "max_files": 30,
+        "max_total_bytes": 134217728,
+        "max_file_bytes": 8388608
+      }
+    }
+  },
+  {
+    "sample_id": "benign_gpg_encrypt_files_r05",
+    "name": "benign_gpg_encrypt_files_r05",
+    "label": "benign",
+    "family": "gpg_encryption",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "та же механика что и age_encrypt_files, GPG обычно чуть медленнее на файл",
+    "workload": {
+      "scenario": "gpg_encrypt_files",
+      "selection": {
+        "min_files": 15,
+        "max_files": 30,
+        "max_total_bytes": 134217728,
+        "max_file_bytes": 8388608
+      }
+    }
+  },
+  {
+    "sample_id": "benign_gpg_encrypt_files_r06",
+    "name": "benign_gpg_encrypt_files_r06",
+    "label": "benign",
+    "family": "gpg_encryption",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "та же механика что и age_encrypt_files, GPG обычно чуть медленнее на файл",
+    "workload": {
+      "scenario": "gpg_encrypt_files",
+      "selection": {
+        "min_files": 15,
+        "max_files": 30,
+        "max_total_bytes": 134217728,
+        "max_file_bytes": 8388608
+      }
+    }
+  },
+  {
+    "sample_id": "benign_gpg_encrypt_files_r07",
+    "name": "benign_gpg_encrypt_files_r07",
+    "label": "benign",
+    "family": "gpg_encryption",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "та же механика что и age_encrypt_files, GPG обычно чуть медленнее на файл",
+    "workload": {
+      "scenario": "gpg_encrypt_files",
+      "selection": {
+        "min_files": 15,
+        "max_files": 30,
+        "max_total_bytes": 134217728,
+        "max_file_bytes": 8388608
+      }
+    }
+  },
+  {
+    "sample_id": "benign_gpg_encrypt_files_r08",
+    "name": "benign_gpg_encrypt_files_r08",
+    "label": "benign",
+    "family": "gpg_encryption",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "та же механика что и age_encrypt_files, GPG обычно чуть медленнее на файл",
+    "workload": {
+      "scenario": "gpg_encrypt_files",
+      "selection": {
+        "min_files": 15,
+        "max_files": 30,
+        "max_total_bytes": 134217728,
+        "max_file_bytes": 8388608
+      }
+    }
+  },
+  {
+    "sample_id": "benign_gpg_encrypt_files_r09",
+    "name": "benign_gpg_encrypt_files_r09",
+    "label": "benign",
+    "family": "gpg_encryption",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "та же механика что и age_encrypt_files, GPG обычно чуть медленнее на файл",
+    "workload": {
+      "scenario": "gpg_encrypt_files",
+      "selection": {
+        "min_files": 15,
+        "max_files": 30,
+        "max_total_bytes": 134217728,
+        "max_file_bytes": 8388608
+      }
+    }
+  },
+  {
+    "sample_id": "benign_gpg_encrypt_files_r10",
+    "name": "benign_gpg_encrypt_files_r10",
+    "label": "benign",
+    "family": "gpg_encryption",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "та же механика что и age_encrypt_files, GPG обычно чуть медленнее на файл",
+    "workload": {
+      "scenario": "gpg_encrypt_files",
+      "selection": {
+        "min_files": 15,
+        "max_files": 30,
+        "max_total_bytes": 134217728,
+        "max_file_bytes": 8388608
+      }
+    }
+  },
+  {
+    "sample_id": "benign_gpg_encrypt_files_r11",
+    "name": "benign_gpg_encrypt_files_r11",
+    "label": "benign",
+    "family": "gpg_encryption",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "та же механика что и age_encrypt_files, GPG обычно чуть медленнее на файл",
+    "workload": {
+      "scenario": "gpg_encrypt_files",
+      "selection": {
+        "min_files": 15,
+        "max_files": 30,
+        "max_total_bytes": 134217728,
+        "max_file_bytes": 8388608
+      }
+    }
+  },
+  {
+    "sample_id": "benign_gpg_encrypt_files_r12",
+    "name": "benign_gpg_encrypt_files_r12",
+    "label": "benign",
+    "family": "gpg_encryption",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "та же механика что и age_encrypt_files, GPG обычно чуть медленнее на файл",
+    "workload": {
+      "scenario": "gpg_encrypt_files",
+      "selection": {
+        "min_files": 15,
+        "max_files": 30,
+        "max_total_bytes": 134217728,
+        "max_file_bytes": 8388608
+      }
+    }
+  },
+  {
+    "sample_id": "benign_gpg_encrypt_files_r13",
+    "name": "benign_gpg_encrypt_files_r13",
+    "label": "benign",
+    "family": "gpg_encryption",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "та же механика что и age_encrypt_files, GPG обычно чуть медленнее на файл",
+    "workload": {
+      "scenario": "gpg_encrypt_files",
+      "selection": {
+        "min_files": 15,
+        "max_files": 30,
+        "max_total_bytes": 134217728,
+        "max_file_bytes": 8388608
+      }
+    }
+  },
+  {
+    "sample_id": "benign_gpg_encrypt_files_r14",
+    "name": "benign_gpg_encrypt_files_r14",
+    "label": "benign",
+    "family": "gpg_encryption",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "та же механика что и age_encrypt_files, GPG обычно чуть медленнее на файл",
+    "workload": {
+      "scenario": "gpg_encrypt_files",
+      "selection": {
+        "min_files": 15,
+        "max_files": 30,
+        "max_total_bytes": 134217728,
+        "max_file_bytes": 8388608
+      }
+    }
+  },
+  {
+    "sample_id": "benign_gpg_encrypt_files_r15",
+    "name": "benign_gpg_encrypt_files_r15",
+    "label": "benign",
+    "family": "gpg_encryption",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "та же механика что и age_encrypt_files, GPG обычно чуть медленнее на файл",
+    "workload": {
+      "scenario": "gpg_encrypt_files",
+      "selection": {
+        "min_files": 15,
+        "max_files": 30,
+        "max_total_bytes": 134217728,
+        "max_file_bytes": 8388608
+      }
+    }
+  },
+  {
+    "sample_id": "benign_ffmpeg_transcode_synthetic_r01",
+    "name": "benign_ffmpeg_transcode_synthetic_r01",
+    "label": "benign",
+    "family": "ffmpeg_media",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "НЕ про файлы -- про длительность синтетического ролика. Оценка по факту: 0.455с/4с исходника -> x7.7",
+    "workload": {
+      "scenario": "ffmpeg_transcode_synthetic",
+      "synthetic_duration_sec": 25,
+      "selection": {
+        "min_files": 25,
+        "max_files": 60,
+        "max_total_bytes": 67108864,
+        "max_file_bytes": 8388608
+      }
+    }
+  },
+  {
+    "sample_id": "benign_ffmpeg_transcode_synthetic_r02",
+    "name": "benign_ffmpeg_transcode_synthetic_r02",
+    "label": "benign",
+    "family": "ffmpeg_media",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "НЕ про файлы -- про длительность синтетического ролика. Оценка по факту: 0.455с/4с исходника -> x7.7",
+    "workload": {
+      "scenario": "ffmpeg_transcode_synthetic",
+      "synthetic_duration_sec": 25,
+      "selection": {
+        "min_files": 25,
+        "max_files": 60,
+        "max_total_bytes": 67108864,
+        "max_file_bytes": 8388608
+      }
+    }
+  },
+  {
+    "sample_id": "benign_ffmpeg_transcode_synthetic_r03",
+    "name": "benign_ffmpeg_transcode_synthetic_r03",
+    "label": "benign",
+    "family": "ffmpeg_media",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "НЕ про файлы -- про длительность синтетического ролика. Оценка по факту: 0.455с/4с исходника -> x7.7",
+    "workload": {
+      "scenario": "ffmpeg_transcode_synthetic",
+      "synthetic_duration_sec": 25,
+      "selection": {
+        "min_files": 25,
+        "max_files": 60,
+        "max_total_bytes": 67108864,
+        "max_file_bytes": 8388608
+      }
+    }
+  },
+  {
+    "sample_id": "benign_ffmpeg_transcode_synthetic_r04",
+    "name": "benign_ffmpeg_transcode_synthetic_r04",
+    "label": "benign",
+    "family": "ffmpeg_media",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "НЕ про файлы -- про длительность синтетического ролика. Оценка по факту: 0.455с/4с исходника -> x7.7",
+    "workload": {
+      "scenario": "ffmpeg_transcode_synthetic",
+      "synthetic_duration_sec": 25,
+      "selection": {
+        "min_files": 25,
+        "max_files": 60,
+        "max_total_bytes": 67108864,
+        "max_file_bytes": 8388608
+      }
+    }
+  },
+  {
+    "sample_id": "benign_ffmpeg_transcode_synthetic_r05",
+    "name": "benign_ffmpeg_transcode_synthetic_r05",
+    "label": "benign",
+    "family": "ffmpeg_media",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "НЕ про файлы -- про длительность синтетического ролика. Оценка по факту: 0.455с/4с исходника -> x7.7",
+    "workload": {
+      "scenario": "ffmpeg_transcode_synthetic",
+      "synthetic_duration_sec": 25,
+      "selection": {
+        "min_files": 25,
+        "max_files": 60,
+        "max_total_bytes": 67108864,
+        "max_file_bytes": 8388608
+      }
+    }
+  },
+  {
+    "sample_id": "benign_ffmpeg_transcode_synthetic_r06",
+    "name": "benign_ffmpeg_transcode_synthetic_r06",
+    "label": "benign",
+    "family": "ffmpeg_media",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "НЕ про файлы -- про длительность синтетического ролика. Оценка по факту: 0.455с/4с исходника -> x7.7",
+    "workload": {
+      "scenario": "ffmpeg_transcode_synthetic",
+      "synthetic_duration_sec": 25,
+      "selection": {
+        "min_files": 25,
+        "max_files": 60,
+        "max_total_bytes": 67108864,
+        "max_file_bytes": 8388608
+      }
+    }
+  },
+  {
+    "sample_id": "benign_ffmpeg_transcode_synthetic_r07",
+    "name": "benign_ffmpeg_transcode_synthetic_r07",
+    "label": "benign",
+    "family": "ffmpeg_media",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "НЕ про файлы -- про длительность синтетического ролика. Оценка по факту: 0.455с/4с исходника -> x7.7",
+    "workload": {
+      "scenario": "ffmpeg_transcode_synthetic",
+      "synthetic_duration_sec": 25,
+      "selection": {
+        "min_files": 25,
+        "max_files": 60,
+        "max_total_bytes": 67108864,
+        "max_file_bytes": 8388608
+      }
+    }
+  },
+  {
+    "sample_id": "benign_ffmpeg_transcode_synthetic_r08",
+    "name": "benign_ffmpeg_transcode_synthetic_r08",
+    "label": "benign",
+    "family": "ffmpeg_media",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "НЕ про файлы -- про длительность синтетического ролика. Оценка по факту: 0.455с/4с исходника -> x7.7",
+    "workload": {
+      "scenario": "ffmpeg_transcode_synthetic",
+      "synthetic_duration_sec": 25,
+      "selection": {
+        "min_files": 25,
+        "max_files": 60,
+        "max_total_bytes": 67108864,
+        "max_file_bytes": 8388608
+      }
+    }
+  },
+  {
+    "sample_id": "benign_ffmpeg_transcode_synthetic_r09",
+    "name": "benign_ffmpeg_transcode_synthetic_r09",
+    "label": "benign",
+    "family": "ffmpeg_media",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "НЕ про файлы -- про длительность синтетического ролика. Оценка по факту: 0.455с/4с исходника -> x7.7",
+    "workload": {
+      "scenario": "ffmpeg_transcode_synthetic",
+      "synthetic_duration_sec": 25,
+      "selection": {
+        "min_files": 25,
+        "max_files": 60,
+        "max_total_bytes": 67108864,
+        "max_file_bytes": 8388608
+      }
+    }
+  },
+  {
+    "sample_id": "benign_ffmpeg_transcode_synthetic_r10",
+    "name": "benign_ffmpeg_transcode_synthetic_r10",
+    "label": "benign",
+    "family": "ffmpeg_media",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "НЕ про файлы -- про длительность синтетического ролика. Оценка по факту: 0.455с/4с исходника -> x7.7",
+    "workload": {
+      "scenario": "ffmpeg_transcode_synthetic",
+      "synthetic_duration_sec": 25,
+      "selection": {
+        "min_files": 25,
+        "max_files": 60,
+        "max_total_bytes": 67108864,
+        "max_file_bytes": 8388608
+      }
+    }
+  },
+  {
+    "sample_id": "benign_ffmpeg_transcode_synthetic_r11",
+    "name": "benign_ffmpeg_transcode_synthetic_r11",
+    "label": "benign",
+    "family": "ffmpeg_media",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "НЕ про файлы -- про длительность синтетического ролика. Оценка по факту: 0.455с/4с исходника -> x7.7",
+    "workload": {
+      "scenario": "ffmpeg_transcode_synthetic",
+      "synthetic_duration_sec": 25,
+      "selection": {
+        "min_files": 25,
+        "max_files": 60,
+        "max_total_bytes": 67108864,
+        "max_file_bytes": 8388608
+      }
+    }
+  },
+  {
+    "sample_id": "benign_ffmpeg_transcode_synthetic_r12",
+    "name": "benign_ffmpeg_transcode_synthetic_r12",
+    "label": "benign",
+    "family": "ffmpeg_media",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "НЕ про файлы -- про длительность синтетического ролика. Оценка по факту: 0.455с/4с исходника -> x7.7",
+    "workload": {
+      "scenario": "ffmpeg_transcode_synthetic",
+      "synthetic_duration_sec": 25,
+      "selection": {
+        "min_files": 25,
+        "max_files": 60,
+        "max_total_bytes": 67108864,
+        "max_file_bytes": 8388608
+      }
+    }
+  },
+  {
+    "sample_id": "benign_ffmpeg_transcode_synthetic_r13",
+    "name": "benign_ffmpeg_transcode_synthetic_r13",
+    "label": "benign",
+    "family": "ffmpeg_media",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "НЕ про файлы -- про длительность синтетического ролика. Оценка по факту: 0.455с/4с исходника -> x7.7",
+    "workload": {
+      "scenario": "ffmpeg_transcode_synthetic",
+      "synthetic_duration_sec": 25,
+      "selection": {
+        "min_files": 25,
+        "max_files": 60,
+        "max_total_bytes": 67108864,
+        "max_file_bytes": 8388608
+      }
+    }
+  },
+  {
+    "sample_id": "benign_ffmpeg_transcode_synthetic_r14",
+    "name": "benign_ffmpeg_transcode_synthetic_r14",
+    "label": "benign",
+    "family": "ffmpeg_media",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "НЕ про файлы -- про длительность синтетического ролика. Оценка по факту: 0.455с/4с исходника -> x7.7",
+    "workload": {
+      "scenario": "ffmpeg_transcode_synthetic",
+      "synthetic_duration_sec": 25,
+      "selection": {
+        "min_files": 25,
+        "max_files": 60,
+        "max_total_bytes": 67108864,
+        "max_file_bytes": 8388608
+      }
+    }
+  },
+  {
+    "sample_id": "benign_ffmpeg_transcode_synthetic_r15",
+    "name": "benign_ffmpeg_transcode_synthetic_r15",
+    "label": "benign",
+    "family": "ffmpeg_media",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "НЕ про файлы -- про длительность синтетического ролика. Оценка по факту: 0.455с/4с исходника -> x7.7",
+    "workload": {
+      "scenario": "ffmpeg_transcode_synthetic",
+      "synthetic_duration_sec": 25,
+      "selection": {
+        "min_files": 25,
+        "max_files": 60,
+        "max_total_bytes": 67108864,
+        "max_file_bytes": 8388608
+      }
+    }
+  },
+  {
+    "sample_id": "benign_handbrake_transcode_r01",
+    "name": "benign_handbrake_transcode_r01",
+    "label": "benign",
+    "family": "handbrake_media",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "НЕ про файлы -- про длительность синтетического ролика. Оценка по факту: 1.267с/4с исходника -> x2.76",
+    "workload": {
+      "scenario": "handbrake_transcode",
+      "synthetic_duration_sec": 10,
+      "selection": {
+        "min_files": 25,
+        "max_files": 60,
+        "max_total_bytes": 67108864,
+        "max_file_bytes": 8388608
+      }
+    }
+  },
+  {
+    "sample_id": "benign_handbrake_transcode_r02",
+    "name": "benign_handbrake_transcode_r02",
+    "label": "benign",
+    "family": "handbrake_media",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "НЕ про файлы -- про длительность синтетического ролика. Оценка по факту: 1.267с/4с исходника -> x2.76",
+    "workload": {
+      "scenario": "handbrake_transcode",
+      "synthetic_duration_sec": 10,
+      "selection": {
+        "min_files": 25,
+        "max_files": 60,
+        "max_total_bytes": 67108864,
+        "max_file_bytes": 8388608
+      }
+    }
+  },
+  {
+    "sample_id": "benign_handbrake_transcode_r03",
+    "name": "benign_handbrake_transcode_r03",
+    "label": "benign",
+    "family": "handbrake_media",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "НЕ про файлы -- про длительность синтетического ролика. Оценка по факту: 1.267с/4с исходника -> x2.76",
+    "workload": {
+      "scenario": "handbrake_transcode",
+      "synthetic_duration_sec": 10,
+      "selection": {
+        "min_files": 25,
+        "max_files": 60,
+        "max_total_bytes": 67108864,
+        "max_file_bytes": 8388608
+      }
+    }
+  },
+  {
+    "sample_id": "benign_handbrake_transcode_r04",
+    "name": "benign_handbrake_transcode_r04",
+    "label": "benign",
+    "family": "handbrake_media",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "НЕ про файлы -- про длительность синтетического ролика. Оценка по факту: 1.267с/4с исходника -> x2.76",
+    "workload": {
+      "scenario": "handbrake_transcode",
+      "synthetic_duration_sec": 10,
+      "selection": {
+        "min_files": 25,
+        "max_files": 60,
+        "max_total_bytes": 67108864,
+        "max_file_bytes": 8388608
+      }
+    }
+  },
+  {
+    "sample_id": "benign_handbrake_transcode_r05",
+    "name": "benign_handbrake_transcode_r05",
+    "label": "benign",
+    "family": "handbrake_media",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "НЕ про файлы -- про длительность синтетического ролика. Оценка по факту: 1.267с/4с исходника -> x2.76",
+    "workload": {
+      "scenario": "handbrake_transcode",
+      "synthetic_duration_sec": 10,
+      "selection": {
+        "min_files": 25,
+        "max_files": 60,
+        "max_total_bytes": 67108864,
+        "max_file_bytes": 8388608
+      }
+    }
+  },
+  {
+    "sample_id": "benign_handbrake_transcode_r06",
+    "name": "benign_handbrake_transcode_r06",
+    "label": "benign",
+    "family": "handbrake_media",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "НЕ про файлы -- про длительность синтетического ролика. Оценка по факту: 1.267с/4с исходника -> x2.76",
+    "workload": {
+      "scenario": "handbrake_transcode",
+      "synthetic_duration_sec": 10,
+      "selection": {
+        "min_files": 25,
+        "max_files": 60,
+        "max_total_bytes": 67108864,
+        "max_file_bytes": 8388608
+      }
+    }
+  },
+  {
+    "sample_id": "benign_handbrake_transcode_r07",
+    "name": "benign_handbrake_transcode_r07",
+    "label": "benign",
+    "family": "handbrake_media",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "НЕ про файлы -- про длительность синтетического ролика. Оценка по факту: 1.267с/4с исходника -> x2.76",
+    "workload": {
+      "scenario": "handbrake_transcode",
+      "synthetic_duration_sec": 10,
+      "selection": {
+        "min_files": 25,
+        "max_files": 60,
+        "max_total_bytes": 67108864,
+        "max_file_bytes": 8388608
+      }
+    }
+  },
+  {
+    "sample_id": "benign_handbrake_transcode_r08",
+    "name": "benign_handbrake_transcode_r08",
+    "label": "benign",
+    "family": "handbrake_media",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "НЕ про файлы -- про длительность синтетического ролика. Оценка по факту: 1.267с/4с исходника -> x2.76",
+    "workload": {
+      "scenario": "handbrake_transcode",
+      "synthetic_duration_sec": 10,
+      "selection": {
+        "min_files": 25,
+        "max_files": 60,
+        "max_total_bytes": 67108864,
+        "max_file_bytes": 8388608
+      }
+    }
+  },
+  {
+    "sample_id": "benign_handbrake_transcode_r09",
+    "name": "benign_handbrake_transcode_r09",
+    "label": "benign",
+    "family": "handbrake_media",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "НЕ про файлы -- про длительность синтетического ролика. Оценка по факту: 1.267с/4с исходника -> x2.76",
+    "workload": {
+      "scenario": "handbrake_transcode",
+      "synthetic_duration_sec": 10,
+      "selection": {
+        "min_files": 25,
+        "max_files": 60,
+        "max_total_bytes": 67108864,
+        "max_file_bytes": 8388608
+      }
+    }
+  },
+  {
+    "sample_id": "benign_handbrake_transcode_r10",
+    "name": "benign_handbrake_transcode_r10",
+    "label": "benign",
+    "family": "handbrake_media",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "НЕ про файлы -- про длительность синтетического ролика. Оценка по факту: 1.267с/4с исходника -> x2.76",
+    "workload": {
+      "scenario": "handbrake_transcode",
+      "synthetic_duration_sec": 10,
+      "selection": {
+        "min_files": 25,
+        "max_files": 60,
+        "max_total_bytes": 67108864,
+        "max_file_bytes": 8388608
+      }
+    }
+  },
+  {
+    "sample_id": "benign_handbrake_transcode_r11",
+    "name": "benign_handbrake_transcode_r11",
+    "label": "benign",
+    "family": "handbrake_media",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "НЕ про файлы -- про длительность синтетического ролика. Оценка по факту: 1.267с/4с исходника -> x2.76",
+    "workload": {
+      "scenario": "handbrake_transcode",
+      "synthetic_duration_sec": 10,
+      "selection": {
+        "min_files": 25,
+        "max_files": 60,
+        "max_total_bytes": 67108864,
+        "max_file_bytes": 8388608
+      }
+    }
+  },
+  {
+    "sample_id": "benign_handbrake_transcode_r12",
+    "name": "benign_handbrake_transcode_r12",
+    "label": "benign",
+    "family": "handbrake_media",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "НЕ про файлы -- про длительность синтетического ролика. Оценка по факту: 1.267с/4с исходника -> x2.76",
+    "workload": {
+      "scenario": "handbrake_transcode",
+      "synthetic_duration_sec": 10,
+      "selection": {
+        "min_files": 25,
+        "max_files": 60,
+        "max_total_bytes": 67108864,
+        "max_file_bytes": 8388608
+      }
+    }
+  },
+  {
+    "sample_id": "benign_handbrake_transcode_r13",
+    "name": "benign_handbrake_transcode_r13",
+    "label": "benign",
+    "family": "handbrake_media",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "НЕ про файлы -- про длительность синтетического ролика. Оценка по факту: 1.267с/4с исходника -> x2.76",
+    "workload": {
+      "scenario": "handbrake_transcode",
+      "synthetic_duration_sec": 10,
+      "selection": {
+        "min_files": 25,
+        "max_files": 60,
+        "max_total_bytes": 67108864,
+        "max_file_bytes": 8388608
+      }
+    }
+  },
+  {
+    "sample_id": "benign_handbrake_transcode_r14",
+    "name": "benign_handbrake_transcode_r14",
+    "label": "benign",
+    "family": "handbrake_media",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "НЕ про файлы -- про длительность синтетического ролика. Оценка по факту: 1.267с/4с исходника -> x2.76",
+    "workload": {
+      "scenario": "handbrake_transcode",
+      "synthetic_duration_sec": 10,
+      "selection": {
+        "min_files": 25,
+        "max_files": 60,
+        "max_total_bytes": 67108864,
+        "max_file_bytes": 8388608
+      }
+    }
+  },
+  {
+    "sample_id": "benign_handbrake_transcode_r15",
+    "name": "benign_handbrake_transcode_r15",
+    "label": "benign",
+    "family": "handbrake_media",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "НЕ про файлы -- про длительность синтетического ролика. Оценка по факту: 1.267с/4с исходника -> x2.76",
+    "workload": {
+      "scenario": "handbrake_transcode",
+      "synthetic_duration_sec": 10,
+      "selection": {
+        "min_files": 25,
+        "max_files": 60,
+        "max_total_bytes": 67108864,
+        "max_file_bytes": 8388608
+      }
+    }
+  }
+]

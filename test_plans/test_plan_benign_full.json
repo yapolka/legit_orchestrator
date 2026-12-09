@@ -1,0 +1,499 @@
+[
+  {
+    "sample_id": "benign_7zip_create_001",
+    "name": "benign_7zip_create_001",
+    "label": "benign",
+    "family": "7zip_archiver",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "workload": {
+      "scenario": "7zip_create_7z",
+      "selection": {
+        "min_files": 25,
+        "max_files": 60,
+        "max_total_bytes": 67108864,
+        "max_file_bytes": 8388608
+      }
+    }
+  },
+  {
+    "sample_id": "benign_7zip_extract_001",
+    "name": "benign_7zip_extract_001",
+    "label": "benign",
+    "family": "7zip_archiver",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "workload": {
+      "scenario": "7zip_extract_7z",
+      "selection": {
+        "min_files": 25,
+        "max_files": 60,
+        "max_total_bytes": 67108864,
+        "max_file_bytes": 8388608
+      }
+    }
+  },
+  {
+    "sample_id": "benign_peazip_create_001",
+    "name": "benign_peazip_create_001",
+    "label": "benign",
+    "family": "peazip_archiver",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "workload": {
+      "scenario": "peazip_create_zip",
+      "selection": {
+        "min_files": 25,
+        "max_files": 60,
+        "max_total_bytes": 67108864,
+        "max_file_bytes": 8388608
+      }
+    }
+  },
+  {
+    "sample_id": "benign_peazip_extract_001",
+    "name": "benign_peazip_extract_001",
+    "label": "benign",
+    "family": "peazip_archiver",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "workload": {
+      "scenario": "peazip_extract_zip",
+      "selection": {
+        "min_files": 25,
+        "max_files": 60,
+        "max_total_bytes": 67108864,
+        "max_file_bytes": 8388608
+      }
+    }
+  },
+  {
+    "sample_id": "benign_nanazip_create_001",
+    "name": "benign_nanazip_create_001",
+    "label": "benign",
+    "family": "nanazip_archiver",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "workload": {
+      "scenario": "nanazip_create_7z",
+      "selection": {
+        "min_files": 25,
+        "max_files": 60,
+        "max_total_bytes": 67108864,
+        "max_file_bytes": 8388608
+      }
+    }
+  },
+  {
+    "sample_id": "benign_tar_create_001",
+    "name": "benign_tar_create_001",
+    "label": "benign",
+    "family": "tar_builtin",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "workload": {
+      "scenario": "tar_create",
+      "selection": {
+        "min_files": 25,
+        "max_files": 90,
+        "max_total_bytes": 96468992,
+        "max_file_bytes": 16777216
+      }
+    }
+  },
+  {
+    "sample_id": "benign_robocopy_mirror_001",
+    "name": "benign_robocopy_mirror_001",
+    "label": "benign",
+    "family": "robocopy_builtin",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "workload": {
+      "scenario": "robocopy_mirror",
+      "selection": {
+        "min_files": 25,
+        "max_files": 90,
+        "max_total_bytes": 96468992,
+        "max_file_bytes": 16777216
+      }
+    }
+  },
+  {
+    "sample_id": "benign_rclone_copy_001",
+    "name": "benign_rclone_copy_001",
+    "label": "benign",
+    "family": "rclone_sync",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "workload": {
+      "scenario": "rclone_copy_local",
+      "selection": {
+        "min_files": 25,
+        "max_files": 60,
+        "max_total_bytes": 67108864,
+        "max_file_bytes": 8388608
+      }
+    }
+  },
+  {
+    "sample_id": "benign_restic_backup_001",
+    "name": "benign_restic_backup_001",
+    "label": "benign",
+    "family": "restic_backup",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "workload": {
+      "scenario": "restic_backup",
+      "selection": {
+        "min_files": 25,
+        "max_files": 60,
+        "max_total_bytes": 67108864,
+        "max_file_bytes": 8388608
+      }
+    }
+  },
+  {
+    "sample_id": "benign_kopia_snapshot_001",
+    "name": "benign_kopia_snapshot_001",
+    "label": "benign",
+    "family": "kopia_backup",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "workload": {
+      "scenario": "kopia_snapshot",
+      "selection": {
+        "min_files": 25,
+        "max_files": 60,
+        "max_total_bytes": 67108864,
+        "max_file_bytes": 8388608
+      }
+    }
+  },
+  {
+    "sample_id": "benign_ffmpeg_transcode_001",
+    "name": "benign_ffmpeg_transcode_001",
+    "label": "benign",
+    "family": "ffmpeg_media",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "workload": {
+      "scenario": "ffmpeg_transcode_synthetic",
+      "selection": {
+        "min_files": 25,
+        "max_files": 60,
+        "max_total_bytes": 67108864,
+        "max_file_bytes": 8388608
+      }
+    }
+  },
+  {
+    "sample_id": "benign_handbrake_transcode_001",
+    "name": "benign_handbrake_transcode_001",
+    "label": "benign",
+    "family": "handbrake_media",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "workload": {
+      "scenario": "handbrake_transcode",
+      "selection": {
+        "min_files": 25,
+        "max_files": 60,
+        "max_total_bytes": 67108864,
+        "max_file_bytes": 8388608
+      }
+    }
+  },
+  {
+    "sample_id": "benign_git_init_commit_001",
+    "name": "benign_git_init_commit_001",
+    "label": "benign",
+    "family": "git_dev",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "workload": {
+      "scenario": "git_init_commit",
+      "selection": {
+        "min_files": 25,
+        "max_files": 60,
+        "max_total_bytes": 67108864,
+        "max_file_bytes": 8388608
+      }
+    }
+  },
+  {
+    "sample_id": "benign_tar_extract_001",
+    "name": "benign_tar_extract_001",
+    "label": "benign",
+    "family": "tar_builtin",
+    "duration_sec": 900,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "workload": {
+      "scenario": "tar_extract",
+      "selection": {
+        "min_files": 100,
+        "max_files": 250,
+        "max_total_bytes": 268435456,
+        "max_file_bytes": 8388608
+      }
+    }
+  },
+  {
+    "sample_id": "benign_makecab_create_001",
+    "name": "benign_makecab_create_001",
+    "label": "benign",
+    "family": "makecab_builtin",
+    "duration_sec": 900,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "workload": {
+      "scenario": "makecab_create",
+      "selection": {
+        "min_files": 100,
+        "max_files": 250,
+        "max_total_bytes": 268435456,
+        "max_file_bytes": 8388608
+      }
+    }
+  },
+  {
+    "sample_id": "benign_expand_extract_001",
+    "name": "benign_expand_extract_001",
+    "label": "benign",
+    "family": "expand_builtin",
+    "duration_sec": 900,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "workload": {
+      "scenario": "expand_extract",
+      "selection": {
+        "min_files": 100,
+        "max_files": 250,
+        "max_total_bytes": 268435456,
+        "max_file_bytes": 8388608
+      }
+    }
+  },
+  {
+    "sample_id": "benign_xcopy_tree_001",
+    "name": "benign_xcopy_tree_001",
+    "label": "benign",
+    "family": "xcopy_builtin",
+    "duration_sec": 900,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "workload": {
+      "scenario": "xcopy_tree",
+      "selection": {
+        "min_files": 100,
+        "max_files": 250,
+        "max_total_bytes": 268435456,
+        "max_file_bytes": 8388608
+      }
+    }
+  },
+  {
+    "sample_id": "benign_powershell_bulk_rename_001",
+    "name": "benign_powershell_bulk_rename_001",
+    "label": "benign",
+    "family": "powershell_rename",
+    "duration_sec": 900,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "workload": {
+      "scenario": "powershell_bulk_rename",
+      "selection": {
+        "min_files": 100,
+        "max_files": 250,
+        "max_total_bytes": 268435456,
+        "max_file_bytes": 8388608
+      }
+    }
+  },
+  {
+    "sample_id": "benign_7zip_create_encrypted_001",
+    "name": "benign_7zip_create_encrypted_001",
+    "label": "benign",
+    "family": "7zip_archiver_encrypted",
+    "duration_sec": 900,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "workload": {
+      "scenario": "7zip_create_7z_encrypted",
+      "selection": {
+        "min_files": 100,
+        "max_files": 250,
+        "max_total_bytes": 268435456,
+        "max_file_bytes": 8388608
+      }
+    }
+  },
+  {
+    "sample_id": "benign_winrar_create_encrypted_001",
+    "name": "benign_winrar_create_encrypted_001",
+    "label": "benign",
+    "family": "winrar_archiver_encrypted",
+    "duration_sec": 900,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "workload": {
+      "__comment__": "Только если WinRAR реально установлен на VM (см. provision_clean.ps1, секция 3) -- иначе resolve_tool() упадёт с FileNotFoundError на этом сэмпле, остальные не затронет.",
+      "scenario": "winrar_create_rar_encrypted",
+      "selection": {
+        "min_files": 100,
+        "max_files": 250,
+        "max_total_bytes": 268435456,
+        "max_file_bytes": 8388608
+      }
+    }
+  },
+  {
+    "sample_id": "benign_rclone_crypt_001",
+    "name": "benign_rclone_crypt_001",
+    "label": "benign",
+    "family": "rclone_crypt",
+    "duration_sec": 900,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "workload": {
+      "__comment__": "ЭКСПЕРИМЕНТАЛЬНО -- проверь синтаксис crypt connection-string на своей версии rclone перед массовым прогоном (см. комментарий в clean_workload.py).",
+      "scenario": "rclone_crypt_copy",
+      "selection": {
+        "min_files": 100,
+        "max_files": 250,
+        "max_total_bytes": 268435456,
+        "max_file_bytes": 8388608
+      }
+    }
+  },
+  {
+    "sample_id": "benign_age_encrypt_001",
+    "name": "benign_age_encrypt_001",
+    "label": "benign",
+    "family": "age_encryption",
+    "duration_sec": 900,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "workload": {
+      "scenario": "age_encrypt_files",
+      "selection": {
+        "min_files": 50,
+        "max_files": 200,
+        "max_total_bytes": 134217728,
+        "max_file_bytes": 8388608
+      }
+    }
+  },
+  {
+    "sample_id": "benign_gpg_encrypt_001",
+    "name": "benign_gpg_encrypt_001",
+    "label": "benign",
+    "family": "gpg_encryption",
+    "duration_sec": 900,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "workload": {
+      "scenario": "gpg_encrypt_files",
+      "selection": {
+        "min_files": 50,
+        "max_files": 200,
+        "max_total_bytes": 134217728,
+        "max_file_bytes": 8388608
+      }
+    }
+  },
+  {
+    "sample_id": "benign_multi_batch_tar_001",
+    "name": "benign_multi_batch_tar_001",
+    "label": "benign",
+    "family": "tar_builtin_windowed",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "workload": {
+      "scenario": "multi_batch_random",
+      "base_scenario": "tar_create",
+      "batches": [
+        3,
+        6
+      ],
+      "batch_gap_sec": [
+        3,
+        15
+      ],
+      "selection": {
+        "min_files": 15,
+        "max_files": 35,
+        "max_total_bytes": 33554432,
+        "max_file_bytes": 8388608
+      }
+    }
+  },
+  {
+    "sample_id": "benign_multi_batch_robocopy_001",
+    "name": "benign_multi_batch_robocopy_001",
+    "label": "benign",
+    "family": "robocopy_windowed",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "workload": {
+      "scenario": "multi_batch_random",
+      "base_scenario": "robocopy_mirror",
+      "batches": [
+        3,
+        5
+      ],
+      "batch_gap_sec": [
+        5,
+        20
+      ],
+      "selection": {
+        "min_files": 15,
+        "max_files": 35,
+        "max_total_bytes": 33554432,
+        "max_file_bytes": 8388608
+      }
+    }
+  },
+  {
+    "sample_id": "benign_multi_batch_7zip_encrypted_001",
+    "name": "benign_multi_batch_7zip_encrypted_001",
+    "label": "benign",
+    "family": "7zip_archiver_encrypted_windowed",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "workload": {
+      "scenario": "multi_batch_random",
+      "base_scenario": "7zip_create_7z_encrypted",
+      "batches": [
+        3,
+        5
+      ],
+      "batch_gap_sec": [
+        5,
+        20
+      ],
+      "selection": {
+        "min_files": 15,
+        "max_files": 35,
+        "max_total_bytes": 33554432,
+        "max_file_bytes": 8388608
+      }
+    }
+  }
+]

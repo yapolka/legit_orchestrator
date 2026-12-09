@@ -1,0 +1,10 @@
+15:51:32 [INFO] Конфиг загружен из /home/p-tomilova/Vm_Orcestr_clean/configs/vmware_config_a.json
+15:51:32 [INFO] test_plan загружен: 21 samples
+15:51:32 [INFO] --- Sample 1/21: benign_fastcopy_diff_v7fprobe_r01 ---
+15:51:32 [INFO] ============================================================
+15:51:32 [INFO] sample_id=benign_fastcopy_diff_v7fprobe_r01  run_id=f267f332-72bb-4e09-b431-2a928e8c19e3
+15:51:32 [INFO] ============================================================
+15:51:32 [INFO] Откат VM к snapshot 'clean_fc_20261022_1542' ...
+15:51:33 [INFO] Откат выполнен.
+15:51:33 [INFO] Запуск VM (nogui) ...
+15:51:34 [INFO] VM запущена. Ждём 40 сек начальной загрузки ...

@@ -1,0 +1,49 @@
+21:01:28 [INFO] Конфиг загружен из /home/p-tomilova/Vm_Orcestr_clean/configs/vmware_config_a.json
+21:01:28 [INFO] test_plan загружен: 1 samples
+21:01:28 [INFO] --- Sample 1/1: benign_tar_extract_sanity_001 ---
+21:01:28 [INFO] ============================================================
+21:01:28 [INFO] sample_id=benign_tar_extract_sanity_001  run_id=41dcdb7c-b145-4ae7-9a5b-44f5b0c275a8
+21:01:28 [INFO] ============================================================
+21:01:28 [INFO] Откат VM к snapshot 'Snapshot 18' ...
+21:01:29 [INFO] Откат выполнен.
+21:01:29 [INFO] Запуск VM (nogui) ...
+21:01:30 [INFO] VM запущена. Ждём 40 сек начальной загрузки ...
+21:02:10 [INFO] Ожидание VMware Tools (timeout=600s) ...
+21:02:13 [INFO] VMware Tools готовы (попытка 1).
+21:02:16 [INFO] Запуск в guest: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NonInteractive -Command New-Item -Path 'C:\runner' -ItemType Directory -Force | Out-Null
+21:02:18 [INFO] Директория в guest создана: C:\runner
+21:02:18 [INFO] Конфиг: sample_id=benign_tar_extract_sanity_001 duration=900s post_kill=30s vm_label=vm_a_5min
+21:02:18 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/tmp/_tmp_run_config_41dcdb7c-b145-4ae7-9a5b-44f5b0c275a8.json  ->  C:\runner\single_run_config.json
+21:02:18 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/guest_runner_poc.py  ->  C:\runner\guest_runner_poc.py
+21:02:19 [INFO] Свежий guest_runner скопирован в VM.
+21:02:19 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/clean_workload.py  ->  C:\runner\clean_workload.py
+21:02:20 [INFO] clean_workload.py скопирован в VM.
+21:02:20 [INFO] Запуск в guest: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NonInteractive -Command Start-Process -FilePath 'C:\Python311\python.exe' -ArgumentList @('C:\runner\guest_runner_poc.py','--config','C:\runner\single_run_config.json') -NoNewWindow -RedirectStandardOutput 'C:\runner\runner_stdout_41dcdb7c-b145-4ae7-9a5b-44f5b0c275a8.log' -RedirectStandardError 'C:\runner\runner_stderr_41dcdb7c-b145-4ae7-9a5b-44f5b0c275a8.log'
+21:02:22 [INFO] guest_runner запущен. Ждём READY_FOR_PULL ...
+21:02:29 [INFO] Диагностика: python.exe в процессах ✓
+21:02:29 [INFO] Ожидание READY_FOR_PULL.json (timeout=2400s) ...
+21:02:36 [INFO] READY_FOR_PULL.json найден!
+21:02:36 [INFO] Папка прогона: /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_tar_extract_sanity_001
+21:02:37 [INFO] Guest -> Host: C:\traces\41dcdb7c-b145-4ae7-9a5b-44f5b0c275a8\metadata.json  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_tar_extract_sanity_001/metadata.json
+21:02:38 [INFO]   OK: metadata.json → benign_tar_extract_sanity_001/
+21:02:39 [INFO] Guest -> Host: C:\traces\41dcdb7c-b145-4ae7-9a5b-44f5b0c275a8\smoke_test.json  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_tar_extract_sanity_001/smoke_test.json
+21:02:40 [INFO]   OK: smoke_test.json → benign_tar_extract_sanity_001/
+21:02:41 [INFO] Guest -> Host: C:\traces\41dcdb7c-b145-4ae7-9a5b-44f5b0c275a8\READY_FOR_PULL.json  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_tar_extract_sanity_001/READY_FOR_PULL.json
+21:02:42 [INFO]   OK: READY_FOR_PULL.json → benign_tar_extract_sanity_001/
+21:02:43 [INFO] Guest -> Host: C:\traces\41dcdb7c-b145-4ae7-9a5b-44f5b0c275a8\guest_runner.log  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_tar_extract_sanity_001/guest_runner.log
+21:02:43 [INFO]   OK: guest_runner.log → benign_tar_extract_sanity_001/
+21:02:44 [INFO] Guest -> Host: C:\traces\41dcdb7c-b145-4ae7-9a5b-44f5b0c275a8\markers.jsonl  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_tar_extract_sanity_001/trace/markers.jsonl
+21:02:45 [INFO]   OK: markers.jsonl → trace/
+21:02:46 [INFO] Guest -> Host: C:\traces\41dcdb7c-b145-4ae7-9a5b-44f5b0c275a8\benign_tar_extract_sanity_001_trace.xml  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_tar_extract_sanity_001/trace/benign_tar_extract_sanity_001_trace.xml
+21:02:57 [INFO]   OK: benign_tar_extract_sanity_001_trace.xml → trace/
+21:02:57 [INFO] Pull завершён: 6/6 файлов.
+21:02:57 [INFO] XML trace (по маркерам): 38266692 bytes
+21:02:57 [INFO] Артефакты сохранены: /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_tar_extract_sanity_001
+21:02:57 [INFO] events.txt создан: 10389486 bytes
+21:02:57 [INFO] Выключение VM (hard) ...
+21:02:58 [INFO] VM выключена.
+21:02:58 [INFO] Обнаружено 2 недостающих файлов, пробую disk-rescue...
+21:02:58 [INFO] disk-rescue: диск смонтирован (/tmp/vm_rescue_dwa8_mkh), забираю 2 файл(ов)...
+21:02:58 [WARNING] disk-rescue: C:\runner\runner_stdout_41dcdb7c-b145-4ae7-9a5b-44f5b0c275a8.log не найден и на диске
+21:02:58 [WARNING] disk-rescue: C:\runner\runner_stderr_41dcdb7c-b145-4ae7-9a5b-44f5b0c275a8.log не найден и на диске
+21:02:58 [INFO] Batch завершён: 1/1 успешно. Manifest: /home/p-tomilova/sns_runs_benigns/batch_manifest.json

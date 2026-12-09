@@ -1,0 +1,1565 @@
+16:25:50 [INFO] Конфиг загружен из /home/p-tomilova/Vm_Orcestr_clean/configs/vmware_config_a.json
+16:25:50 [INFO] test_plan загружен: 32 samples
+16:25:50 [INFO] --- Sample 1/32: benign_7zip_create_7z_001 ---
+16:25:50 [INFO] ============================================================
+16:25:50 [INFO] sample_id=benign_7zip_create_7z_001  run_id=5e806767-2bfb-4e30-8354-9a8ea65f7573
+16:25:50 [INFO] ============================================================
+16:25:50 [INFO] Откат VM к snapshot 'Snapshot 21' ...
+16:25:50 [INFO] Откат выполнен.
+16:25:50 [INFO] Запуск VM (nogui) ...
+16:25:51 [INFO] VM запущена. Ждём 40 сек начальной загрузки ...
+16:26:31 [INFO] Ожидание VMware Tools (timeout=600s) ...
+16:26:34 [INFO] VMware Tools готовы (попытка 1).
+16:26:37 [INFO] Запуск в guest: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NonInteractive -Command New-Item -Path 'C:\runner' -ItemType Directory -Force | Out-Null
+16:26:39 [INFO] Директория в guest создана: C:\runner
+16:26:39 [INFO] Конфиг: sample_id=benign_7zip_create_7z_001 duration=300s post_kill=30s vm_label=vm_a_5min
+16:26:39 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/tmp/_tmp_run_config_5e806767-2bfb-4e30-8354-9a8ea65f7573.json  ->  C:\runner\single_run_config.json
+16:26:40 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/guest_runner_poc.py  ->  C:\runner\guest_runner_poc.py
+16:26:41 [INFO] Свежий guest_runner скопирован в VM.
+16:26:41 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/clean_workload.py  ->  C:\runner\clean_workload.py
+16:26:41 [INFO] clean_workload.py скопирован в VM.
+16:26:41 [INFO] Запуск в guest: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NonInteractive -Command Start-Process -FilePath 'C:\Python311\python.exe' -ArgumentList @('C:\runner\guest_runner_poc.py','--config','C:\runner\single_run_config.json') -NoNewWindow -RedirectStandardOutput 'C:\runner\runner_stdout_5e806767-2bfb-4e30-8354-9a8ea65f7573.log' -RedirectStandardError 'C:\runner\runner_stderr_5e806767-2bfb-4e30-8354-9a8ea65f7573.log'
+16:26:43 [INFO] guest_runner запущен. Ждём READY_FOR_PULL ...
+16:26:51 [INFO] Диагностика: python.exe в процессах ✓
+16:26:51 [INFO] Ожидание READY_FOR_PULL.json (timeout=2400s) ...
+16:27:04 [INFO] READY_FOR_PULL.json найден!
+16:27:04 [INFO] Папка прогона: /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_7zip_create_7z_001
+16:27:05 [INFO] Guest -> Host: C:\traces\5e806767-2bfb-4e30-8354-9a8ea65f7573\metadata.json  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_7zip_create_7z_001/metadata.json
+16:27:05 [INFO]   OK: metadata.json → benign_7zip_create_7z_001/
+16:27:06 [INFO] Guest -> Host: C:\traces\5e806767-2bfb-4e30-8354-9a8ea65f7573\smoke_test.json  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_7zip_create_7z_001/smoke_test.json
+16:27:07 [INFO]   OK: smoke_test.json → benign_7zip_create_7z_001/
+16:27:08 [INFO] Guest -> Host: C:\traces\5e806767-2bfb-4e30-8354-9a8ea65f7573\READY_FOR_PULL.json  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_7zip_create_7z_001/READY_FOR_PULL.json
+16:27:09 [INFO]   OK: READY_FOR_PULL.json → benign_7zip_create_7z_001/
+16:27:10 [INFO] Guest -> Host: C:\traces\5e806767-2bfb-4e30-8354-9a8ea65f7573\guest_runner.log  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_7zip_create_7z_001/guest_runner.log
+16:27:11 [INFO]   OK: guest_runner.log → benign_7zip_create_7z_001/
+16:27:11 [INFO] Guest -> Host: C:\traces\5e806767-2bfb-4e30-8354-9a8ea65f7573\workload_manifest.json  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_7zip_create_7z_001/workload_manifest.json
+16:27:12 [INFO]   OK: workload_manifest.json → benign_7zip_create_7z_001/
+16:27:13 [INFO] Guest -> Host: C:\traces\5e806767-2bfb-4e30-8354-9a8ea65f7573\markers.jsonl  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_7zip_create_7z_001/trace/markers.jsonl
+16:27:14 [INFO]   OK: markers.jsonl → trace/
+16:27:15 [INFO] Guest -> Host: C:\traces\5e806767-2bfb-4e30-8354-9a8ea65f7573\benign_7zip_create_7z_001_trace.xml  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_7zip_create_7z_001/trace/benign_7zip_create_7z_001_trace.xml
+16:27:26 [INFO]   OK: benign_7zip_create_7z_001_trace.xml → trace/
+16:27:26 [INFO] Pull завершён: 7/7 файлов.
+16:27:26 [INFO] XML trace (по маркерам): 39671435 bytes
+16:27:26 [INFO] Артефакты сохранены: /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_7zip_create_7z_001
+16:27:26 [INFO] events.txt создан: 10576240 bytes
+16:27:26 [INFO] Выключение VM (hard) ...
+16:27:27 [INFO] VM выключена.
+16:27:27 [INFO] Обнаружено 2 недостающих файлов, пробую disk-rescue...
+16:27:27 [INFO] disk-rescue: диск смонтирован (/tmp/vm_rescue_aqy6m41c), забираю 2 файл(ов)...
+16:27:27 [INFO] disk-rescue: восстановлен runner_stdout_5e806767-2bfb-4e30-8354-9a8ea65f7573.log (0 bytes)
+16:27:27 [INFO] disk-rescue: восстановлен runner_stderr_5e806767-2bfb-4e30-8354-9a8ea65f7573.log (3478 bytes)
+16:27:27 [INFO] --- Sample 2/32: benign_7zip_extract_7z_001 ---
+16:27:27 [INFO] ============================================================
+16:27:27 [INFO] sample_id=benign_7zip_extract_7z_001  run_id=8604b885-2ace-4ac1-a9f3-90e69aadf60d
+16:27:27 [INFO] ============================================================
+16:27:27 [INFO] Откат VM к snapshot 'Snapshot 21' ...
+16:27:28 [INFO] Откат выполнен.
+16:27:28 [INFO] Запуск VM (nogui) ...
+16:27:29 [INFO] VM запущена. Ждём 40 сек начальной загрузки ...
+16:28:09 [INFO] Ожидание VMware Tools (timeout=600s) ...
+16:28:11 [INFO] VMware Tools готовы (попытка 1).
+16:28:14 [INFO] Запуск в guest: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NonInteractive -Command New-Item -Path 'C:\runner' -ItemType Directory -Force | Out-Null
+16:28:16 [INFO] Директория в guest создана: C:\runner
+16:28:16 [INFO] Конфиг: sample_id=benign_7zip_extract_7z_001 duration=300s post_kill=30s vm_label=vm_a_5min
+16:28:16 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/tmp/_tmp_run_config_8604b885-2ace-4ac1-a9f3-90e69aadf60d.json  ->  C:\runner\single_run_config.json
+16:28:17 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/guest_runner_poc.py  ->  C:\runner\guest_runner_poc.py
+16:28:18 [INFO] Свежий guest_runner скопирован в VM.
+16:28:18 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/clean_workload.py  ->  C:\runner\clean_workload.py
+16:28:19 [INFO] clean_workload.py скопирован в VM.
+16:28:19 [INFO] Запуск в guest: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NonInteractive -Command Start-Process -FilePath 'C:\Python311\python.exe' -ArgumentList @('C:\runner\guest_runner_poc.py','--config','C:\runner\single_run_config.json') -NoNewWindow -RedirectStandardOutput 'C:\runner\runner_stdout_8604b885-2ace-4ac1-a9f3-90e69aadf60d.log' -RedirectStandardError 'C:\runner\runner_stderr_8604b885-2ace-4ac1-a9f3-90e69aadf60d.log'
+16:28:21 [INFO] guest_runner запущен. Ждём READY_FOR_PULL ...
+16:28:28 [INFO] Диагностика: python.exe в процессах ✓
+16:28:28 [INFO] Ожидание READY_FOR_PULL.json (timeout=2400s) ...
+16:28:41 [INFO] READY_FOR_PULL.json найден!
+16:28:41 [INFO] Папка прогона: /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_7zip_extract_7z_001
+16:28:42 [INFO] Guest -> Host: C:\traces\8604b885-2ace-4ac1-a9f3-90e69aadf60d\metadata.json  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_7zip_extract_7z_001/metadata.json
+16:28:43 [INFO]   OK: metadata.json → benign_7zip_extract_7z_001/
+16:28:44 [INFO] Guest -> Host: C:\traces\8604b885-2ace-4ac1-a9f3-90e69aadf60d\smoke_test.json  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_7zip_extract_7z_001/smoke_test.json
+16:28:44 [INFO]   OK: smoke_test.json → benign_7zip_extract_7z_001/
+16:28:45 [INFO] Guest -> Host: C:\traces\8604b885-2ace-4ac1-a9f3-90e69aadf60d\READY_FOR_PULL.json  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_7zip_extract_7z_001/READY_FOR_PULL.json
+16:28:46 [INFO]   OK: READY_FOR_PULL.json → benign_7zip_extract_7z_001/
+16:28:47 [INFO] Guest -> Host: C:\traces\8604b885-2ace-4ac1-a9f3-90e69aadf60d\guest_runner.log  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_7zip_extract_7z_001/guest_runner.log
+16:28:48 [INFO]   OK: guest_runner.log → benign_7zip_extract_7z_001/
+16:28:49 [INFO] Guest -> Host: C:\traces\8604b885-2ace-4ac1-a9f3-90e69aadf60d\workload_manifest.json  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_7zip_extract_7z_001/workload_manifest.json
+16:28:50 [INFO]   OK: workload_manifest.json → benign_7zip_extract_7z_001/
+16:28:51 [INFO] Guest -> Host: C:\traces\8604b885-2ace-4ac1-a9f3-90e69aadf60d\markers.jsonl  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_7zip_extract_7z_001/trace/markers.jsonl
+16:28:51 [INFO]   OK: markers.jsonl → trace/
+16:28:52 [INFO] Guest -> Host: C:\traces\8604b885-2ace-4ac1-a9f3-90e69aadf60d\benign_7zip_extract_7z_001_trace.xml  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_7zip_extract_7z_001/trace/benign_7zip_extract_7z_001_trace.xml
+16:29:01 [INFO]   OK: benign_7zip_extract_7z_001_trace.xml → trace/
+16:29:01 [INFO] Pull завершён: 7/7 файлов.
+16:29:01 [INFO] XML trace (по маркерам): 33327627 bytes
+16:29:01 [INFO] Артефакты сохранены: /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_7zip_extract_7z_001
+16:29:02 [INFO] events.txt создан: 9220071 bytes
+16:29:02 [INFO] Выключение VM (hard) ...
+16:29:03 [INFO] VM выключена.
+16:29:03 [INFO] Обнаружено 2 недостающих файлов, пробую disk-rescue...
+16:29:03 [INFO] disk-rescue: диск смонтирован (/tmp/vm_rescue_p760ij5f), забираю 2 файл(ов)...
+16:29:03 [WARNING] disk-rescue: C:\runner\runner_stdout_8604b885-2ace-4ac1-a9f3-90e69aadf60d.log не найден и на диске
+16:29:03 [WARNING] disk-rescue: C:\runner\runner_stderr_8604b885-2ace-4ac1-a9f3-90e69aadf60d.log не найден и на диске
+16:29:03 [INFO] --- Sample 3/32: benign_peazip_create_zip_001 ---
+16:29:03 [INFO] ============================================================
+16:29:03 [INFO] sample_id=benign_peazip_create_zip_001  run_id=554f1b73-4a3f-4ffb-8598-bbf3ef97672c
+16:29:03 [INFO] ============================================================
+16:29:03 [INFO] Откат VM к snapshot 'Snapshot 21' ...
+16:29:03 [INFO] Откат выполнен.
+16:29:03 [INFO] Запуск VM (nogui) ...
+16:29:04 [INFO] VM запущена. Ждём 40 сек начальной загрузки ...
+16:29:44 [INFO] Ожидание VMware Tools (timeout=600s) ...
+16:29:47 [INFO] VMware Tools готовы (попытка 1).
+16:29:50 [INFO] Запуск в guest: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NonInteractive -Command New-Item -Path 'C:\runner' -ItemType Directory -Force | Out-Null
+16:29:52 [INFO] Директория в guest создана: C:\runner
+16:29:52 [INFO] Конфиг: sample_id=benign_peazip_create_zip_001 duration=300s post_kill=30s vm_label=vm_a_5min
+16:29:52 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/tmp/_tmp_run_config_554f1b73-4a3f-4ffb-8598-bbf3ef97672c.json  ->  C:\runner\single_run_config.json
+16:29:53 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/guest_runner_poc.py  ->  C:\runner\guest_runner_poc.py
+16:29:53 [INFO] Свежий guest_runner скопирован в VM.
+16:29:53 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/clean_workload.py  ->  C:\runner\clean_workload.py
+16:29:54 [INFO] clean_workload.py скопирован в VM.
+16:29:54 [INFO] Запуск в guest: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NonInteractive -Command Start-Process -FilePath 'C:\Python311\python.exe' -ArgumentList @('C:\runner\guest_runner_poc.py','--config','C:\runner\single_run_config.json') -NoNewWindow -RedirectStandardOutput 'C:\runner\runner_stdout_554f1b73-4a3f-4ffb-8598-bbf3ef97672c.log' -RedirectStandardError 'C:\runner\runner_stderr_554f1b73-4a3f-4ffb-8598-bbf3ef97672c.log'
+16:29:56 [INFO] guest_runner запущен. Ждём READY_FOR_PULL ...
+16:30:03 [INFO] Диагностика: python.exe в процессах ✓
+16:30:03 [INFO] Ожидание READY_FOR_PULL.json (timeout=2400s) ...
+16:30:16 [INFO] READY_FOR_PULL.json найден!
+16:30:16 [INFO] Папка прогона: /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_peazip_create_zip_001
+16:30:17 [INFO] Guest -> Host: C:\traces\554f1b73-4a3f-4ffb-8598-bbf3ef97672c\metadata.json  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_peazip_create_zip_001/metadata.json
+16:30:18 [INFO]   OK: metadata.json → benign_peazip_create_zip_001/
+16:30:19 [INFO] Guest -> Host: C:\traces\554f1b73-4a3f-4ffb-8598-bbf3ef97672c\smoke_test.json  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_peazip_create_zip_001/smoke_test.json
+16:30:20 [INFO]   OK: smoke_test.json → benign_peazip_create_zip_001/
+16:30:21 [INFO] Guest -> Host: C:\traces\554f1b73-4a3f-4ffb-8598-bbf3ef97672c\READY_FOR_PULL.json  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_peazip_create_zip_001/READY_FOR_PULL.json
+16:30:21 [INFO]   OK: READY_FOR_PULL.json → benign_peazip_create_zip_001/
+16:30:23 [INFO] Guest -> Host: C:\traces\554f1b73-4a3f-4ffb-8598-bbf3ef97672c\guest_runner.log  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_peazip_create_zip_001/guest_runner.log
+16:30:24 [INFO]   OK: guest_runner.log → benign_peazip_create_zip_001/
+16:30:25 [INFO] Guest -> Host: C:\traces\554f1b73-4a3f-4ffb-8598-bbf3ef97672c\workload_manifest.json  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_peazip_create_zip_001/workload_manifest.json
+16:30:25 [INFO]   OK: workload_manifest.json → benign_peazip_create_zip_001/
+16:30:26 [INFO] Guest -> Host: C:\traces\554f1b73-4a3f-4ffb-8598-bbf3ef97672c\markers.jsonl  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_peazip_create_zip_001/trace/markers.jsonl
+16:30:27 [INFO]   OK: markers.jsonl → trace/
+16:30:28 [INFO] Guest -> Host: C:\traces\554f1b73-4a3f-4ffb-8598-bbf3ef97672c\benign_peazip_create_zip_001_trace.xml  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_peazip_create_zip_001/trace/benign_peazip_create_zip_001_trace.xml
+16:30:40 [INFO]   OK: benign_peazip_create_zip_001_trace.xml → trace/
+16:30:40 [INFO] Pull завершён: 7/7 файлов.
+16:30:40 [INFO] XML trace (по маркерам): 43633611 bytes
+16:30:40 [INFO] Артефакты сохранены: /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_peazip_create_zip_001
+16:30:41 [INFO] events.txt создан: 11651120 bytes
+16:30:41 [INFO] Выключение VM (hard) ...
+16:30:41 [INFO] VM выключена.
+16:30:41 [INFO] Обнаружено 2 недостающих файлов, пробую disk-rescue...
+16:30:41 [INFO] disk-rescue: диск смонтирован (/tmp/vm_rescue_q_a13u1c), забираю 2 файл(ов)...
+16:30:41 [WARNING] disk-rescue: C:\runner\runner_stdout_554f1b73-4a3f-4ffb-8598-bbf3ef97672c.log не найден и на диске
+16:30:41 [WARNING] disk-rescue: C:\runner\runner_stderr_554f1b73-4a3f-4ffb-8598-bbf3ef97672c.log не найден и на диске
+16:30:42 [INFO] --- Sample 4/32: benign_nanazip_create_7z_001 ---
+16:30:42 [INFO] ============================================================
+16:30:42 [INFO] sample_id=benign_nanazip_create_7z_001  run_id=b6709390-f2be-4c2f-b5a0-a1acab1c344e
+16:30:42 [INFO] ============================================================
+16:30:42 [INFO] Откат VM к snapshot 'Snapshot 21' ...
+16:30:42 [INFO] Откат выполнен.
+16:30:42 [INFO] Запуск VM (nogui) ...
+16:30:43 [INFO] VM запущена. Ждём 40 сек начальной загрузки ...
+16:31:23 [INFO] Ожидание VMware Tools (timeout=600s) ...
+16:31:26 [INFO] VMware Tools готовы (попытка 1).
+16:31:29 [INFO] Запуск в guest: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NonInteractive -Command New-Item -Path 'C:\runner' -ItemType Directory -Force | Out-Null
+16:31:31 [INFO] Директория в guest создана: C:\runner
+16:31:31 [INFO] Конфиг: sample_id=benign_nanazip_create_7z_001 duration=300s post_kill=30s vm_label=vm_a_5min
+16:31:31 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/tmp/_tmp_run_config_b6709390-f2be-4c2f-b5a0-a1acab1c344e.json  ->  C:\runner\single_run_config.json
+16:31:31 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/guest_runner_poc.py  ->  C:\runner\guest_runner_poc.py
+16:31:32 [INFO] Свежий guest_runner скопирован в VM.
+16:31:32 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/clean_workload.py  ->  C:\runner\clean_workload.py
+16:31:33 [INFO] clean_workload.py скопирован в VM.
+16:31:33 [INFO] Запуск в guest: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NonInteractive -Command Start-Process -FilePath 'C:\Python311\python.exe' -ArgumentList @('C:\runner\guest_runner_poc.py','--config','C:\runner\single_run_config.json') -NoNewWindow -RedirectStandardOutput 'C:\runner\runner_stdout_b6709390-f2be-4c2f-b5a0-a1acab1c344e.log' -RedirectStandardError 'C:\runner\runner_stderr_b6709390-f2be-4c2f-b5a0-a1acab1c344e.log'
+16:31:35 [INFO] guest_runner запущен. Ждём READY_FOR_PULL ...
+16:31:43 [INFO] Диагностика: python.exe в процессах ✓
+16:31:43 [INFO] Ожидание READY_FOR_PULL.json (timeout=2400s) ...
+16:31:44 [INFO] READY_FOR_PULL.json найден!
+16:31:44 [INFO] Папка прогона: /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_nanazip_create_7z_001
+16:31:45 [INFO] Guest -> Host: C:\traces\b6709390-f2be-4c2f-b5a0-a1acab1c344e\metadata.json  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_nanazip_create_7z_001/metadata.json
+16:31:45 [INFO]   OK: metadata.json → benign_nanazip_create_7z_001/
+16:31:47 [INFO] Guest -> Host: C:\traces\b6709390-f2be-4c2f-b5a0-a1acab1c344e\smoke_test.json  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_nanazip_create_7z_001/smoke_test.json
+16:31:47 [INFO]   OK: smoke_test.json → benign_nanazip_create_7z_001/
+16:31:49 [INFO] Guest -> Host: C:\traces\b6709390-f2be-4c2f-b5a0-a1acab1c344e\READY_FOR_PULL.json  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_nanazip_create_7z_001/READY_FOR_PULL.json
+16:31:49 [INFO]   OK: READY_FOR_PULL.json → benign_nanazip_create_7z_001/
+16:31:50 [INFO] Guest -> Host: C:\traces\b6709390-f2be-4c2f-b5a0-a1acab1c344e\guest_runner.log  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_nanazip_create_7z_001/guest_runner.log
+16:31:51 [INFO]   OK: guest_runner.log → benign_nanazip_create_7z_001/
+16:31:52 [INFO] Guest -> Host: C:\traces\b6709390-f2be-4c2f-b5a0-a1acab1c344e\workload_manifest.json  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_nanazip_create_7z_001/workload_manifest.json
+16:31:53 [INFO]   OK: workload_manifest.json → benign_nanazip_create_7z_001/
+16:31:54 [INFO] Guest -> Host: C:\traces\b6709390-f2be-4c2f-b5a0-a1acab1c344e\markers.jsonl  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_nanazip_create_7z_001/trace/markers.jsonl
+16:31:55 [INFO]   OK: markers.jsonl → trace/
+16:31:56 [INFO] Guest -> Host: C:\traces\b6709390-f2be-4c2f-b5a0-a1acab1c344e\benign_nanazip_create_7z_001_trace.xml  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_nanazip_create_7z_001/trace/benign_nanazip_create_7z_001_trace.xml
+16:32:01 [INFO]   OK: benign_nanazip_create_7z_001_trace.xml → trace/
+16:32:01 [INFO] Pull завершён: 7/7 файлов.
+16:32:01 [INFO] XML trace (по маркерам): 18222993 bytes
+16:32:01 [INFO] Артефакты сохранены: /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_nanazip_create_7z_001
+16:32:01 [INFO] events.txt создан: 4942327 bytes
+16:32:02 [INFO] Выключение VM (hard) ...
+16:32:02 [INFO] VM выключена.
+16:32:02 [INFO] Обнаружено 2 недостающих файлов, пробую disk-rescue...
+16:32:02 [INFO] disk-rescue: диск смонтирован (/tmp/vm_rescue_19p6s_kn), забираю 2 файл(ов)...
+16:32:02 [WARNING] disk-rescue: C:\runner\runner_stdout_b6709390-f2be-4c2f-b5a0-a1acab1c344e.log не найден и на диске
+16:32:02 [WARNING] disk-rescue: C:\runner\runner_stderr_b6709390-f2be-4c2f-b5a0-a1acab1c344e.log не найден и на диске
+16:32:02 [INFO] --- Sample 5/32: benign_tar_create_001 ---
+16:32:02 [INFO] ============================================================
+16:32:02 [INFO] sample_id=benign_tar_create_001  run_id=0a49e93e-6fc3-4f37-8dbf-c82ae6d2bdbd
+16:32:02 [INFO] ============================================================
+16:32:02 [INFO] Откат VM к snapshot 'Snapshot 21' ...
+16:32:03 [INFO] Откат выполнен.
+16:32:03 [INFO] Запуск VM (nogui) ...
+16:32:04 [INFO] VM запущена. Ждём 40 сек начальной загрузки ...
+16:32:44 [INFO] Ожидание VMware Tools (timeout=600s) ...
+16:32:47 [INFO] VMware Tools готовы (попытка 1).
+16:32:50 [INFO] Запуск в guest: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NonInteractive -Command New-Item -Path 'C:\runner' -ItemType Directory -Force | Out-Null
+16:32:52 [INFO] Директория в guest создана: C:\runner
+16:32:52 [INFO] Конфиг: sample_id=benign_tar_create_001 duration=300s post_kill=30s vm_label=vm_a_5min
+16:32:52 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/tmp/_tmp_run_config_0a49e93e-6fc3-4f37-8dbf-c82ae6d2bdbd.json  ->  C:\runner\single_run_config.json
+16:32:52 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/guest_runner_poc.py  ->  C:\runner\guest_runner_poc.py
+16:32:53 [INFO] Свежий guest_runner скопирован в VM.
+16:32:53 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/clean_workload.py  ->  C:\runner\clean_workload.py
+16:32:54 [INFO] clean_workload.py скопирован в VM.
+16:32:54 [INFO] Запуск в guest: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NonInteractive -Command Start-Process -FilePath 'C:\Python311\python.exe' -ArgumentList @('C:\runner\guest_runner_poc.py','--config','C:\runner\single_run_config.json') -NoNewWindow -RedirectStandardOutput 'C:\runner\runner_stdout_0a49e93e-6fc3-4f37-8dbf-c82ae6d2bdbd.log' -RedirectStandardError 'C:\runner\runner_stderr_0a49e93e-6fc3-4f37-8dbf-c82ae6d2bdbd.log'
+16:32:56 [INFO] guest_runner запущен. Ждём READY_FOR_PULL ...
+16:33:03 [INFO] Диагностика: python.exe в процессах ✓
+16:33:03 [INFO] Ожидание READY_FOR_PULL.json (timeout=2400s) ...
+16:33:22 [INFO] READY_FOR_PULL.json найден!
+16:33:22 [INFO] Папка прогона: /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_tar_create_001
+16:33:23 [INFO] Guest -> Host: C:\traces\0a49e93e-6fc3-4f37-8dbf-c82ae6d2bdbd\metadata.json  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_tar_create_001/metadata.json
+16:33:24 [INFO]   OK: metadata.json → benign_tar_create_001/
+16:33:25 [INFO] Guest -> Host: C:\traces\0a49e93e-6fc3-4f37-8dbf-c82ae6d2bdbd\smoke_test.json  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_tar_create_001/smoke_test.json
+16:33:26 [INFO]   OK: smoke_test.json → benign_tar_create_001/
+16:33:27 [INFO] Guest -> Host: C:\traces\0a49e93e-6fc3-4f37-8dbf-c82ae6d2bdbd\READY_FOR_PULL.json  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_tar_create_001/READY_FOR_PULL.json
+16:33:27 [INFO]   OK: READY_FOR_PULL.json → benign_tar_create_001/
+16:33:28 [INFO] Guest -> Host: C:\traces\0a49e93e-6fc3-4f37-8dbf-c82ae6d2bdbd\guest_runner.log  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_tar_create_001/guest_runner.log
+16:33:29 [INFO]   OK: guest_runner.log → benign_tar_create_001/
+16:33:30 [INFO] Guest -> Host: C:\traces\0a49e93e-6fc3-4f37-8dbf-c82ae6d2bdbd\workload_manifest.json  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_tar_create_001/workload_manifest.json
+16:33:31 [INFO]   OK: workload_manifest.json → benign_tar_create_001/
+16:33:32 [INFO] Guest -> Host: C:\traces\0a49e93e-6fc3-4f37-8dbf-c82ae6d2bdbd\markers.jsonl  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_tar_create_001/trace/markers.jsonl
+16:33:32 [INFO]   OK: markers.jsonl → trace/
+16:33:34 [INFO] Guest -> Host: C:\traces\0a49e93e-6fc3-4f37-8dbf-c82ae6d2bdbd\benign_tar_create_001_trace.xml  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_tar_create_001/trace/benign_tar_create_001_trace.xml
+16:33:58 [INFO]   OK: benign_tar_create_001_trace.xml → trace/
+16:33:58 [INFO] Pull завершён: 7/7 файлов.
+16:33:58 [INFO] XML trace (по маркерам): 93528463 bytes
+16:33:58 [INFO] Артефакты сохранены: /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_tar_create_001
+16:33:59 [INFO] events.txt создан: 24419823 bytes
+16:33:59 [INFO] Выключение VM (hard) ...
+16:34:00 [INFO] VM выключена.
+16:34:00 [INFO] Обнаружено 2 недостающих файлов, пробую disk-rescue...
+16:34:00 [INFO] disk-rescue: диск смонтирован (/tmp/vm_rescue_wqt7e1u6), забираю 2 файл(ов)...
+16:34:00 [WARNING] disk-rescue: C:\runner\runner_stdout_0a49e93e-6fc3-4f37-8dbf-c82ae6d2bdbd.log не найден и на диске
+16:34:00 [WARNING] disk-rescue: C:\runner\runner_stderr_0a49e93e-6fc3-4f37-8dbf-c82ae6d2bdbd.log не найден и на диске
+16:34:00 [INFO] --- Sample 6/32: benign_robocopy_mirror_001 ---
+16:34:00 [INFO] ============================================================
+16:34:00 [INFO] sample_id=benign_robocopy_mirror_001  run_id=9903bbb3-a175-4cb8-a804-986551670b11
+16:34:00 [INFO] ============================================================
+16:34:00 [INFO] Откат VM к snapshot 'Snapshot 21' ...
+16:34:00 [INFO] Откат выполнен.
+16:34:00 [INFO] Запуск VM (nogui) ...
+16:34:01 [INFO] VM запущена. Ждём 40 сек начальной загрузки ...
+16:34:41 [INFO] Ожидание VMware Tools (timeout=600s) ...
+16:34:44 [INFO] VMware Tools готовы (попытка 1).
+16:34:47 [INFO] Запуск в guest: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NonInteractive -Command New-Item -Path 'C:\runner' -ItemType Directory -Force | Out-Null
+16:34:49 [INFO] Директория в guest создана: C:\runner
+16:34:49 [INFO] Конфиг: sample_id=benign_robocopy_mirror_001 duration=300s post_kill=30s vm_label=vm_a_5min
+16:34:49 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/tmp/_tmp_run_config_9903bbb3-a175-4cb8-a804-986551670b11.json  ->  C:\runner\single_run_config.json
+16:34:50 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/guest_runner_poc.py  ->  C:\runner\guest_runner_poc.py
+16:34:51 [INFO] Свежий guest_runner скопирован в VM.
+16:34:51 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/clean_workload.py  ->  C:\runner\clean_workload.py
+16:34:52 [INFO] clean_workload.py скопирован в VM.
+16:34:52 [INFO] Запуск в guest: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NonInteractive -Command Start-Process -FilePath 'C:\Python311\python.exe' -ArgumentList @('C:\runner\guest_runner_poc.py','--config','C:\runner\single_run_config.json') -NoNewWindow -RedirectStandardOutput 'C:\runner\runner_stdout_9903bbb3-a175-4cb8-a804-986551670b11.log' -RedirectStandardError 'C:\runner\runner_stderr_9903bbb3-a175-4cb8-a804-986551670b11.log'
+16:34:54 [INFO] guest_runner запущен. Ждём READY_FOR_PULL ...
+16:35:01 [INFO] Диагностика: python.exe в процессах ✓
+16:35:01 [INFO] Ожидание READY_FOR_PULL.json (timeout=2400s) ...
+16:35:08 [INFO] READY_FOR_PULL.json найден!
+16:35:08 [INFO] Папка прогона: /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_robocopy_mirror_001
+16:35:09 [INFO] Guest -> Host: C:\traces\9903bbb3-a175-4cb8-a804-986551670b11\metadata.json  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_robocopy_mirror_001/metadata.json
+16:35:10 [INFO]   OK: metadata.json → benign_robocopy_mirror_001/
+16:35:11 [INFO] Guest -> Host: C:\traces\9903bbb3-a175-4cb8-a804-986551670b11\smoke_test.json  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_robocopy_mirror_001/smoke_test.json
+16:35:11 [INFO]   OK: smoke_test.json → benign_robocopy_mirror_001/
+16:35:12 [INFO] Guest -> Host: C:\traces\9903bbb3-a175-4cb8-a804-986551670b11\READY_FOR_PULL.json  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_robocopy_mirror_001/READY_FOR_PULL.json
+16:35:13 [INFO]   OK: READY_FOR_PULL.json → benign_robocopy_mirror_001/
+16:35:14 [INFO] Guest -> Host: C:\traces\9903bbb3-a175-4cb8-a804-986551670b11\guest_runner.log  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_robocopy_mirror_001/guest_runner.log
+16:35:15 [INFO]   OK: guest_runner.log → benign_robocopy_mirror_001/
+16:35:16 [INFO] Guest -> Host: C:\traces\9903bbb3-a175-4cb8-a804-986551670b11\workload_manifest.json  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_robocopy_mirror_001/workload_manifest.json
+16:35:16 [INFO]   OK: workload_manifest.json → benign_robocopy_mirror_001/
+16:35:17 [INFO] Guest -> Host: C:\traces\9903bbb3-a175-4cb8-a804-986551670b11\markers.jsonl  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_robocopy_mirror_001/trace/markers.jsonl
+16:35:18 [INFO]   OK: markers.jsonl → trace/
+16:35:19 [INFO] Guest -> Host: C:\traces\9903bbb3-a175-4cb8-a804-986551670b11\benign_robocopy_mirror_001_trace.xml  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_robocopy_mirror_001/trace/benign_robocopy_mirror_001_trace.xml
+16:35:25 [INFO]   OK: benign_robocopy_mirror_001_trace.xml → trace/
+16:35:25 [INFO] Pull завершён: 7/7 файлов.
+16:35:25 [INFO] XML trace (по маркерам): 19395401 bytes
+16:35:25 [INFO] Артефакты сохранены: /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_robocopy_mirror_001
+16:35:25 [INFO] events.txt создан: 5250351 bytes
+16:35:25 [INFO] Выключение VM (hard) ...
+16:35:26 [INFO] VM выключена.
+16:35:26 [INFO] Обнаружено 2 недостающих файлов, пробую disk-rescue...
+16:35:26 [INFO] disk-rescue: диск смонтирован (/tmp/vm_rescue_ewv7v42z), забираю 2 файл(ов)...
+16:35:26 [WARNING] disk-rescue: C:\runner\runner_stdout_9903bbb3-a175-4cb8-a804-986551670b11.log не найден и на диске
+16:35:26 [WARNING] disk-rescue: C:\runner\runner_stderr_9903bbb3-a175-4cb8-a804-986551670b11.log не найден и на диске
+16:35:26 [INFO] --- Sample 7/32: benign_rclone_copy_local_001 ---
+16:35:26 [INFO] ============================================================
+16:35:26 [INFO] sample_id=benign_rclone_copy_local_001  run_id=c8ebb405-04e1-4556-be17-cdf91adedc76
+16:35:26 [INFO] ============================================================
+16:35:26 [INFO] Откат VM к snapshot 'Snapshot 21' ...
+16:35:26 [INFO] Откат выполнен.
+16:35:26 [INFO] Запуск VM (nogui) ...
+16:35:27 [INFO] VM запущена. Ждём 40 сек начальной загрузки ...
+16:36:07 [INFO] Ожидание VMware Tools (timeout=600s) ...
+16:36:10 [INFO] VMware Tools готовы (попытка 1).
+16:36:13 [INFO] Запуск в guest: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NonInteractive -Command New-Item -Path 'C:\runner' -ItemType Directory -Force | Out-Null
+16:36:15 [INFO] Директория в guest создана: C:\runner
+16:36:15 [INFO] Конфиг: sample_id=benign_rclone_copy_local_001 duration=300s post_kill=30s vm_label=vm_a_5min
+16:36:15 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/tmp/_tmp_run_config_c8ebb405-04e1-4556-be17-cdf91adedc76.json  ->  C:\runner\single_run_config.json
+16:36:16 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/guest_runner_poc.py  ->  C:\runner\guest_runner_poc.py
+16:36:17 [INFO] Свежий guest_runner скопирован в VM.
+16:36:17 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/clean_workload.py  ->  C:\runner\clean_workload.py
+16:36:17 [INFO] clean_workload.py скопирован в VM.
+16:36:17 [INFO] Запуск в guest: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NonInteractive -Command Start-Process -FilePath 'C:\Python311\python.exe' -ArgumentList @('C:\runner\guest_runner_poc.py','--config','C:\runner\single_run_config.json') -NoNewWindow -RedirectStandardOutput 'C:\runner\runner_stdout_c8ebb405-04e1-4556-be17-cdf91adedc76.log' -RedirectStandardError 'C:\runner\runner_stderr_c8ebb405-04e1-4556-be17-cdf91adedc76.log'
+16:36:20 [INFO] guest_runner запущен. Ждём READY_FOR_PULL ...
+16:36:27 [INFO] Диагностика: python.exe в процессах ✓
+16:36:27 [INFO] Ожидание READY_FOR_PULL.json (timeout=2400s) ...
+16:36:34 [INFO] READY_FOR_PULL.json найден!
+16:36:34 [INFO] Папка прогона: /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_rclone_copy_local_001
+16:36:35 [INFO] Guest -> Host: C:\traces\c8ebb405-04e1-4556-be17-cdf91adedc76\metadata.json  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_rclone_copy_local_001/metadata.json
+16:36:36 [INFO]   OK: metadata.json → benign_rclone_copy_local_001/
+16:36:37 [INFO] Guest -> Host: C:\traces\c8ebb405-04e1-4556-be17-cdf91adedc76\smoke_test.json  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_rclone_copy_local_001/smoke_test.json
+16:36:38 [INFO]   OK: smoke_test.json → benign_rclone_copy_local_001/
+16:36:38 [INFO] Guest -> Host: C:\traces\c8ebb405-04e1-4556-be17-cdf91adedc76\READY_FOR_PULL.json  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_rclone_copy_local_001/READY_FOR_PULL.json
+16:36:39 [INFO]   OK: READY_FOR_PULL.json → benign_rclone_copy_local_001/
+16:36:40 [INFO] Guest -> Host: C:\traces\c8ebb405-04e1-4556-be17-cdf91adedc76\guest_runner.log  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_rclone_copy_local_001/guest_runner.log
+16:36:41 [INFO]   OK: guest_runner.log → benign_rclone_copy_local_001/
+16:36:42 [INFO] Guest -> Host: C:\traces\c8ebb405-04e1-4556-be17-cdf91adedc76\workload_manifest.json  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_rclone_copy_local_001/workload_manifest.json
+16:36:43 [INFO]   OK: workload_manifest.json → benign_rclone_copy_local_001/
+16:36:44 [INFO] Guest -> Host: C:\traces\c8ebb405-04e1-4556-be17-cdf91adedc76\markers.jsonl  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_rclone_copy_local_001/trace/markers.jsonl
+16:36:44 [INFO]   OK: markers.jsonl → trace/
+16:36:46 [INFO] Guest -> Host: C:\traces\c8ebb405-04e1-4556-be17-cdf91adedc76\benign_rclone_copy_local_001_trace.xml  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_rclone_copy_local_001/trace/benign_rclone_copy_local_001_trace.xml
+16:36:55 [INFO]   OK: benign_rclone_copy_local_001_trace.xml → trace/
+16:36:55 [INFO] Pull завершён: 7/7 файлов.
+16:36:55 [INFO] XML trace (по маркерам): 34054627 bytes
+16:36:55 [INFO] Артефакты сохранены: /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_rclone_copy_local_001
+16:36:55 [INFO] events.txt создан: 9448646 bytes
+16:36:56 [INFO] Выключение VM (hard) ...
+16:36:56 [INFO] VM выключена.
+16:36:56 [INFO] Обнаружено 2 недостающих файлов, пробую disk-rescue...
+16:36:56 [INFO] disk-rescue: диск смонтирован (/tmp/vm_rescue_mq_5w5ir), забираю 2 файл(ов)...
+16:36:56 [INFO] disk-rescue: восстановлен runner_stdout_c8ebb405-04e1-4556-be17-cdf91adedc76.log (0 bytes)
+16:36:56 [INFO] disk-rescue: восстановлен runner_stderr_c8ebb405-04e1-4556-be17-cdf91adedc76.log (2472 bytes)
+16:36:56 [INFO] --- Sample 8/32: benign_restic_backup_001 ---
+16:36:56 [INFO] ============================================================
+16:36:56 [INFO] sample_id=benign_restic_backup_001  run_id=370ec572-2165-45bb-82f7-bcbf70025e29
+16:36:56 [INFO] ============================================================
+16:36:56 [INFO] Откат VM к snapshot 'Snapshot 21' ...
+16:36:57 [INFO] Откат выполнен.
+16:36:57 [INFO] Запуск VM (nogui) ...
+16:36:58 [INFO] VM запущена. Ждём 40 сек начальной загрузки ...
+16:37:38 [INFO] Ожидание VMware Tools (timeout=600s) ...
+16:37:40 [INFO] VMware Tools готовы (попытка 1).
+16:37:43 [INFO] Запуск в guest: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NonInteractive -Command New-Item -Path 'C:\runner' -ItemType Directory -Force | Out-Null
+16:37:46 [INFO] Директория в guest создана: C:\runner
+16:37:46 [INFO] Конфиг: sample_id=benign_restic_backup_001 duration=300s post_kill=30s vm_label=vm_a_5min
+16:37:46 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/tmp/_tmp_run_config_370ec572-2165-45bb-82f7-bcbf70025e29.json  ->  C:\runner\single_run_config.json
+16:37:46 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/guest_runner_poc.py  ->  C:\runner\guest_runner_poc.py
+16:37:47 [INFO] Свежий guest_runner скопирован в VM.
+16:37:47 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/clean_workload.py  ->  C:\runner\clean_workload.py
+16:37:48 [INFO] clean_workload.py скопирован в VM.
+16:37:48 [INFO] Запуск в guest: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NonInteractive -Command Start-Process -FilePath 'C:\Python311\python.exe' -ArgumentList @('C:\runner\guest_runner_poc.py','--config','C:\runner\single_run_config.json') -NoNewWindow -RedirectStandardOutput 'C:\runner\runner_stdout_370ec572-2165-45bb-82f7-bcbf70025e29.log' -RedirectStandardError 'C:\runner\runner_stderr_370ec572-2165-45bb-82f7-bcbf70025e29.log'
+16:37:50 [INFO] guest_runner запущен. Ждём READY_FOR_PULL ...
+16:37:57 [INFO] Диагностика: python.exe в процессах ✓
+16:37:57 [INFO] Ожидание READY_FOR_PULL.json (timeout=2400s) ...
+16:38:16 [INFO] READY_FOR_PULL.json найден!
+16:38:16 [INFO] Папка прогона: /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_restic_backup_001
+16:38:17 [INFO] Guest -> Host: C:\traces\370ec572-2165-45bb-82f7-bcbf70025e29\metadata.json  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_restic_backup_001/metadata.json
+16:38:18 [INFO]   OK: metadata.json → benign_restic_backup_001/
+16:38:19 [INFO] Guest -> Host: C:\traces\370ec572-2165-45bb-82f7-bcbf70025e29\smoke_test.json  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_restic_backup_001/smoke_test.json
+16:38:20 [INFO]   OK: smoke_test.json → benign_restic_backup_001/
+16:38:21 [INFO] Guest -> Host: C:\traces\370ec572-2165-45bb-82f7-bcbf70025e29\READY_FOR_PULL.json  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_restic_backup_001/READY_FOR_PULL.json
+16:38:21 [INFO]   OK: READY_FOR_PULL.json → benign_restic_backup_001/
+16:38:22 [INFO] Guest -> Host: C:\traces\370ec572-2165-45bb-82f7-bcbf70025e29\guest_runner.log  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_restic_backup_001/guest_runner.log
+16:38:23 [INFO]   OK: guest_runner.log → benign_restic_backup_001/
+16:38:24 [INFO] Guest -> Host: C:\traces\370ec572-2165-45bb-82f7-bcbf70025e29\workload_manifest.json  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_restic_backup_001/workload_manifest.json
+16:38:25 [INFO]   OK: workload_manifest.json → benign_restic_backup_001/
+16:38:26 [INFO] Guest -> Host: C:\traces\370ec572-2165-45bb-82f7-bcbf70025e29\markers.jsonl  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_restic_backup_001/trace/markers.jsonl
+16:38:27 [INFO]   OK: markers.jsonl → trace/
+16:38:28 [INFO] Guest -> Host: C:\traces\370ec572-2165-45bb-82f7-bcbf70025e29\benign_restic_backup_001_trace.xml  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_restic_backup_001/trace/benign_restic_backup_001_trace.xml
+16:38:52 [INFO]   OK: benign_restic_backup_001_trace.xml → trace/
+16:38:52 [INFO] Pull завершён: 7/7 файлов.
+16:38:52 [INFO] XML trace (по маркерам): 92896541 bytes
+16:38:52 [INFO] Артефакты сохранены: /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_restic_backup_001
+16:38:54 [INFO] events.txt создан: 23511583 bytes
+16:38:54 [INFO] Выключение VM (hard) ...
+16:38:54 [INFO] VM выключена.
+16:38:54 [INFO] Обнаружено 2 недостающих файлов, пробую disk-rescue...
+16:38:54 [INFO] disk-rescue: диск смонтирован (/tmp/vm_rescue_au6djh7g), забираю 2 файл(ов)...
+16:38:54 [INFO] disk-rescue: восстановлен runner_stdout_370ec572-2165-45bb-82f7-bcbf70025e29.log (0 bytes)
+16:38:54 [INFO] disk-rescue: восстановлен runner_stderr_370ec572-2165-45bb-82f7-bcbf70025e29.log (3623 bytes)
+16:38:55 [INFO] --- Sample 9/32: benign_kopia_snapshot_001 ---
+16:38:55 [INFO] ============================================================
+16:38:55 [INFO] sample_id=benign_kopia_snapshot_001  run_id=51159ba3-f016-4c3a-9ee0-cffdeb86f1d8
+16:38:55 [INFO] ============================================================
+16:38:55 [INFO] Откат VM к snapshot 'Snapshot 21' ...
+16:38:55 [INFO] Откат выполнен.
+16:38:55 [INFO] Запуск VM (nogui) ...
+16:38:56 [INFO] VM запущена. Ждём 40 сек начальной загрузки ...
+16:39:36 [INFO] Ожидание VMware Tools (timeout=600s) ...
+16:39:38 [INFO] VMware Tools готовы (попытка 1).
+16:39:41 [INFO] Запуск в guest: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NonInteractive -Command New-Item -Path 'C:\runner' -ItemType Directory -Force | Out-Null
+16:39:43 [INFO] Директория в guest создана: C:\runner
+16:39:43 [INFO] Конфиг: sample_id=benign_kopia_snapshot_001 duration=300s post_kill=30s vm_label=vm_a_5min
+16:39:43 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/tmp/_tmp_run_config_51159ba3-f016-4c3a-9ee0-cffdeb86f1d8.json  ->  C:\runner\single_run_config.json
+16:39:44 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/guest_runner_poc.py  ->  C:\runner\guest_runner_poc.py
+16:39:45 [INFO] Свежий guest_runner скопирован в VM.
+16:39:45 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/clean_workload.py  ->  C:\runner\clean_workload.py
+16:39:46 [INFO] clean_workload.py скопирован в VM.
+16:39:46 [INFO] Запуск в guest: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NonInteractive -Command Start-Process -FilePath 'C:\Python311\python.exe' -ArgumentList @('C:\runner\guest_runner_poc.py','--config','C:\runner\single_run_config.json') -NoNewWindow -RedirectStandardOutput 'C:\runner\runner_stdout_51159ba3-f016-4c3a-9ee0-cffdeb86f1d8.log' -RedirectStandardError 'C:\runner\runner_stderr_51159ba3-f016-4c3a-9ee0-cffdeb86f1d8.log'
+16:39:48 [INFO] guest_runner запущен. Ждём READY_FOR_PULL ...
+16:39:55 [WARNING] Диагностика: python.exe НЕ найден в процессах!
+16:39:55 [INFO] Ожидание READY_FOR_PULL.json (timeout=2400s) ...
+16:39:56 [INFO] READY_FOR_PULL.json найден!
+16:39:56 [INFO] Папка прогона: /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_kopia_snapshot_001
+16:39:57 [INFO] Guest -> Host: C:\traces\51159ba3-f016-4c3a-9ee0-cffdeb86f1d8\metadata.json  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_kopia_snapshot_001/metadata.json
+16:39:58 [INFO]   OK: metadata.json → benign_kopia_snapshot_001/
+16:39:59 [INFO] Guest -> Host: C:\traces\51159ba3-f016-4c3a-9ee0-cffdeb86f1d8\smoke_test.json  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_kopia_snapshot_001/smoke_test.json
+16:39:59 [INFO]   OK: smoke_test.json → benign_kopia_snapshot_001/
+16:40:00 [INFO] Guest -> Host: C:\traces\51159ba3-f016-4c3a-9ee0-cffdeb86f1d8\READY_FOR_PULL.json  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_kopia_snapshot_001/READY_FOR_PULL.json
+16:40:01 [INFO]   OK: READY_FOR_PULL.json → benign_kopia_snapshot_001/
+16:40:02 [INFO] Guest -> Host: C:\traces\51159ba3-f016-4c3a-9ee0-cffdeb86f1d8\guest_runner.log  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_kopia_snapshot_001/guest_runner.log
+16:40:03 [INFO]   OK: guest_runner.log → benign_kopia_snapshot_001/
+16:40:04 [WARNING]   MISSING: workload_manifest.json
+16:40:05 [INFO] Guest -> Host: C:\traces\51159ba3-f016-4c3a-9ee0-cffdeb86f1d8\markers.jsonl  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_kopia_snapshot_001/trace/markers.jsonl
+16:40:05 [INFO]   OK: markers.jsonl → trace/
+16:40:07 [WARNING]   MISSING: benign_kopia_snapshot_001_trace.xml
+16:40:07 [INFO] Pull завершён: 5/7 файлов.
+16:40:07 [INFO] Артефакты сохранены: /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_kopia_snapshot_001
+16:40:07 [INFO] Пропускаю xml_to_txt: trace.xml слишком мал (0 bytes)
+16:40:07 [INFO] Выключение VM (hard) ...
+16:40:07 [INFO] VM выключена.
+16:40:07 [INFO] Обнаружено 3 недостающих файлов, пробую disk-rescue...
+16:40:07 [INFO] disk-rescue: диск смонтирован (/tmp/vm_rescue_dpdq6ulk), забираю 3 файл(ов)...
+16:40:07 [WARNING] disk-rescue: C:\runner\runner_stdout_51159ba3-f016-4c3a-9ee0-cffdeb86f1d8.log не найден и на диске
+16:40:07 [WARNING] disk-rescue: C:\runner\runner_stderr_51159ba3-f016-4c3a-9ee0-cffdeb86f1d8.log не найден и на диске
+16:40:07 [WARNING] disk-rescue: C:\traces\51159ba3-f016-4c3a-9ee0-cffdeb86f1d8\benign_kopia_snapshot_001_trace.xml не найден и на диске
+16:40:08 [INFO] --- Sample 10/32: benign_git_init_commit_001 ---
+16:40:08 [INFO] ============================================================
+16:40:08 [INFO] sample_id=benign_git_init_commit_001  run_id=5ee8697a-5ae4-43ae-918f-220ee0508cc1
+16:40:08 [INFO] ============================================================
+16:40:08 [INFO] Откат VM к snapshot 'Snapshot 21' ...
+16:40:08 [INFO] Откат выполнен.
+16:40:08 [INFO] Запуск VM (nogui) ...
+16:40:09 [INFO] VM запущена. Ждём 40 сек начальной загрузки ...
+16:40:49 [INFO] Ожидание VMware Tools (timeout=600s) ...
+16:40:51 [INFO] VMware Tools готовы (попытка 1).
+16:40:54 [INFO] Запуск в guest: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NonInteractive -Command New-Item -Path 'C:\runner' -ItemType Directory -Force | Out-Null
+16:40:57 [INFO] Директория в guest создана: C:\runner
+16:40:57 [INFO] Конфиг: sample_id=benign_git_init_commit_001 duration=300s post_kill=30s vm_label=vm_a_5min
+16:40:57 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/tmp/_tmp_run_config_5ee8697a-5ae4-43ae-918f-220ee0508cc1.json  ->  C:\runner\single_run_config.json
+16:40:57 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/guest_runner_poc.py  ->  C:\runner\guest_runner_poc.py
+16:40:58 [INFO] Свежий guest_runner скопирован в VM.
+16:40:58 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/clean_workload.py  ->  C:\runner\clean_workload.py
+16:40:59 [INFO] clean_workload.py скопирован в VM.
+16:40:59 [INFO] Запуск в guest: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NonInteractive -Command Start-Process -FilePath 'C:\Python311\python.exe' -ArgumentList @('C:\runner\guest_runner_poc.py','--config','C:\runner\single_run_config.json') -NoNewWindow -RedirectStandardOutput 'C:\runner\runner_stdout_5ee8697a-5ae4-43ae-918f-220ee0508cc1.log' -RedirectStandardError 'C:\runner\runner_stderr_5ee8697a-5ae4-43ae-918f-220ee0508cc1.log'
+16:41:01 [INFO] guest_runner запущен. Ждём READY_FOR_PULL ...
+16:41:08 [INFO] Диагностика: python.exe в процессах ✓
+16:41:08 [INFO] Ожидание READY_FOR_PULL.json (timeout=2400s) ...
+16:41:21 [INFO] READY_FOR_PULL.json найден!
+16:41:21 [INFO] Папка прогона: /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_git_init_commit_001
+16:41:22 [INFO] Guest -> Host: C:\traces\5ee8697a-5ae4-43ae-918f-220ee0508cc1\metadata.json  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_git_init_commit_001/metadata.json
+16:41:23 [INFO]   OK: metadata.json → benign_git_init_commit_001/
+16:41:24 [INFO] Guest -> Host: C:\traces\5ee8697a-5ae4-43ae-918f-220ee0508cc1\smoke_test.json  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_git_init_commit_001/smoke_test.json
+16:41:25 [INFO]   OK: smoke_test.json → benign_git_init_commit_001/
+16:41:26 [INFO] Guest -> Host: C:\traces\5ee8697a-5ae4-43ae-918f-220ee0508cc1\READY_FOR_PULL.json  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_git_init_commit_001/READY_FOR_PULL.json
+16:41:27 [INFO]   OK: READY_FOR_PULL.json → benign_git_init_commit_001/
+16:41:28 [INFO] Guest -> Host: C:\traces\5ee8697a-5ae4-43ae-918f-220ee0508cc1\guest_runner.log  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_git_init_commit_001/guest_runner.log
+16:41:28 [INFO]   OK: guest_runner.log → benign_git_init_commit_001/
+16:41:29 [INFO] Guest -> Host: C:\traces\5ee8697a-5ae4-43ae-918f-220ee0508cc1\workload_manifest.json  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_git_init_commit_001/workload_manifest.json
+16:41:30 [INFO]   OK: workload_manifest.json → benign_git_init_commit_001/
+16:41:31 [INFO] Guest -> Host: C:\traces\5ee8697a-5ae4-43ae-918f-220ee0508cc1\markers.jsonl  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_git_init_commit_001/trace/markers.jsonl
+16:41:32 [INFO]   OK: markers.jsonl → trace/
+16:41:33 [INFO] Guest -> Host: C:\traces\5ee8697a-5ae4-43ae-918f-220ee0508cc1\benign_git_init_commit_001_trace.xml  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_git_init_commit_001/trace/benign_git_init_commit_001_trace.xml
+16:41:55 [INFO]   OK: benign_git_init_commit_001_trace.xml → trace/
+16:41:55 [INFO] Pull завершён: 7/7 файлов.
+16:41:55 [INFO] XML trace (по маркерам): 83127299 bytes
+16:41:55 [INFO] Артефакты сохранены: /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_git_init_commit_001
+16:41:56 [INFO] events.txt создан: 20248257 bytes
+16:41:56 [INFO] Выключение VM (hard) ...
+16:41:57 [INFO] VM выключена.
+16:41:57 [INFO] Обнаружено 2 недостающих файлов, пробую disk-rescue...
+16:41:57 [INFO] disk-rescue: диск смонтирован (/tmp/vm_rescue_t75u5aap), забираю 2 файл(ов)...
+16:41:57 [INFO] disk-rescue: восстановлен runner_stdout_5ee8697a-5ae4-43ae-918f-220ee0508cc1.log (0 bytes)
+16:41:57 [INFO] disk-rescue: восстановлен runner_stderr_5ee8697a-5ae4-43ae-918f-220ee0508cc1.log (3194 bytes)
+16:41:57 [INFO] --- Sample 11/32: benign_tar_extract_001 ---
+16:41:57 [INFO] ============================================================
+16:41:57 [INFO] sample_id=benign_tar_extract_001  run_id=6b55d1d1-b94a-49b8-8b9c-4b191a3d1e25
+16:41:57 [INFO] ============================================================
+16:41:57 [INFO] Откат VM к snapshot 'Snapshot 21' ...
+16:41:57 [INFO] Откат выполнен.
+16:41:57 [INFO] Запуск VM (nogui) ...
+16:41:58 [INFO] VM запущена. Ждём 40 сек начальной загрузки ...
+16:42:38 [INFO] Ожидание VMware Tools (timeout=600s) ...
+16:42:41 [INFO] VMware Tools готовы (попытка 1).
+16:42:44 [INFO] Запуск в guest: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NonInteractive -Command New-Item -Path 'C:\runner' -ItemType Directory -Force | Out-Null
+16:42:46 [INFO] Директория в guest создана: C:\runner
+16:42:46 [INFO] Конфиг: sample_id=benign_tar_extract_001 duration=300s post_kill=30s vm_label=vm_a_5min
+16:42:46 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/tmp/_tmp_run_config_6b55d1d1-b94a-49b8-8b9c-4b191a3d1e25.json  ->  C:\runner\single_run_config.json
+16:42:47 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/guest_runner_poc.py  ->  C:\runner\guest_runner_poc.py
+16:42:47 [INFO] Свежий guest_runner скопирован в VM.
+16:42:47 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/clean_workload.py  ->  C:\runner\clean_workload.py
+16:42:48 [INFO] clean_workload.py скопирован в VM.
+16:42:48 [INFO] Запуск в guest: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NonInteractive -Command Start-Process -FilePath 'C:\Python311\python.exe' -ArgumentList @('C:\runner\guest_runner_poc.py','--config','C:\runner\single_run_config.json') -NoNewWindow -RedirectStandardOutput 'C:\runner\runner_stdout_6b55d1d1-b94a-49b8-8b9c-4b191a3d1e25.log' -RedirectStandardError 'C:\runner\runner_stderr_6b55d1d1-b94a-49b8-8b9c-4b191a3d1e25.log'
+16:42:50 [INFO] guest_runner запущен. Ждём READY_FOR_PULL ...
+16:42:58 [INFO] Диагностика: python.exe в процессах ✓
+16:42:58 [INFO] Ожидание READY_FOR_PULL.json (timeout=2400s) ...
+16:43:16 [INFO] READY_FOR_PULL.json найден!
+16:43:16 [INFO] Папка прогона: /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_tar_extract_001
+16:43:17 [INFO] Guest -> Host: C:\traces\6b55d1d1-b94a-49b8-8b9c-4b191a3d1e25\metadata.json  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_tar_extract_001/metadata.json
+16:43:18 [INFO]   OK: metadata.json → benign_tar_extract_001/
+16:43:19 [INFO] Guest -> Host: C:\traces\6b55d1d1-b94a-49b8-8b9c-4b191a3d1e25\smoke_test.json  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_tar_extract_001/smoke_test.json
+16:43:20 [INFO]   OK: smoke_test.json → benign_tar_extract_001/
+16:43:21 [INFO] Guest -> Host: C:\traces\6b55d1d1-b94a-49b8-8b9c-4b191a3d1e25\READY_FOR_PULL.json  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_tar_extract_001/READY_FOR_PULL.json
+16:43:22 [INFO]   OK: READY_FOR_PULL.json → benign_tar_extract_001/
+16:43:23 [INFO] Guest -> Host: C:\traces\6b55d1d1-b94a-49b8-8b9c-4b191a3d1e25\guest_runner.log  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_tar_extract_001/guest_runner.log
+16:43:24 [INFO]   OK: guest_runner.log → benign_tar_extract_001/
+16:43:25 [INFO] Guest -> Host: C:\traces\6b55d1d1-b94a-49b8-8b9c-4b191a3d1e25\workload_manifest.json  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_tar_extract_001/workload_manifest.json
+16:43:25 [INFO]   OK: workload_manifest.json → benign_tar_extract_001/
+16:43:26 [INFO] Guest -> Host: C:\traces\6b55d1d1-b94a-49b8-8b9c-4b191a3d1e25\markers.jsonl  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_tar_extract_001/trace/markers.jsonl
+16:43:27 [INFO]   OK: markers.jsonl → trace/
+16:43:28 [INFO] Guest -> Host: C:\traces\6b55d1d1-b94a-49b8-8b9c-4b191a3d1e25\benign_tar_extract_001_trace.xml  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_tar_extract_001/trace/benign_tar_extract_001_trace.xml
+16:43:55 [INFO]   OK: benign_tar_extract_001_trace.xml → trace/
+16:43:55 [INFO] Pull завершён: 7/7 файлов.
+16:43:55 [INFO] XML trace (по маркерам): 103203465 bytes
+16:43:55 [INFO] Артефакты сохранены: /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_tar_extract_001
+16:43:57 [INFO] events.txt создан: 29006474 bytes
+16:43:57 [INFO] Выключение VM (hard) ...
+16:43:57 [INFO] VM выключена.
+16:43:57 [INFO] Обнаружено 2 недостающих файлов, пробую disk-rescue...
+16:43:57 [INFO] disk-rescue: диск смонтирован (/tmp/vm_rescue_jj0orcus), забираю 2 файл(ов)...
+16:43:57 [WARNING] disk-rescue: C:\runner\runner_stdout_6b55d1d1-b94a-49b8-8b9c-4b191a3d1e25.log не найден и на диске
+16:43:57 [WARNING] disk-rescue: C:\runner\runner_stderr_6b55d1d1-b94a-49b8-8b9c-4b191a3d1e25.log не найден и на диске
+16:43:58 [INFO] --- Sample 12/32: benign_makecab_create_001 ---
+16:43:58 [INFO] ============================================================
+16:43:58 [INFO] sample_id=benign_makecab_create_001  run_id=0c2f68b9-fd25-4b8f-b886-547e095933bd
+16:43:58 [INFO] ============================================================
+16:43:58 [INFO] Откат VM к snapshot 'Snapshot 21' ...
+16:43:58 [INFO] Откат выполнен.
+16:43:58 [INFO] Запуск VM (nogui) ...
+16:43:59 [INFO] VM запущена. Ждём 40 сек начальной загрузки ...
+16:44:39 [INFO] Ожидание VMware Tools (timeout=600s) ...
+16:44:41 [INFO] VMware Tools готовы (попытка 1).
+16:44:44 [INFO] Запуск в guest: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NonInteractive -Command New-Item -Path 'C:\runner' -ItemType Directory -Force | Out-Null
+16:44:46 [INFO] Директория в guest создана: C:\runner
+16:44:46 [INFO] Конфиг: sample_id=benign_makecab_create_001 duration=300s post_kill=30s vm_label=vm_a_5min
+16:44:46 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/tmp/_tmp_run_config_0c2f68b9-fd25-4b8f-b886-547e095933bd.json  ->  C:\runner\single_run_config.json
+16:44:47 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/guest_runner_poc.py  ->  C:\runner\guest_runner_poc.py
+16:44:48 [INFO] Свежий guest_runner скопирован в VM.
+16:44:48 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/clean_workload.py  ->  C:\runner\clean_workload.py
+16:44:49 [INFO] clean_workload.py скопирован в VM.
+16:44:49 [INFO] Запуск в guest: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NonInteractive -Command Start-Process -FilePath 'C:\Python311\python.exe' -ArgumentList @('C:\runner\guest_runner_poc.py','--config','C:\runner\single_run_config.json') -NoNewWindow -RedirectStandardOutput 'C:\runner\runner_stdout_0c2f68b9-fd25-4b8f-b886-547e095933bd.log' -RedirectStandardError 'C:\runner\runner_stderr_0c2f68b9-fd25-4b8f-b886-547e095933bd.log'
+16:44:51 [INFO] guest_runner запущен. Ждём READY_FOR_PULL ...
+16:44:59 [INFO] Диагностика: python.exe в процессах ✓
+16:44:59 [INFO] Ожидание READY_FOR_PULL.json (timeout=2400s) ...
+16:45:06 [INFO] READY_FOR_PULL.json найден!
+16:45:06 [INFO] Папка прогона: /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_makecab_create_001
+16:45:07 [INFO] Guest -> Host: C:\traces\0c2f68b9-fd25-4b8f-b886-547e095933bd\metadata.json  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_makecab_create_001/metadata.json
+16:45:07 [INFO]   OK: metadata.json → benign_makecab_create_001/
+16:45:08 [INFO] Guest -> Host: C:\traces\0c2f68b9-fd25-4b8f-b886-547e095933bd\smoke_test.json  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_makecab_create_001/smoke_test.json
+16:45:09 [INFO]   OK: smoke_test.json → benign_makecab_create_001/
+16:45:10 [INFO] Guest -> Host: C:\traces\0c2f68b9-fd25-4b8f-b886-547e095933bd\READY_FOR_PULL.json  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_makecab_create_001/READY_FOR_PULL.json
+16:45:11 [INFO]   OK: READY_FOR_PULL.json → benign_makecab_create_001/
+16:45:12 [INFO] Guest -> Host: C:\traces\0c2f68b9-fd25-4b8f-b886-547e095933bd\guest_runner.log  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_makecab_create_001/guest_runner.log
+16:45:13 [INFO]   OK: guest_runner.log → benign_makecab_create_001/
+16:45:14 [INFO] Guest -> Host: C:\traces\0c2f68b9-fd25-4b8f-b886-547e095933bd\workload_manifest.json  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_makecab_create_001/workload_manifest.json
+16:45:14 [INFO]   OK: workload_manifest.json → benign_makecab_create_001/
+16:45:15 [INFO] Guest -> Host: C:\traces\0c2f68b9-fd25-4b8f-b886-547e095933bd\markers.jsonl  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_makecab_create_001/trace/markers.jsonl
+16:45:16 [INFO]   OK: markers.jsonl → trace/
+16:45:17 [INFO] Guest -> Host: C:\traces\0c2f68b9-fd25-4b8f-b886-547e095933bd\benign_makecab_create_001_trace.xml  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_makecab_create_001/trace/benign_makecab_create_001_trace.xml
+16:45:24 [INFO]   OK: benign_makecab_create_001_trace.xml → trace/
+16:45:24 [INFO] Pull завершён: 7/7 файлов.
+16:45:24 [INFO] XML trace (по маркерам): 23490532 bytes
+16:45:24 [INFO] Артефакты сохранены: /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_makecab_create_001
+16:45:24 [INFO] events.txt создан: 6164314 bytes
+16:45:24 [INFO] Выключение VM (hard) ...
+16:45:25 [INFO] VM выключена.
+16:45:25 [INFO] Обнаружено 2 недостающих файлов, пробую disk-rescue...
+16:45:25 [INFO] disk-rescue: диск смонтирован (/tmp/vm_rescue_7285_hr9), забираю 2 файл(ов)...
+16:45:25 [WARNING] disk-rescue: C:\runner\runner_stdout_0c2f68b9-fd25-4b8f-b886-547e095933bd.log не найден и на диске
+16:45:25 [WARNING] disk-rescue: C:\runner\runner_stderr_0c2f68b9-fd25-4b8f-b886-547e095933bd.log не найден и на диске
+16:45:25 [INFO] --- Sample 13/32: benign_expand_extract_001 ---
+16:45:25 [INFO] ============================================================
+16:45:25 [INFO] sample_id=benign_expand_extract_001  run_id=526438e2-7aec-48e8-bbb2-c854bce23d6c
+16:45:25 [INFO] ============================================================
+16:45:25 [INFO] Откат VM к snapshot 'Snapshot 21' ...
+16:45:25 [INFO] Откат выполнен.
+16:45:25 [INFO] Запуск VM (nogui) ...
+16:45:26 [INFO] VM запущена. Ждём 40 сек начальной загрузки ...
+16:46:06 [INFO] Ожидание VMware Tools (timeout=600s) ...
+16:46:09 [INFO] VMware Tools готовы (попытка 1).
+16:46:12 [INFO] Запуск в guest: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NonInteractive -Command New-Item -Path 'C:\runner' -ItemType Directory -Force | Out-Null
+16:46:14 [INFO] Директория в guest создана: C:\runner
+16:46:14 [INFO] Конфиг: sample_id=benign_expand_extract_001 duration=300s post_kill=30s vm_label=vm_a_5min
+16:46:14 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/tmp/_tmp_run_config_526438e2-7aec-48e8-bbb2-c854bce23d6c.json  ->  C:\runner\single_run_config.json
+16:46:15 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/guest_runner_poc.py  ->  C:\runner\guest_runner_poc.py
+16:46:16 [INFO] Свежий guest_runner скопирован в VM.
+16:46:16 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/clean_workload.py  ->  C:\runner\clean_workload.py
+16:46:16 [INFO] clean_workload.py скопирован в VM.
+16:46:16 [INFO] Запуск в guest: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NonInteractive -Command Start-Process -FilePath 'C:\Python311\python.exe' -ArgumentList @('C:\runner\guest_runner_poc.py','--config','C:\runner\single_run_config.json') -NoNewWindow -RedirectStandardOutput 'C:\runner\runner_stdout_526438e2-7aec-48e8-bbb2-c854bce23d6c.log' -RedirectStandardError 'C:\runner\runner_stderr_526438e2-7aec-48e8-bbb2-c854bce23d6c.log'
+16:46:18 [INFO] guest_runner запущен. Ждём READY_FOR_PULL ...
+16:46:26 [WARNING] Диагностика: python.exe НЕ найден в процессах!
+16:46:26 [INFO] Ожидание READY_FOR_PULL.json (timeout=2400s) ...
+16:46:27 [INFO] READY_FOR_PULL.json найден!
+16:46:27 [INFO] Папка прогона: /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_expand_extract_001
+16:46:28 [INFO] Guest -> Host: C:\traces\526438e2-7aec-48e8-bbb2-c854bce23d6c\metadata.json  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_expand_extract_001/metadata.json
+16:46:29 [INFO]   OK: metadata.json → benign_expand_extract_001/
+16:46:30 [INFO] Guest -> Host: C:\traces\526438e2-7aec-48e8-bbb2-c854bce23d6c\smoke_test.json  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_expand_extract_001/smoke_test.json
+16:46:30 [INFO]   OK: smoke_test.json → benign_expand_extract_001/
+16:46:32 [INFO] Guest -> Host: C:\traces\526438e2-7aec-48e8-bbb2-c854bce23d6c\READY_FOR_PULL.json  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_expand_extract_001/READY_FOR_PULL.json
+16:46:32 [INFO]   OK: READY_FOR_PULL.json → benign_expand_extract_001/
+16:46:33 [INFO] Guest -> Host: C:\traces\526438e2-7aec-48e8-bbb2-c854bce23d6c\guest_runner.log  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_expand_extract_001/guest_runner.log
+16:46:34 [INFO]   OK: guest_runner.log → benign_expand_extract_001/
+16:46:35 [WARNING]   MISSING: workload_manifest.json
+16:46:36 [INFO] Guest -> Host: C:\traces\526438e2-7aec-48e8-bbb2-c854bce23d6c\markers.jsonl  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_expand_extract_001/trace/markers.jsonl
+16:46:37 [INFO]   OK: markers.jsonl → trace/
+16:46:38 [WARNING]   MISSING: benign_expand_extract_001_trace.xml
+16:46:38 [INFO] Pull завершён: 5/7 файлов.
+16:46:38 [INFO] Артефакты сохранены: /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_expand_extract_001
+16:46:38 [INFO] Пропускаю xml_to_txt: trace.xml слишком мал (0 bytes)
+16:46:38 [INFO] Выключение VM (hard) ...
+16:46:38 [INFO] VM выключена.
+16:46:38 [INFO] Обнаружено 3 недостающих файлов, пробую disk-rescue...
+16:46:39 [INFO] disk-rescue: диск смонтирован (/tmp/vm_rescue_73mdzniv), забираю 3 файл(ов)...
+16:46:39 [WARNING] disk-rescue: C:\runner\runner_stdout_526438e2-7aec-48e8-bbb2-c854bce23d6c.log не найден и на диске
+16:46:39 [WARNING] disk-rescue: C:\runner\runner_stderr_526438e2-7aec-48e8-bbb2-c854bce23d6c.log не найден и на диске
+16:46:39 [WARNING] disk-rescue: C:\traces\526438e2-7aec-48e8-bbb2-c854bce23d6c\benign_expand_extract_001_trace.xml не найден и на диске
+16:46:39 [INFO] --- Sample 14/32: benign_xcopy_tree_001 ---
+16:46:39 [INFO] ============================================================
+16:46:39 [INFO] sample_id=benign_xcopy_tree_001  run_id=2080cd21-efe9-457f-9739-1a58a7788311
+16:46:39 [INFO] ============================================================
+16:46:39 [INFO] Откат VM к snapshot 'Snapshot 21' ...
+16:46:39 [INFO] Откат выполнен.
+16:46:39 [INFO] Запуск VM (nogui) ...
+16:46:40 [INFO] VM запущена. Ждём 40 сек начальной загрузки ...
+16:47:20 [INFO] Ожидание VMware Tools (timeout=600s) ...
+16:47:22 [INFO] VMware Tools готовы (попытка 1).
+16:47:25 [INFO] Запуск в guest: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NonInteractive -Command New-Item -Path 'C:\runner' -ItemType Directory -Force | Out-Null
+16:47:28 [INFO] Директория в guest создана: C:\runner
+16:47:28 [INFO] Конфиг: sample_id=benign_xcopy_tree_001 duration=300s post_kill=30s vm_label=vm_a_5min
+16:47:28 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/tmp/_tmp_run_config_2080cd21-efe9-457f-9739-1a58a7788311.json  ->  C:\runner\single_run_config.json
+16:47:28 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/guest_runner_poc.py  ->  C:\runner\guest_runner_poc.py
+16:47:29 [INFO] Свежий guest_runner скопирован в VM.
+16:47:29 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/clean_workload.py  ->  C:\runner\clean_workload.py
+16:47:30 [INFO] clean_workload.py скопирован в VM.
+16:47:30 [INFO] Запуск в guest: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NonInteractive -Command Start-Process -FilePath 'C:\Python311\python.exe' -ArgumentList @('C:\runner\guest_runner_poc.py','--config','C:\runner\single_run_config.json') -NoNewWindow -RedirectStandardOutput 'C:\runner\runner_stdout_2080cd21-efe9-457f-9739-1a58a7788311.log' -RedirectStandardError 'C:\runner\runner_stderr_2080cd21-efe9-457f-9739-1a58a7788311.log'
+16:47:32 [INFO] guest_runner запущен. Ждём READY_FOR_PULL ...
+16:47:39 [INFO] Диагностика: python.exe в процессах ✓
+16:47:39 [INFO] Ожидание READY_FOR_PULL.json (timeout=2400s) ...
+16:47:46 [INFO] READY_FOR_PULL.json найден!
+16:47:46 [INFO] Папка прогона: /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_xcopy_tree_001
+16:47:47 [INFO] Guest -> Host: C:\traces\2080cd21-efe9-457f-9739-1a58a7788311\metadata.json  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_xcopy_tree_001/metadata.json
+16:47:48 [INFO]   OK: metadata.json → benign_xcopy_tree_001/
+16:47:49 [INFO] Guest -> Host: C:\traces\2080cd21-efe9-457f-9739-1a58a7788311\smoke_test.json  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_xcopy_tree_001/smoke_test.json
+16:47:50 [INFO]   OK: smoke_test.json → benign_xcopy_tree_001/
+16:47:51 [INFO] Guest -> Host: C:\traces\2080cd21-efe9-457f-9739-1a58a7788311\READY_FOR_PULL.json  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_xcopy_tree_001/READY_FOR_PULL.json
+16:47:52 [INFO]   OK: READY_FOR_PULL.json → benign_xcopy_tree_001/
+16:47:53 [INFO] Guest -> Host: C:\traces\2080cd21-efe9-457f-9739-1a58a7788311\guest_runner.log  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_xcopy_tree_001/guest_runner.log
+16:47:53 [INFO]   OK: guest_runner.log → benign_xcopy_tree_001/
+16:47:54 [INFO] Guest -> Host: C:\traces\2080cd21-efe9-457f-9739-1a58a7788311\workload_manifest.json  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_xcopy_tree_001/workload_manifest.json
+16:47:55 [INFO]   OK: workload_manifest.json → benign_xcopy_tree_001/
+16:47:56 [INFO] Guest -> Host: C:\traces\2080cd21-efe9-457f-9739-1a58a7788311\markers.jsonl  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_xcopy_tree_001/trace/markers.jsonl
+16:47:57 [INFO]   OK: markers.jsonl → trace/
+16:47:58 [INFO] Guest -> Host: C:\traces\2080cd21-efe9-457f-9739-1a58a7788311\benign_xcopy_tree_001_trace.xml  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_xcopy_tree_001/trace/benign_xcopy_tree_001_trace.xml
+16:48:04 [INFO]   OK: benign_xcopy_tree_001_trace.xml → trace/
+16:48:04 [INFO] Pull завершён: 7/7 файлов.
+16:48:04 [INFO] XML trace (по маркерам): 19221013 bytes
+16:48:04 [INFO] Артефакты сохранены: /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_xcopy_tree_001
+16:48:04 [INFO] events.txt создан: 5202488 bytes
+16:48:04 [INFO] Выключение VM (hard) ...
+16:48:05 [INFO] VM выключена.
+16:48:05 [INFO] Обнаружено 2 недостающих файлов, пробую disk-rescue...
+16:48:05 [INFO] disk-rescue: диск смонтирован (/tmp/vm_rescue_wuphwbh5), забираю 2 файл(ов)...
+16:48:05 [WARNING] disk-rescue: C:\runner\runner_stdout_2080cd21-efe9-457f-9739-1a58a7788311.log не найден и на диске
+16:48:05 [WARNING] disk-rescue: C:\runner\runner_stderr_2080cd21-efe9-457f-9739-1a58a7788311.log не найден и на диске
+16:48:05 [INFO] --- Sample 15/32: benign_powershell_bulk_rename_001 ---
+16:48:05 [INFO] ============================================================
+16:48:05 [INFO] sample_id=benign_powershell_bulk_rename_001  run_id=703db566-8648-409f-9bcc-3a21de9c29d2
+16:48:05 [INFO] ============================================================
+16:48:05 [INFO] Откат VM к snapshot 'Snapshot 21' ...
+16:48:05 [INFO] Откат выполнен.
+16:48:05 [INFO] Запуск VM (nogui) ...
+16:48:06 [INFO] VM запущена. Ждём 40 сек начальной загрузки ...
+16:48:46 [INFO] Ожидание VMware Tools (timeout=600s) ...
+16:48:49 [INFO] VMware Tools готовы (попытка 1).
+16:48:52 [INFO] Запуск в guest: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NonInteractive -Command New-Item -Path 'C:\runner' -ItemType Directory -Force | Out-Null
+16:48:54 [INFO] Директория в guest создана: C:\runner
+16:48:54 [INFO] Конфиг: sample_id=benign_powershell_bulk_rename_001 duration=300s post_kill=30s vm_label=vm_a_5min
+16:48:54 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/tmp/_tmp_run_config_703db566-8648-409f-9bcc-3a21de9c29d2.json  ->  C:\runner\single_run_config.json
+16:48:55 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/guest_runner_poc.py  ->  C:\runner\guest_runner_poc.py
+16:48:55 [INFO] Свежий guest_runner скопирован в VM.
+16:48:55 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/clean_workload.py  ->  C:\runner\clean_workload.py
+16:48:56 [INFO] clean_workload.py скопирован в VM.
+16:48:56 [INFO] Запуск в guest: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NonInteractive -Command Start-Process -FilePath 'C:\Python311\python.exe' -ArgumentList @('C:\runner\guest_runner_poc.py','--config','C:\runner\single_run_config.json') -NoNewWindow -RedirectStandardOutput 'C:\runner\runner_stdout_703db566-8648-409f-9bcc-3a21de9c29d2.log' -RedirectStandardError 'C:\runner\runner_stderr_703db566-8648-409f-9bcc-3a21de9c29d2.log'
+16:48:58 [INFO] guest_runner запущен. Ждём READY_FOR_PULL ...
+16:49:06 [INFO] Диагностика: python.exe в процессах ✓
+16:49:06 [INFO] Ожидание READY_FOR_PULL.json (timeout=2400s) ...
+16:49:12 [INFO] READY_FOR_PULL.json найден!
+16:49:12 [INFO] Папка прогона: /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_powershell_bulk_rename_001
+16:49:13 [INFO] Guest -> Host: C:\traces\703db566-8648-409f-9bcc-3a21de9c29d2\metadata.json  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_powershell_bulk_rename_001/metadata.json
+16:49:14 [INFO]   OK: metadata.json → benign_powershell_bulk_rename_001/
+16:49:15 [INFO] Guest -> Host: C:\traces\703db566-8648-409f-9bcc-3a21de9c29d2\smoke_test.json  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_powershell_bulk_rename_001/smoke_test.json
+16:49:16 [INFO]   OK: smoke_test.json → benign_powershell_bulk_rename_001/
+16:49:17 [INFO] Guest -> Host: C:\traces\703db566-8648-409f-9bcc-3a21de9c29d2\READY_FOR_PULL.json  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_powershell_bulk_rename_001/READY_FOR_PULL.json
+16:49:18 [INFO]   OK: READY_FOR_PULL.json → benign_powershell_bulk_rename_001/
+16:49:19 [INFO] Guest -> Host: C:\traces\703db566-8648-409f-9bcc-3a21de9c29d2\guest_runner.log  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_powershell_bulk_rename_001/guest_runner.log
+16:49:19 [INFO]   OK: guest_runner.log → benign_powershell_bulk_rename_001/
+16:49:21 [INFO] Guest -> Host: C:\traces\703db566-8648-409f-9bcc-3a21de9c29d2\workload_manifest.json  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_powershell_bulk_rename_001/workload_manifest.json
+16:49:21 [INFO]   OK: workload_manifest.json → benign_powershell_bulk_rename_001/
+16:49:22 [INFO] Guest -> Host: C:\traces\703db566-8648-409f-9bcc-3a21de9c29d2\markers.jsonl  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_powershell_bulk_rename_001/trace/markers.jsonl
+16:49:23 [INFO]   OK: markers.jsonl → trace/
+16:49:24 [INFO] Guest -> Host: C:\traces\703db566-8648-409f-9bcc-3a21de9c29d2\benign_powershell_bulk_rename_001_trace.xml  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_powershell_bulk_rename_001/trace/benign_powershell_bulk_rename_001_trace.xml
+16:49:32 [INFO]   OK: benign_powershell_bulk_rename_001_trace.xml → trace/
+16:49:32 [INFO] Pull завершён: 7/7 файлов.
+16:49:32 [INFO] XML trace (по маркерам): 26041644 bytes
+16:49:32 [INFO] Артефакты сохранены: /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_powershell_bulk_rename_001
+16:49:32 [INFO] events.txt создан: 6797367 bytes
+16:49:32 [INFO] Выключение VM (hard) ...
+16:49:33 [INFO] VM выключена.
+16:49:33 [INFO] Обнаружено 2 недостающих файлов, пробую disk-rescue...
+16:49:33 [INFO] disk-rescue: диск смонтирован (/tmp/vm_rescue_amrwmvvy), забираю 2 файл(ов)...
+16:49:33 [WARNING] disk-rescue: C:\runner\runner_stdout_703db566-8648-409f-9bcc-3a21de9c29d2.log не найден и на диске
+16:49:33 [WARNING] disk-rescue: C:\runner\runner_stderr_703db566-8648-409f-9bcc-3a21de9c29d2.log не найден и на диске
+16:49:33 [INFO] --- Sample 16/32: benign_7zip_create_7z_encrypted_001 ---
+16:49:33 [INFO] ============================================================
+16:49:33 [INFO] sample_id=benign_7zip_create_7z_encrypted_001  run_id=99551a79-bfaa-4db4-9cb8-89ff4d4bb567
+16:49:33 [INFO] ============================================================
+16:49:33 [INFO] Откат VM к snapshot 'Snapshot 21' ...
+16:49:33 [INFO] Откат выполнен.
+16:49:33 [INFO] Запуск VM (nogui) ...
+16:49:34 [INFO] VM запущена. Ждём 40 сек начальной загрузки ...
+16:50:14 [INFO] Ожидание VMware Tools (timeout=600s) ...
+16:50:17 [INFO] VMware Tools готовы (попытка 1).
+16:50:20 [INFO] Запуск в guest: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NonInteractive -Command New-Item -Path 'C:\runner' -ItemType Directory -Force | Out-Null
+16:50:22 [INFO] Директория в guest создана: C:\runner
+16:50:22 [INFO] Конфиг: sample_id=benign_7zip_create_7z_encrypted_001 duration=300s post_kill=30s vm_label=vm_a_5min
+16:50:22 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/tmp/_tmp_run_config_99551a79-bfaa-4db4-9cb8-89ff4d4bb567.json  ->  C:\runner\single_run_config.json
+16:50:23 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/guest_runner_poc.py  ->  C:\runner\guest_runner_poc.py
+16:50:24 [INFO] Свежий guest_runner скопирован в VM.
+16:50:24 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/clean_workload.py  ->  C:\runner\clean_workload.py
+16:50:24 [INFO] clean_workload.py скопирован в VM.
+16:50:24 [INFO] Запуск в guest: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NonInteractive -Command Start-Process -FilePath 'C:\Python311\python.exe' -ArgumentList @('C:\runner\guest_runner_poc.py','--config','C:\runner\single_run_config.json') -NoNewWindow -RedirectStandardOutput 'C:\runner\runner_stdout_99551a79-bfaa-4db4-9cb8-89ff4d4bb567.log' -RedirectStandardError 'C:\runner\runner_stderr_99551a79-bfaa-4db4-9cb8-89ff4d4bb567.log'
+16:50:27 [INFO] guest_runner запущен. Ждём READY_FOR_PULL ...
+16:50:34 [INFO] Диагностика: python.exe в процессах ✓
+16:50:34 [INFO] Ожидание READY_FOR_PULL.json (timeout=2400s) ...
+16:50:47 [INFO] READY_FOR_PULL.json найден!
+16:50:47 [INFO] Папка прогона: /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_7zip_create_7z_encrypted_001
+16:50:48 [INFO] Guest -> Host: C:\traces\99551a79-bfaa-4db4-9cb8-89ff4d4bb567\metadata.json  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_7zip_create_7z_encrypted_001/metadata.json
+16:50:49 [INFO]   OK: metadata.json → benign_7zip_create_7z_encrypted_001/
+16:50:50 [INFO] Guest -> Host: C:\traces\99551a79-bfaa-4db4-9cb8-89ff4d4bb567\smoke_test.json  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_7zip_create_7z_encrypted_001/smoke_test.json
+16:50:51 [INFO]   OK: smoke_test.json → benign_7zip_create_7z_encrypted_001/
+16:50:52 [INFO] Guest -> Host: C:\traces\99551a79-bfaa-4db4-9cb8-89ff4d4bb567\READY_FOR_PULL.json  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_7zip_create_7z_encrypted_001/READY_FOR_PULL.json
+16:50:53 [INFO]   OK: READY_FOR_PULL.json → benign_7zip_create_7z_encrypted_001/
+16:50:54 [INFO] Guest -> Host: C:\traces\99551a79-bfaa-4db4-9cb8-89ff4d4bb567\guest_runner.log  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_7zip_create_7z_encrypted_001/guest_runner.log
+16:50:54 [INFO]   OK: guest_runner.log → benign_7zip_create_7z_encrypted_001/
+16:50:55 [INFO] Guest -> Host: C:\traces\99551a79-bfaa-4db4-9cb8-89ff4d4bb567\workload_manifest.json  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_7zip_create_7z_encrypted_001/workload_manifest.json
+16:50:56 [INFO]   OK: workload_manifest.json → benign_7zip_create_7z_encrypted_001/
+16:50:57 [INFO] Guest -> Host: C:\traces\99551a79-bfaa-4db4-9cb8-89ff4d4bb567\markers.jsonl  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_7zip_create_7z_encrypted_001/trace/markers.jsonl
+16:50:58 [INFO]   OK: markers.jsonl → trace/
+16:50:59 [INFO] Guest -> Host: C:\traces\99551a79-bfaa-4db4-9cb8-89ff4d4bb567\benign_7zip_create_7z_encrypted_001_trace.xml  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_7zip_create_7z_encrypted_001/trace/benign_7zip_create_7z_encrypted_001_trace.xml
+16:51:11 [INFO]   OK: benign_7zip_create_7z_encrypted_001_trace.xml → trace/
+16:51:11 [INFO] Pull завершён: 7/7 файлов.
+16:51:11 [INFO] XML trace (по маркерам): 43590966 bytes
+16:51:11 [INFO] Артефакты сохранены: /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_7zip_create_7z_encrypted_001
+16:51:11 [INFO] events.txt создан: 11729389 bytes
+16:51:12 [INFO] Выключение VM (hard) ...
+16:51:12 [INFO] VM выключена.
+16:51:12 [INFO] Обнаружено 2 недостающих файлов, пробую disk-rescue...
+16:51:12 [INFO] disk-rescue: диск смонтирован (/tmp/vm_rescue_gtcuvuhl), забираю 2 файл(ов)...
+16:51:12 [WARNING] disk-rescue: C:\runner\runner_stdout_99551a79-bfaa-4db4-9cb8-89ff4d4bb567.log не найден и на диске
+16:51:12 [WARNING] disk-rescue: C:\runner\runner_stderr_99551a79-bfaa-4db4-9cb8-89ff4d4bb567.log не найден и на диске
+16:51:12 [INFO] --- Sample 17/32: benign_winrar_create_rar_encrypted_001 ---
+16:51:12 [INFO] ============================================================
+16:51:12 [INFO] sample_id=benign_winrar_create_rar_encrypted_001  run_id=43e2882d-0260-4342-924d-6a0fcbba93b2
+16:51:12 [INFO] ============================================================
+16:51:12 [INFO] Откат VM к snapshot 'Snapshot 21' ...
+16:51:13 [INFO] Откат выполнен.
+16:51:13 [INFO] Запуск VM (nogui) ...
+16:51:14 [INFO] VM запущена. Ждём 40 сек начальной загрузки ...
+16:51:54 [INFO] Ожидание VMware Tools (timeout=600s) ...
+16:51:56 [INFO] VMware Tools готовы (попытка 1).
+16:51:59 [INFO] Запуск в guest: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NonInteractive -Command New-Item -Path 'C:\runner' -ItemType Directory -Force | Out-Null
+16:52:02 [INFO] Директория в guest создана: C:\runner
+16:52:02 [INFO] Конфиг: sample_id=benign_winrar_create_rar_encrypted_001 duration=300s post_kill=30s vm_label=vm_a_5min
+16:52:02 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/tmp/_tmp_run_config_43e2882d-0260-4342-924d-6a0fcbba93b2.json  ->  C:\runner\single_run_config.json
+16:52:02 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/guest_runner_poc.py  ->  C:\runner\guest_runner_poc.py
+16:52:03 [INFO] Свежий guest_runner скопирован в VM.
+16:52:03 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/clean_workload.py  ->  C:\runner\clean_workload.py
+16:52:04 [INFO] clean_workload.py скопирован в VM.
+16:52:04 [INFO] Запуск в guest: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NonInteractive -Command Start-Process -FilePath 'C:\Python311\python.exe' -ArgumentList @('C:\runner\guest_runner_poc.py','--config','C:\runner\single_run_config.json') -NoNewWindow -RedirectStandardOutput 'C:\runner\runner_stdout_43e2882d-0260-4342-924d-6a0fcbba93b2.log' -RedirectStandardError 'C:\runner\runner_stderr_43e2882d-0260-4342-924d-6a0fcbba93b2.log'
+16:52:06 [INFO] guest_runner запущен. Ждём READY_FOR_PULL ...
+16:52:13 [INFO] Диагностика: python.exe в процессах ✓
+16:52:13 [INFO] Ожидание READY_FOR_PULL.json (timeout=2400s) ...
+16:52:20 [INFO] READY_FOR_PULL.json найден!
+16:52:20 [INFO] Папка прогона: /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_winrar_create_rar_encrypted_001
+16:52:21 [INFO] Guest -> Host: C:\traces\43e2882d-0260-4342-924d-6a0fcbba93b2\metadata.json  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_winrar_create_rar_encrypted_001/metadata.json
+16:52:22 [INFO]   OK: metadata.json → benign_winrar_create_rar_encrypted_001/
+16:52:23 [INFO] Guest -> Host: C:\traces\43e2882d-0260-4342-924d-6a0fcbba93b2\smoke_test.json  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_winrar_create_rar_encrypted_001/smoke_test.json
+16:52:23 [INFO]   OK: smoke_test.json → benign_winrar_create_rar_encrypted_001/
+16:52:24 [INFO] Guest -> Host: C:\traces\43e2882d-0260-4342-924d-6a0fcbba93b2\READY_FOR_PULL.json  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_winrar_create_rar_encrypted_001/READY_FOR_PULL.json
+16:52:25 [INFO]   OK: READY_FOR_PULL.json → benign_winrar_create_rar_encrypted_001/
+16:52:26 [INFO] Guest -> Host: C:\traces\43e2882d-0260-4342-924d-6a0fcbba93b2\guest_runner.log  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_winrar_create_rar_encrypted_001/guest_runner.log
+16:52:27 [INFO]   OK: guest_runner.log → benign_winrar_create_rar_encrypted_001/
+16:52:28 [INFO] Guest -> Host: C:\traces\43e2882d-0260-4342-924d-6a0fcbba93b2\workload_manifest.json  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_winrar_create_rar_encrypted_001/workload_manifest.json
+16:52:29 [INFO]   OK: workload_manifest.json → benign_winrar_create_rar_encrypted_001/
+16:52:30 [INFO] Guest -> Host: C:\traces\43e2882d-0260-4342-924d-6a0fcbba93b2\markers.jsonl  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_winrar_create_rar_encrypted_001/trace/markers.jsonl
+16:52:30 [INFO]   OK: markers.jsonl → trace/
+16:52:32 [INFO] Guest -> Host: C:\traces\43e2882d-0260-4342-924d-6a0fcbba93b2\benign_winrar_create_rar_encrypted_001_trace.xml  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_winrar_create_rar_encrypted_001/trace/benign_winrar_create_rar_encrypted_001_trace.xml
+16:52:41 [INFO]   OK: benign_winrar_create_rar_encrypted_001_trace.xml → trace/
+16:52:41 [INFO] Pull завершён: 7/7 файлов.
+16:52:41 [INFO] XML trace (по маркерам): 32327593 bytes
+16:52:41 [INFO] Артефакты сохранены: /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_winrar_create_rar_encrypted_001
+16:52:41 [INFO] events.txt создан: 8682177 bytes
+16:52:41 [INFO] Выключение VM (hard) ...
+16:52:42 [INFO] VM выключена.
+16:52:42 [INFO] Обнаружено 2 недостающих файлов, пробую disk-rescue...
+16:52:42 [INFO] disk-rescue: диск смонтирован (/tmp/vm_rescue_3hrxp4it), забираю 2 файл(ов)...
+16:52:42 [WARNING] disk-rescue: C:\runner\runner_stdout_43e2882d-0260-4342-924d-6a0fcbba93b2.log не найден и на диске
+16:52:42 [WARNING] disk-rescue: C:\runner\runner_stderr_43e2882d-0260-4342-924d-6a0fcbba93b2.log не найден и на диске
+16:52:42 [INFO] --- Sample 18/32: benign_age_encrypt_files_001 ---
+16:52:42 [INFO] ============================================================
+16:52:42 [INFO] sample_id=benign_age_encrypt_files_001  run_id=f00245d4-50fe-4d9a-b9eb-fe858abdfe2a
+16:52:42 [INFO] ============================================================
+16:52:42 [INFO] Откат VM к snapshot 'Snapshot 21' ...
+16:52:42 [INFO] Откат выполнен.
+16:52:42 [INFO] Запуск VM (nogui) ...
+16:52:43 [INFO] VM запущена. Ждём 40 сек начальной загрузки ...
+16:53:23 [INFO] Ожидание VMware Tools (timeout=600s) ...
+16:53:26 [INFO] VMware Tools готовы (попытка 1).
+16:53:29 [INFO] Запуск в guest: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NonInteractive -Command New-Item -Path 'C:\runner' -ItemType Directory -Force | Out-Null
+16:53:32 [INFO] Директория в guest создана: C:\runner
+16:53:32 [INFO] Конфиг: sample_id=benign_age_encrypt_files_001 duration=300s post_kill=30s vm_label=vm_a_5min
+16:53:32 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/tmp/_tmp_run_config_f00245d4-50fe-4d9a-b9eb-fe858abdfe2a.json  ->  C:\runner\single_run_config.json
+16:53:33 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/guest_runner_poc.py  ->  C:\runner\guest_runner_poc.py
+16:53:34 [INFO] Свежий guest_runner скопирован в VM.
+16:53:34 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/clean_workload.py  ->  C:\runner\clean_workload.py
+16:53:35 [INFO] clean_workload.py скопирован в VM.
+16:53:35 [INFO] Запуск в guest: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NonInteractive -Command Start-Process -FilePath 'C:\Python311\python.exe' -ArgumentList @('C:\runner\guest_runner_poc.py','--config','C:\runner\single_run_config.json') -NoNewWindow -RedirectStandardOutput 'C:\runner\runner_stdout_f00245d4-50fe-4d9a-b9eb-fe858abdfe2a.log' -RedirectStandardError 'C:\runner\runner_stderr_f00245d4-50fe-4d9a-b9eb-fe858abdfe2a.log'
+16:53:37 [INFO] guest_runner запущен. Ждём READY_FOR_PULL ...
+16:53:45 [WARNING] Диагностика: python.exe НЕ найден в процессах!
+16:53:45 [INFO] Ожидание READY_FOR_PULL.json (timeout=2400s) ...
+16:53:46 [INFO] READY_FOR_PULL.json найден!
+16:53:46 [INFO] Папка прогона: /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_age_encrypt_files_001
+16:53:48 [INFO] Guest -> Host: C:\traces\f00245d4-50fe-4d9a-b9eb-fe858abdfe2a\metadata.json  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_age_encrypt_files_001/metadata.json
+16:53:49 [INFO]   OK: metadata.json → benign_age_encrypt_files_001/
+16:53:52 [INFO] Guest -> Host: C:\traces\f00245d4-50fe-4d9a-b9eb-fe858abdfe2a\smoke_test.json  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_age_encrypt_files_001/smoke_test.json
+16:53:53 [INFO]   OK: smoke_test.json → benign_age_encrypt_files_001/
+16:53:54 [INFO] Guest -> Host: C:\traces\f00245d4-50fe-4d9a-b9eb-fe858abdfe2a\READY_FOR_PULL.json  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_age_encrypt_files_001/READY_FOR_PULL.json
+16:53:55 [INFO]   OK: READY_FOR_PULL.json → benign_age_encrypt_files_001/
+16:53:57 [INFO] Guest -> Host: C:\traces\f00245d4-50fe-4d9a-b9eb-fe858abdfe2a\guest_runner.log  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_age_encrypt_files_001/guest_runner.log
+16:53:58 [INFO]   OK: guest_runner.log → benign_age_encrypt_files_001/
+16:53:59 [WARNING]   MISSING: workload_manifest.json
+16:54:01 [INFO] Guest -> Host: C:\traces\f00245d4-50fe-4d9a-b9eb-fe858abdfe2a\markers.jsonl  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_age_encrypt_files_001/trace/markers.jsonl
+16:54:02 [INFO]   OK: markers.jsonl → trace/
+16:54:04 [WARNING]   MISSING: benign_age_encrypt_files_001_trace.xml
+16:54:04 [INFO] Pull завершён: 5/7 файлов.
+16:54:04 [INFO] Артефакты сохранены: /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_age_encrypt_files_001
+16:54:04 [INFO] Пропускаю xml_to_txt: trace.xml слишком мал (0 bytes)
+16:54:04 [INFO] Выключение VM (hard) ...
+16:54:04 [INFO] VM выключена.
+16:54:04 [INFO] Обнаружено 3 недостающих файлов, пробую disk-rescue...
+16:54:04 [INFO] disk-rescue: диск смонтирован (/tmp/vm_rescue__grxyj9_), забираю 3 файл(ов)...
+16:54:04 [WARNING] disk-rescue: C:\runner\runner_stdout_f00245d4-50fe-4d9a-b9eb-fe858abdfe2a.log не найден и на диске
+16:54:04 [WARNING] disk-rescue: C:\runner\runner_stderr_f00245d4-50fe-4d9a-b9eb-fe858abdfe2a.log не найден и на диске
+16:54:04 [WARNING] disk-rescue: C:\traces\f00245d4-50fe-4d9a-b9eb-fe858abdfe2a\benign_age_encrypt_files_001_trace.xml не найден и на диске
+16:54:05 [INFO] --- Sample 19/32: benign_gpg_encrypt_files_001 ---
+16:54:05 [INFO] ============================================================
+16:54:05 [INFO] sample_id=benign_gpg_encrypt_files_001  run_id=8b101247-40e3-4717-ae76-9c2b0727843d
+16:54:05 [INFO] ============================================================
+16:54:05 [INFO] Откат VM к snapshot 'Snapshot 21' ...
+16:54:05 [INFO] Откат выполнен.
+16:54:05 [INFO] Запуск VM (nogui) ...
+16:54:06 [INFO] VM запущена. Ждём 40 сек начальной загрузки ...
+16:54:46 [INFO] Ожидание VMware Tools (timeout=600s) ...
+16:54:48 [INFO] VMware Tools готовы (попытка 1).
+16:54:51 [INFO] Запуск в guest: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NonInteractive -Command New-Item -Path 'C:\runner' -ItemType Directory -Force | Out-Null
+16:54:53 [INFO] Директория в guest создана: C:\runner
+16:54:53 [INFO] Конфиг: sample_id=benign_gpg_encrypt_files_001 duration=300s post_kill=30s vm_label=vm_a_5min
+16:54:53 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/tmp/_tmp_run_config_8b101247-40e3-4717-ae76-9c2b0727843d.json  ->  C:\runner\single_run_config.json
+16:54:54 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/guest_runner_poc.py  ->  C:\runner\guest_runner_poc.py
+16:54:55 [INFO] Свежий guest_runner скопирован в VM.
+16:54:55 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/clean_workload.py  ->  C:\runner\clean_workload.py
+16:54:56 [INFO] clean_workload.py скопирован в VM.
+16:54:56 [INFO] Запуск в guest: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NonInteractive -Command Start-Process -FilePath 'C:\Python311\python.exe' -ArgumentList @('C:\runner\guest_runner_poc.py','--config','C:\runner\single_run_config.json') -NoNewWindow -RedirectStandardOutput 'C:\runner\runner_stdout_8b101247-40e3-4717-ae76-9c2b0727843d.log' -RedirectStandardError 'C:\runner\runner_stderr_8b101247-40e3-4717-ae76-9c2b0727843d.log'
+16:54:58 [INFO] guest_runner запущен. Ждём READY_FOR_PULL ...
+16:55:05 [INFO] Диагностика: python.exe в процессах ✓
+16:55:05 [INFO] Ожидание READY_FOR_PULL.json (timeout=2400s) ...
+16:55:18 [INFO] READY_FOR_PULL.json найден!
+16:55:18 [INFO] Папка прогона: /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_gpg_encrypt_files_001
+16:55:19 [INFO] Guest -> Host: C:\traces\8b101247-40e3-4717-ae76-9c2b0727843d\metadata.json  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_gpg_encrypt_files_001/metadata.json
+16:55:20 [INFO]   OK: metadata.json → benign_gpg_encrypt_files_001/
+16:55:21 [INFO] Guest -> Host: C:\traces\8b101247-40e3-4717-ae76-9c2b0727843d\smoke_test.json  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_gpg_encrypt_files_001/smoke_test.json
+16:55:21 [INFO]   OK: smoke_test.json → benign_gpg_encrypt_files_001/
+16:55:22 [INFO] Guest -> Host: C:\traces\8b101247-40e3-4717-ae76-9c2b0727843d\READY_FOR_PULL.json  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_gpg_encrypt_files_001/READY_FOR_PULL.json
+16:55:23 [INFO]   OK: READY_FOR_PULL.json → benign_gpg_encrypt_files_001/
+16:55:24 [INFO] Guest -> Host: C:\traces\8b101247-40e3-4717-ae76-9c2b0727843d\guest_runner.log  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_gpg_encrypt_files_001/guest_runner.log
+16:55:25 [INFO]   OK: guest_runner.log → benign_gpg_encrypt_files_001/
+16:55:26 [INFO] Guest -> Host: C:\traces\8b101247-40e3-4717-ae76-9c2b0727843d\workload_manifest.json  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_gpg_encrypt_files_001/workload_manifest.json
+16:55:27 [INFO]   OK: workload_manifest.json → benign_gpg_encrypt_files_001/
+16:55:28 [INFO] Guest -> Host: C:\traces\8b101247-40e3-4717-ae76-9c2b0727843d\markers.jsonl  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_gpg_encrypt_files_001/trace/markers.jsonl
+16:55:29 [INFO]   OK: markers.jsonl → trace/
+16:55:30 [INFO] Guest -> Host: C:\traces\8b101247-40e3-4717-ae76-9c2b0727843d\benign_gpg_encrypt_files_001_trace.xml  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_gpg_encrypt_files_001/trace/benign_gpg_encrypt_files_001_trace.xml
+16:55:39 [INFO]   OK: benign_gpg_encrypt_files_001_trace.xml → trace/
+16:55:39 [INFO] Pull завершён: 7/7 файлов.
+16:55:39 [INFO] XML trace (по маркерам): 32855246 bytes
+16:55:39 [INFO] Артефакты сохранены: /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_gpg_encrypt_files_001
+16:55:39 [INFO] events.txt создан: 8455294 bytes
+16:55:40 [INFO] Выключение VM (hard) ...
+16:55:40 [INFO] VM выключена.
+16:55:40 [INFO] Обнаружено 2 недостающих файлов, пробую disk-rescue...
+16:55:40 [INFO] disk-rescue: диск смонтирован (/tmp/vm_rescue_xzwwbsy8), забираю 2 файл(ов)...
+16:55:40 [WARNING] disk-rescue: C:\runner\runner_stdout_8b101247-40e3-4717-ae76-9c2b0727843d.log не найден и на диске
+16:55:40 [WARNING] disk-rescue: C:\runner\runner_stderr_8b101247-40e3-4717-ae76-9c2b0727843d.log не найден и на диске
+16:55:41 [INFO] --- Sample 20/32: benign_sdelete_secure_wipe_001 ---
+16:55:41 [INFO] ============================================================
+16:55:41 [INFO] sample_id=benign_sdelete_secure_wipe_001  run_id=90fb664d-889e-4251-8c6e-2e799e58b2d8
+16:55:41 [INFO] ============================================================
+16:55:41 [INFO] Откат VM к snapshot 'Snapshot 21' ...
+16:55:41 [INFO] Откат выполнен.
+16:55:41 [INFO] Запуск VM (nogui) ...
+16:55:42 [INFO] VM запущена. Ждём 40 сек начальной загрузки ...
+16:56:22 [INFO] Ожидание VMware Tools (timeout=600s) ...
+16:56:25 [INFO] VMware Tools готовы (попытка 1).
+16:56:28 [INFO] Запуск в guest: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NonInteractive -Command New-Item -Path 'C:\runner' -ItemType Directory -Force | Out-Null
+16:56:30 [INFO] Директория в guest создана: C:\runner
+16:56:30 [INFO] Конфиг: sample_id=benign_sdelete_secure_wipe_001 duration=300s post_kill=30s vm_label=vm_a_5min
+16:56:30 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/tmp/_tmp_run_config_90fb664d-889e-4251-8c6e-2e799e58b2d8.json  ->  C:\runner\single_run_config.json
+16:56:30 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/guest_runner_poc.py  ->  C:\runner\guest_runner_poc.py
+16:56:31 [INFO] Свежий guest_runner скопирован в VM.
+16:56:31 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/clean_workload.py  ->  C:\runner\clean_workload.py
+16:56:32 [INFO] clean_workload.py скопирован в VM.
+16:56:32 [INFO] Запуск в guest: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NonInteractive -Command Start-Process -FilePath 'C:\Python311\python.exe' -ArgumentList @('C:\runner\guest_runner_poc.py','--config','C:\runner\single_run_config.json') -NoNewWindow -RedirectStandardOutput 'C:\runner\runner_stdout_90fb664d-889e-4251-8c6e-2e799e58b2d8.log' -RedirectStandardError 'C:\runner\runner_stderr_90fb664d-889e-4251-8c6e-2e799e58b2d8.log'
+16:56:34 [INFO] guest_runner запущен. Ждём READY_FOR_PULL ...
+16:56:41 [INFO] Диагностика: python.exe в процессах ✓
+16:56:41 [INFO] Ожидание READY_FOR_PULL.json (timeout=2400s) ...
+16:56:48 [INFO] READY_FOR_PULL.json найден!
+16:56:48 [INFO] Папка прогона: /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_sdelete_secure_wipe_001
+16:56:49 [INFO] Guest -> Host: C:\traces\90fb664d-889e-4251-8c6e-2e799e58b2d8\metadata.json  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_sdelete_secure_wipe_001/metadata.json
+16:56:50 [INFO]   OK: metadata.json → benign_sdelete_secure_wipe_001/
+16:56:51 [INFO] Guest -> Host: C:\traces\90fb664d-889e-4251-8c6e-2e799e58b2d8\smoke_test.json  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_sdelete_secure_wipe_001/smoke_test.json
+16:56:52 [INFO]   OK: smoke_test.json → benign_sdelete_secure_wipe_001/
+16:56:53 [INFO] Guest -> Host: C:\traces\90fb664d-889e-4251-8c6e-2e799e58b2d8\READY_FOR_PULL.json  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_sdelete_secure_wipe_001/READY_FOR_PULL.json
+16:56:54 [INFO]   OK: READY_FOR_PULL.json → benign_sdelete_secure_wipe_001/
+16:56:55 [INFO] Guest -> Host: C:\traces\90fb664d-889e-4251-8c6e-2e799e58b2d8\guest_runner.log  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_sdelete_secure_wipe_001/guest_runner.log
+16:56:55 [INFO]   OK: guest_runner.log → benign_sdelete_secure_wipe_001/
+16:56:56 [INFO] Guest -> Host: C:\traces\90fb664d-889e-4251-8c6e-2e799e58b2d8\workload_manifest.json  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_sdelete_secure_wipe_001/workload_manifest.json
+16:56:57 [INFO]   OK: workload_manifest.json → benign_sdelete_secure_wipe_001/
+16:56:58 [INFO] Guest -> Host: C:\traces\90fb664d-889e-4251-8c6e-2e799e58b2d8\markers.jsonl  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_sdelete_secure_wipe_001/trace/markers.jsonl
+16:56:59 [INFO]   OK: markers.jsonl → trace/
+16:57:00 [INFO] Guest -> Host: C:\traces\90fb664d-889e-4251-8c6e-2e799e58b2d8\benign_sdelete_secure_wipe_001_trace.xml  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_sdelete_secure_wipe_001/trace/benign_sdelete_secure_wipe_001_trace.xml
+16:57:07 [INFO]   OK: benign_sdelete_secure_wipe_001_trace.xml → trace/
+16:57:07 [INFO] Pull завершён: 7/7 файлов.
+16:57:07 [INFO] XML trace (по маркерам): 24795590 bytes
+16:57:07 [INFO] Артефакты сохранены: /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_sdelete_secure_wipe_001
+16:57:07 [INFO] events.txt создан: 6759592 bytes
+16:57:07 [INFO] Выключение VM (hard) ...
+16:57:08 [INFO] VM выключена.
+16:57:08 [INFO] Обнаружено 2 недостающих файлов, пробую disk-rescue...
+16:57:08 [INFO] disk-rescue: диск смонтирован (/tmp/vm_rescue_cv_55o22), забираю 2 файл(ов)...
+16:57:08 [WARNING] disk-rescue: C:\runner\runner_stdout_90fb664d-889e-4251-8c6e-2e799e58b2d8.log не найден и на диске
+16:57:08 [WARNING] disk-rescue: C:\runner\runner_stderr_90fb664d-889e-4251-8c6e-2e799e58b2d8.log не найден и на диске
+16:57:08 [INFO] --- Sample 21/32: benign_pandoc_convert_docs_001 ---
+16:57:08 [INFO] ============================================================
+16:57:08 [INFO] sample_id=benign_pandoc_convert_docs_001  run_id=dfff20b3-b84b-4617-92ca-6579a1782fb0
+16:57:08 [INFO] ============================================================
+16:57:08 [INFO] Откат VM к snapshot 'Snapshot 21' ...
+16:57:08 [INFO] Откат выполнен.
+16:57:08 [INFO] Запуск VM (nogui) ...
+16:57:09 [INFO] VM запущена. Ждём 40 сек начальной загрузки ...
+16:57:49 [INFO] Ожидание VMware Tools (timeout=600s) ...
+16:57:52 [INFO] VMware Tools готовы (попытка 1).
+16:57:55 [INFO] Запуск в guest: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NonInteractive -Command New-Item -Path 'C:\runner' -ItemType Directory -Force | Out-Null
+16:57:57 [INFO] Директория в guest создана: C:\runner
+16:57:57 [INFO] Конфиг: sample_id=benign_pandoc_convert_docs_001 duration=300s post_kill=30s vm_label=vm_a_5min
+16:57:57 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/tmp/_tmp_run_config_dfff20b3-b84b-4617-92ca-6579a1782fb0.json  ->  C:\runner\single_run_config.json
+16:57:58 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/guest_runner_poc.py  ->  C:\runner\guest_runner_poc.py
+16:57:59 [INFO] Свежий guest_runner скопирован в VM.
+16:57:59 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/clean_workload.py  ->  C:\runner\clean_workload.py
+16:57:59 [INFO] clean_workload.py скопирован в VM.
+16:57:59 [INFO] Запуск в guest: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NonInteractive -Command Start-Process -FilePath 'C:\Python311\python.exe' -ArgumentList @('C:\runner\guest_runner_poc.py','--config','C:\runner\single_run_config.json') -NoNewWindow -RedirectStandardOutput 'C:\runner\runner_stdout_dfff20b3-b84b-4617-92ca-6579a1782fb0.log' -RedirectStandardError 'C:\runner\runner_stderr_dfff20b3-b84b-4617-92ca-6579a1782fb0.log'
+16:58:02 [INFO] guest_runner запущен. Ждём READY_FOR_PULL ...
+16:58:09 [INFO] Диагностика: python.exe в процессах ✓
+16:58:09 [INFO] Ожидание READY_FOR_PULL.json (timeout=2400s) ...
+16:58:45 [INFO] Ждём READY_FOR_PULL ... (осталось ~2364s)
+16:59:15 [INFO] Ждём READY_FOR_PULL ... (осталось ~2333s)
+16:59:46 [INFO] Ждём READY_FOR_PULL ... (осталось ~2303s)
+17:00:22 [INFO] Ждём READY_FOR_PULL ... (осталось ~2267s)
+17:00:57 [INFO] Ждём READY_FOR_PULL ... (осталось ~2231s)
+17:01:33 [INFO] Ждём READY_FOR_PULL ... (осталось ~2195s)
+17:02:03 [INFO] Ждём READY_FOR_PULL ... (осталось ~2165s)
+17:02:33 [INFO] Ждём READY_FOR_PULL ... (осталось ~2135s)
+17:03:09 [INFO] Ждём READY_FOR_PULL ... (осталось ~2100s)
+17:03:44 [INFO] Ждём READY_FOR_PULL ... (осталось ~2065s)
+17:04:19 [INFO] Ждём READY_FOR_PULL ... (осталось ~2029s)
+17:04:55 [INFO] Ждём READY_FOR_PULL ... (осталось ~1994s)
+17:05:30 [INFO] Ждём READY_FOR_PULL ... (осталось ~1959s)
+17:06:05 [INFO] Ждём READY_FOR_PULL ... (осталось ~1924s)
+17:06:40 [INFO] Ждём READY_FOR_PULL ... (осталось ~1889s)
+17:07:15 [INFO] Ждём READY_FOR_PULL ... (осталось ~1854s)
+17:07:50 [INFO] Ждём READY_FOR_PULL ... (осталось ~1818s)
+17:08:25 [INFO] Ждём READY_FOR_PULL ... (осталось ~1783s)
+17:09:01 [INFO] Ждём READY_FOR_PULL ... (осталось ~1748s)
+17:09:36 [INFO] Ждём READY_FOR_PULL ... (осталось ~1713s)
+17:09:42 [INFO] READY_FOR_PULL.json найден!
+17:09:42 [INFO] Папка прогона: /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_pandoc_convert_docs_001
+17:09:43 [INFO] Guest -> Host: C:\traces\dfff20b3-b84b-4617-92ca-6579a1782fb0\metadata.json  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_pandoc_convert_docs_001/metadata.json
+17:09:44 [INFO]   OK: metadata.json → benign_pandoc_convert_docs_001/
+17:09:45 [INFO] Guest -> Host: C:\traces\dfff20b3-b84b-4617-92ca-6579a1782fb0\smoke_test.json  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_pandoc_convert_docs_001/smoke_test.json
+17:09:46 [INFO]   OK: smoke_test.json → benign_pandoc_convert_docs_001/
+17:09:47 [INFO] Guest -> Host: C:\traces\dfff20b3-b84b-4617-92ca-6579a1782fb0\READY_FOR_PULL.json  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_pandoc_convert_docs_001/READY_FOR_PULL.json
+17:09:47 [INFO]   OK: READY_FOR_PULL.json → benign_pandoc_convert_docs_001/
+17:09:49 [INFO] Guest -> Host: C:\traces\dfff20b3-b84b-4617-92ca-6579a1782fb0\guest_runner.log  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_pandoc_convert_docs_001/guest_runner.log
+17:09:49 [INFO]   OK: guest_runner.log → benign_pandoc_convert_docs_001/
+17:09:50 [INFO] Guest -> Host: C:\traces\dfff20b3-b84b-4617-92ca-6579a1782fb0\workload_manifest.json  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_pandoc_convert_docs_001/workload_manifest.json
+17:09:51 [INFO]   OK: workload_manifest.json → benign_pandoc_convert_docs_001/
+17:09:52 [INFO] Guest -> Host: C:\traces\dfff20b3-b84b-4617-92ca-6579a1782fb0\markers.jsonl  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_pandoc_convert_docs_001/trace/markers.jsonl
+17:09:53 [INFO]   OK: markers.jsonl → trace/
+17:09:54 [INFO] Guest -> Host: C:\traces\dfff20b3-b84b-4617-92ca-6579a1782fb0\benign_pandoc_convert_docs_001_trace.xml  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_pandoc_convert_docs_001/trace/benign_pandoc_convert_docs_001_trace.xml
+17:13:36 [INFO]   OK: benign_pandoc_convert_docs_001_trace.xml → trace/
+17:13:36 [INFO] Pull завершён: 7/7 файлов.
+17:13:36 [INFO] XML trace (по маркерам): 752263697 bytes
+17:13:36 [INFO] Артефакты сохранены: /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_pandoc_convert_docs_001
+17:13:47 [INFO] events.txt создан: 204034926 bytes
+17:13:47 [INFO] Выключение VM (hard) ...
+17:13:47 [INFO] VM выключена.
+17:13:47 [INFO] Обнаружено 2 недостающих файлов, пробую disk-rescue...
+17:13:48 [INFO] disk-rescue: диск смонтирован (/tmp/vm_rescue_j1aokd7i), забираю 2 файл(ов)...
+17:13:48 [INFO] disk-rescue: восстановлен runner_stdout_dfff20b3-b84b-4617-92ca-6579a1782fb0.log (0 bytes)
+17:13:48 [INFO] disk-rescue: восстановлен runner_stderr_dfff20b3-b84b-4617-92ca-6579a1782fb0.log (3347 bytes)
+17:13:48 [INFO] --- Sample 22/32: benign_openssl_encrypt_files_001 ---
+17:13:48 [INFO] ============================================================
+17:13:48 [INFO] sample_id=benign_openssl_encrypt_files_001  run_id=d8d0d0f5-094a-4636-831e-3f7c63eec9f4
+17:13:48 [INFO] ============================================================
+17:13:48 [INFO] Откат VM к snapshot 'Snapshot 21' ...
+17:13:48 [INFO] Откат выполнен.
+17:13:48 [INFO] Запуск VM (nogui) ...
+17:13:49 [INFO] VM запущена. Ждём 40 сек начальной загрузки ...
+17:14:29 [INFO] Ожидание VMware Tools (timeout=600s) ...
+17:14:32 [INFO] VMware Tools готовы (попытка 1).
+17:14:35 [INFO] Запуск в guest: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NonInteractive -Command New-Item -Path 'C:\runner' -ItemType Directory -Force | Out-Null
+17:14:37 [INFO] Директория в guest создана: C:\runner
+17:14:37 [INFO] Конфиг: sample_id=benign_openssl_encrypt_files_001 duration=300s post_kill=30s vm_label=vm_a_5min
+17:14:37 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/tmp/_tmp_run_config_d8d0d0f5-094a-4636-831e-3f7c63eec9f4.json  ->  C:\runner\single_run_config.json
+17:14:38 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/guest_runner_poc.py  ->  C:\runner\guest_runner_poc.py
+17:14:39 [INFO] Свежий guest_runner скопирован в VM.
+17:14:39 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/clean_workload.py  ->  C:\runner\clean_workload.py
+17:14:40 [INFO] clean_workload.py скопирован в VM.
+17:14:40 [INFO] Запуск в guest: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NonInteractive -Command Start-Process -FilePath 'C:\Python311\python.exe' -ArgumentList @('C:\runner\guest_runner_poc.py','--config','C:\runner\single_run_config.json') -NoNewWindow -RedirectStandardOutput 'C:\runner\runner_stdout_d8d0d0f5-094a-4636-831e-3f7c63eec9f4.log' -RedirectStandardError 'C:\runner\runner_stderr_d8d0d0f5-094a-4636-831e-3f7c63eec9f4.log'
+17:14:41 [INFO] guest_runner запущен. Ждём READY_FOR_PULL ...
+17:14:49 [INFO] Диагностика: python.exe в процессах ✓
+17:14:49 [INFO] Ожидание READY_FOR_PULL.json (timeout=2400s) ...
+17:15:14 [INFO] READY_FOR_PULL.json найден!
+17:15:14 [INFO] Папка прогона: /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_openssl_encrypt_files_001
+17:15:15 [INFO] Guest -> Host: C:\traces\d8d0d0f5-094a-4636-831e-3f7c63eec9f4\metadata.json  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_openssl_encrypt_files_001/metadata.json
+17:15:15 [INFO]   OK: metadata.json → benign_openssl_encrypt_files_001/
+17:15:16 [INFO] Guest -> Host: C:\traces\d8d0d0f5-094a-4636-831e-3f7c63eec9f4\smoke_test.json  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_openssl_encrypt_files_001/smoke_test.json
+17:15:17 [INFO]   OK: smoke_test.json → benign_openssl_encrypt_files_001/
+17:15:18 [INFO] Guest -> Host: C:\traces\d8d0d0f5-094a-4636-831e-3f7c63eec9f4\READY_FOR_PULL.json  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_openssl_encrypt_files_001/READY_FOR_PULL.json
+17:15:19 [INFO]   OK: READY_FOR_PULL.json → benign_openssl_encrypt_files_001/
+17:15:20 [INFO] Guest -> Host: C:\traces\d8d0d0f5-094a-4636-831e-3f7c63eec9f4\guest_runner.log  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_openssl_encrypt_files_001/guest_runner.log
+17:15:20 [INFO]   OK: guest_runner.log → benign_openssl_encrypt_files_001/
+17:15:21 [INFO] Guest -> Host: C:\traces\d8d0d0f5-094a-4636-831e-3f7c63eec9f4\workload_manifest.json  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_openssl_encrypt_files_001/workload_manifest.json
+17:15:22 [INFO]   OK: workload_manifest.json → benign_openssl_encrypt_files_001/
+17:15:24 [INFO] Guest -> Host: C:\traces\d8d0d0f5-094a-4636-831e-3f7c63eec9f4\markers.jsonl  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_openssl_encrypt_files_001/trace/markers.jsonl
+17:15:24 [INFO]   OK: markers.jsonl → trace/
+17:15:25 [INFO] Guest -> Host: C:\traces\d8d0d0f5-094a-4636-831e-3f7c63eec9f4\benign_openssl_encrypt_files_001_trace.xml  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_openssl_encrypt_files_001/trace/benign_openssl_encrypt_files_001_trace.xml
+17:15:35 [INFO]   OK: benign_openssl_encrypt_files_001_trace.xml → trace/
+17:15:35 [INFO] Pull завершён: 7/7 файлов.
+17:15:35 [INFO] XML trace (по маркерам): 34967428 bytes
+17:15:35 [INFO] Артефакты сохранены: /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_openssl_encrypt_files_001
+17:15:36 [INFO] events.txt создан: 9307475 bytes
+17:15:36 [INFO] Выключение VM (hard) ...
+17:15:36 [INFO] VM выключена.
+17:15:36 [INFO] Обнаружено 2 недостающих файлов, пробую disk-rescue...
+17:15:36 [INFO] disk-rescue: диск смонтирован (/tmp/vm_rescue_qnermgxa), забираю 2 файл(ов)...
+17:15:36 [WARNING] disk-rescue: C:\runner\runner_stdout_d8d0d0f5-094a-4636-831e-3f7c63eec9f4.log не найден и на диске
+17:15:36 [WARNING] disk-rescue: C:\runner\runner_stderr_d8d0d0f5-094a-4636-831e-3f7c63eec9f4.log не найден и на диске
+17:15:37 [INFO] --- Sample 23/32: benign_imagemagick_convert_001 ---
+17:15:37 [INFO] ============================================================
+17:15:37 [INFO] sample_id=benign_imagemagick_convert_001  run_id=e9efc30c-9f2a-43df-a18b-7918bcc3fe7a
+17:15:37 [INFO] ============================================================
+17:15:37 [INFO] Откат VM к snapshot 'Snapshot 21' ...
+17:15:37 [INFO] Откат выполнен.
+17:15:37 [INFO] Запуск VM (nogui) ...
+17:15:38 [INFO] VM запущена. Ждём 40 сек начальной загрузки ...
+17:16:18 [INFO] Ожидание VMware Tools (timeout=600s) ...
+17:16:20 [INFO] VMware Tools готовы (попытка 1).
+17:16:23 [INFO] Запуск в guest: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NonInteractive -Command New-Item -Path 'C:\runner' -ItemType Directory -Force | Out-Null
+17:16:26 [INFO] Директория в guest создана: C:\runner
+17:16:26 [INFO] Конфиг: sample_id=benign_imagemagick_convert_001 duration=300s post_kill=30s vm_label=vm_a_5min
+17:16:26 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/tmp/_tmp_run_config_e9efc30c-9f2a-43df-a18b-7918bcc3fe7a.json  ->  C:\runner\single_run_config.json
+17:16:26 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/guest_runner_poc.py  ->  C:\runner\guest_runner_poc.py
+17:16:27 [INFO] Свежий guest_runner скопирован в VM.
+17:16:27 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/clean_workload.py  ->  C:\runner\clean_workload.py
+17:16:28 [INFO] clean_workload.py скопирован в VM.
+17:16:28 [INFO] Запуск в guest: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NonInteractive -Command Start-Process -FilePath 'C:\Python311\python.exe' -ArgumentList @('C:\runner\guest_runner_poc.py','--config','C:\runner\single_run_config.json') -NoNewWindow -RedirectStandardOutput 'C:\runner\runner_stdout_e9efc30c-9f2a-43df-a18b-7918bcc3fe7a.log' -RedirectStandardError 'C:\runner\runner_stderr_e9efc30c-9f2a-43df-a18b-7918bcc3fe7a.log'
+17:16:30 [INFO] guest_runner запущен. Ждём READY_FOR_PULL ...
+17:16:37 [INFO] Диагностика: python.exe в процессах ✓
+17:16:37 [INFO] Ожидание READY_FOR_PULL.json (timeout=2400s) ...
+17:16:51 [INFO] READY_FOR_PULL.json найден!
+17:16:51 [INFO] Папка прогона: /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_imagemagick_convert_001
+17:16:52 [INFO] Guest -> Host: C:\traces\e9efc30c-9f2a-43df-a18b-7918bcc3fe7a\metadata.json  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_imagemagick_convert_001/metadata.json
+17:16:52 [INFO]   OK: metadata.json → benign_imagemagick_convert_001/
+17:16:53 [INFO] Guest -> Host: C:\traces\e9efc30c-9f2a-43df-a18b-7918bcc3fe7a\smoke_test.json  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_imagemagick_convert_001/smoke_test.json
+17:16:54 [INFO]   OK: smoke_test.json → benign_imagemagick_convert_001/
+17:16:55 [INFO] Guest -> Host: C:\traces\e9efc30c-9f2a-43df-a18b-7918bcc3fe7a\READY_FOR_PULL.json  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_imagemagick_convert_001/READY_FOR_PULL.json
+17:16:56 [INFO]   OK: READY_FOR_PULL.json → benign_imagemagick_convert_001/
+17:16:57 [INFO] Guest -> Host: C:\traces\e9efc30c-9f2a-43df-a18b-7918bcc3fe7a\guest_runner.log  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_imagemagick_convert_001/guest_runner.log
+17:16:58 [INFO]   OK: guest_runner.log → benign_imagemagick_convert_001/
+17:16:59 [INFO] Guest -> Host: C:\traces\e9efc30c-9f2a-43df-a18b-7918bcc3fe7a\workload_manifest.json  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_imagemagick_convert_001/workload_manifest.json
+17:16:59 [INFO]   OK: workload_manifest.json → benign_imagemagick_convert_001/
+17:17:00 [INFO] Guest -> Host: C:\traces\e9efc30c-9f2a-43df-a18b-7918bcc3fe7a\markers.jsonl  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_imagemagick_convert_001/trace/markers.jsonl
+17:17:01 [INFO]   OK: markers.jsonl → trace/
+17:17:02 [INFO] Guest -> Host: C:\traces\e9efc30c-9f2a-43df-a18b-7918bcc3fe7a\benign_imagemagick_convert_001_trace.xml  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_imagemagick_convert_001/trace/benign_imagemagick_convert_001_trace.xml
+17:17:11 [INFO]   OK: benign_imagemagick_convert_001_trace.xml → trace/
+17:17:11 [INFO] Pull завершён: 7/7 файлов.
+17:17:11 [INFO] XML trace (по маркерам): 34290319 bytes
+17:17:11 [INFO] Артефакты сохранены: /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_imagemagick_convert_001
+17:17:12 [INFO] events.txt создан: 8745692 bytes
+17:17:12 [INFO] Выключение VM (hard) ...
+17:17:13 [INFO] VM выключена.
+17:17:13 [INFO] Обнаружено 2 недостающих файлов, пробую disk-rescue...
+17:17:13 [INFO] disk-rescue: диск смонтирован (/tmp/vm_rescue_81c5l2f6), забираю 2 файл(ов)...
+17:17:13 [WARNING] disk-rescue: C:\runner\runner_stdout_e9efc30c-9f2a-43df-a18b-7918bcc3fe7a.log не найден и на диске
+17:17:13 [WARNING] disk-rescue: C:\runner\runner_stderr_e9efc30c-9f2a-43df-a18b-7918bcc3fe7a.log не найден и на диске
+17:17:13 [INFO] --- Sample 24/32: benign_veracrypt_create_container_001 ---
+17:17:13 [INFO] ============================================================
+17:17:13 [INFO] sample_id=benign_veracrypt_create_container_001  run_id=9507e345-5a1c-49c3-949e-0be4b5560ccd
+17:17:13 [INFO] ============================================================
+17:17:13 [INFO] Откат VM к snapshot 'Snapshot 21' ...
+17:17:13 [INFO] Откат выполнен.
+17:17:13 [INFO] Запуск VM (nogui) ...
+17:17:14 [INFO] VM запущена. Ждём 40 сек начальной загрузки ...
+17:17:54 [INFO] Ожидание VMware Tools (timeout=600s) ...
+17:17:57 [INFO] VMware Tools готовы (попытка 1).
+17:18:00 [INFO] Запуск в guest: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NonInteractive -Command New-Item -Path 'C:\runner' -ItemType Directory -Force | Out-Null
+17:18:02 [INFO] Директория в guest создана: C:\runner
+17:18:02 [INFO] Конфиг: sample_id=benign_veracrypt_create_container_001 duration=300s post_kill=30s vm_label=vm_a_5min
+17:18:02 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/tmp/_tmp_run_config_9507e345-5a1c-49c3-949e-0be4b5560ccd.json  ->  C:\runner\single_run_config.json
+17:18:03 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/guest_runner_poc.py  ->  C:\runner\guest_runner_poc.py
+17:18:03 [INFO] Свежий guest_runner скопирован в VM.
+17:18:03 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/clean_workload.py  ->  C:\runner\clean_workload.py
+17:18:04 [INFO] clean_workload.py скопирован в VM.
+17:18:04 [INFO] Запуск в guest: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NonInteractive -Command Start-Process -FilePath 'C:\Python311\python.exe' -ArgumentList @('C:\runner\guest_runner_poc.py','--config','C:\runner\single_run_config.json') -NoNewWindow -RedirectStandardOutput 'C:\runner\runner_stdout_9507e345-5a1c-49c3-949e-0be4b5560ccd.log' -RedirectStandardError 'C:\runner\runner_stderr_9507e345-5a1c-49c3-949e-0be4b5560ccd.log'
+17:18:06 [INFO] guest_runner запущен. Ждём READY_FOR_PULL ...
+17:18:14 [INFO] Диагностика: python.exe в процессах ✓
+17:18:14 [INFO] Ожидание READY_FOR_PULL.json (timeout=2400s) ...
+17:18:45 [INFO] Ждём READY_FOR_PULL ... (осталось ~2368s)
+17:19:15 [INFO] Ждём READY_FOR_PULL ... (осталось ~2338s)
+17:19:45 [INFO] Ждём READY_FOR_PULL ... (осталось ~2308s)
+17:20:16 [INFO] Ждём READY_FOR_PULL ... (осталось ~2277s)
+17:20:46 [INFO] Ждём READY_FOR_PULL ... (осталось ~2247s)
+17:21:17 [INFO] Ждём READY_FOR_PULL ... (осталось ~2216s)
+17:21:47 [INFO] Ждём READY_FOR_PULL ... (осталось ~2186s)
+17:22:18 [INFO] Ждём READY_FOR_PULL ... (осталось ~2155s)
+17:22:48 [INFO] Ждём READY_FOR_PULL ... (осталось ~2125s)
+17:23:19 [INFO] Ждём READY_FOR_PULL ... (осталось ~2094s)
+17:23:54 [INFO] Ждём READY_FOR_PULL ... (осталось ~2059s)
+17:24:30 [INFO] Ждём READY_FOR_PULL ... (осталось ~2023s)
+17:24:48 [INFO] READY_FOR_PULL.json найден!
+17:24:48 [INFO] Папка прогона: /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_veracrypt_create_container_001
+17:24:49 [INFO] Guest -> Host: C:\traces\9507e345-5a1c-49c3-949e-0be4b5560ccd\metadata.json  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_veracrypt_create_container_001/metadata.json
+17:24:50 [INFO]   OK: metadata.json → benign_veracrypt_create_container_001/
+17:24:51 [INFO] Guest -> Host: C:\traces\9507e345-5a1c-49c3-949e-0be4b5560ccd\smoke_test.json  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_veracrypt_create_container_001/smoke_test.json
+17:24:52 [INFO]   OK: smoke_test.json → benign_veracrypt_create_container_001/
+17:24:52 [INFO] Guest -> Host: C:\traces\9507e345-5a1c-49c3-949e-0be4b5560ccd\READY_FOR_PULL.json  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_veracrypt_create_container_001/READY_FOR_PULL.json
+17:24:53 [INFO]   OK: READY_FOR_PULL.json → benign_veracrypt_create_container_001/
+17:24:54 [INFO] Guest -> Host: C:\traces\9507e345-5a1c-49c3-949e-0be4b5560ccd\guest_runner.log  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_veracrypt_create_container_001/guest_runner.log
+17:24:55 [INFO]   OK: guest_runner.log → benign_veracrypt_create_container_001/
+17:24:56 [INFO] Guest -> Host: C:\traces\9507e345-5a1c-49c3-949e-0be4b5560ccd\workload_manifest.json  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_veracrypt_create_container_001/workload_manifest.json
+17:24:56 [INFO]   OK: workload_manifest.json → benign_veracrypt_create_container_001/
+17:24:57 [INFO] Guest -> Host: C:\traces\9507e345-5a1c-49c3-949e-0be4b5560ccd\markers.jsonl  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_veracrypt_create_container_001/trace/markers.jsonl
+17:24:58 [INFO]   OK: markers.jsonl → trace/
+17:24:59 [INFO] Guest -> Host: C:\traces\9507e345-5a1c-49c3-949e-0be4b5560ccd\benign_veracrypt_create_container_001_trace.xml  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_veracrypt_create_container_001/trace/benign_veracrypt_create_container_001_trace.xml
+17:28:14 [INFO]   OK: benign_veracrypt_create_container_001_trace.xml → trace/
+17:28:14 [INFO] Pull завершён: 7/7 файлов.
+17:28:14 [INFO] XML trace (по маркерам): 763063471 bytes
+17:28:14 [INFO] Артефакты сохранены: /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_veracrypt_create_container_001
+17:28:25 [INFO] events.txt создан: 206913723 bytes
+17:28:25 [INFO] Выключение VM (hard) ...
+17:28:26 [INFO] VM выключена.
+17:28:26 [INFO] Обнаружено 2 недостающих файлов, пробую disk-rescue...
+17:28:26 [INFO] disk-rescue: диск смонтирован (/tmp/vm_rescue_jlcdtst8), забираю 2 файл(ов)...
+17:28:26 [INFO] disk-rescue: восстановлен runner_stdout_9507e345-5a1c-49c3-949e-0be4b5560ccd.log (0 bytes)
+17:28:26 [INFO] disk-rescue: восстановлен runner_stderr_9507e345-5a1c-49c3-949e-0be4b5560ccd.log (3516 bytes)
+17:28:26 [INFO] --- Sample 25/32: benign_ffmpeg_transcode_synthetic_001 ---
+17:28:26 [INFO] ============================================================
+17:28:26 [INFO] sample_id=benign_ffmpeg_transcode_synthetic_001  run_id=cc89b9be-4050-46ad-89eb-16225378621b
+17:28:26 [INFO] ============================================================
+17:28:26 [INFO] Откат VM к snapshot 'Snapshot 21' ...
+17:28:26 [INFO] Откат выполнен.
+17:28:26 [INFO] Запуск VM (nogui) ...
+17:28:27 [INFO] VM запущена. Ждём 40 сек начальной загрузки ...
+17:29:07 [INFO] Ожидание VMware Tools (timeout=600s) ...
+17:29:10 [INFO] VMware Tools готовы (попытка 1).
+17:29:13 [INFO] Запуск в guest: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NonInteractive -Command New-Item -Path 'C:\runner' -ItemType Directory -Force | Out-Null
+17:29:15 [INFO] Директория в guest создана: C:\runner
+17:29:15 [INFO] Конфиг: sample_id=benign_ffmpeg_transcode_synthetic_001 duration=300s post_kill=30s vm_label=vm_a_5min
+17:29:15 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/tmp/_tmp_run_config_cc89b9be-4050-46ad-89eb-16225378621b.json  ->  C:\runner\single_run_config.json
+17:29:16 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/guest_runner_poc.py  ->  C:\runner\guest_runner_poc.py
+17:29:16 [INFO] Свежий guest_runner скопирован в VM.
+17:29:16 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/clean_workload.py  ->  C:\runner\clean_workload.py
+17:29:17 [INFO] clean_workload.py скопирован в VM.
+17:29:17 [INFO] Запуск в guest: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NonInteractive -Command Start-Process -FilePath 'C:\Python311\python.exe' -ArgumentList @('C:\runner\guest_runner_poc.py','--config','C:\runner\single_run_config.json') -NoNewWindow -RedirectStandardOutput 'C:\runner\runner_stdout_cc89b9be-4050-46ad-89eb-16225378621b.log' -RedirectStandardError 'C:\runner\runner_stderr_cc89b9be-4050-46ad-89eb-16225378621b.log'
+17:29:19 [INFO] guest_runner запущен. Ждём READY_FOR_PULL ...
+17:29:27 [INFO] Диагностика: python.exe в процессах ✓
+17:29:27 [INFO] Ожидание READY_FOR_PULL.json (timeout=2400s) ...
+17:29:33 [INFO] READY_FOR_PULL.json найден!
+17:29:33 [INFO] Папка прогона: /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_ffmpeg_transcode_synthetic_001
+17:29:35 [INFO] Guest -> Host: C:\traces\cc89b9be-4050-46ad-89eb-16225378621b\metadata.json  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_ffmpeg_transcode_synthetic_001/metadata.json
+17:29:35 [INFO]   OK: metadata.json → benign_ffmpeg_transcode_synthetic_001/
+17:29:36 [INFO] Guest -> Host: C:\traces\cc89b9be-4050-46ad-89eb-16225378621b\smoke_test.json  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_ffmpeg_transcode_synthetic_001/smoke_test.json
+17:29:37 [INFO]   OK: smoke_test.json → benign_ffmpeg_transcode_synthetic_001/
+17:29:38 [INFO] Guest -> Host: C:\traces\cc89b9be-4050-46ad-89eb-16225378621b\READY_FOR_PULL.json  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_ffmpeg_transcode_synthetic_001/READY_FOR_PULL.json
+17:29:39 [INFO]   OK: READY_FOR_PULL.json → benign_ffmpeg_transcode_synthetic_001/
+17:29:40 [INFO] Guest -> Host: C:\traces\cc89b9be-4050-46ad-89eb-16225378621b\guest_runner.log  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_ffmpeg_transcode_synthetic_001/guest_runner.log
+17:29:41 [INFO]   OK: guest_runner.log → benign_ffmpeg_transcode_synthetic_001/
+17:29:42 [INFO] Guest -> Host: C:\traces\cc89b9be-4050-46ad-89eb-16225378621b\workload_manifest.json  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_ffmpeg_transcode_synthetic_001/workload_manifest.json
+17:29:42 [INFO]   OK: workload_manifest.json → benign_ffmpeg_transcode_synthetic_001/
+17:29:43 [INFO] Guest -> Host: C:\traces\cc89b9be-4050-46ad-89eb-16225378621b\markers.jsonl  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_ffmpeg_transcode_synthetic_001/trace/markers.jsonl
+17:29:44 [INFO]   OK: markers.jsonl → trace/
+17:29:45 [INFO] Guest -> Host: C:\traces\cc89b9be-4050-46ad-89eb-16225378621b\benign_ffmpeg_transcode_synthetic_001_trace.xml  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_ffmpeg_transcode_synthetic_001/trace/benign_ffmpeg_transcode_synthetic_001_trace.xml
+17:29:55 [INFO]   OK: benign_ffmpeg_transcode_synthetic_001_trace.xml → trace/
+17:29:55 [INFO] Pull завершён: 7/7 файлов.
+17:29:55 [INFO] XML trace (по маркерам): 37150482 bytes
+17:29:55 [INFO] Артефакты сохранены: /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_ffmpeg_transcode_synthetic_001
+17:29:56 [INFO] events.txt создан: 10075914 bytes
+17:29:56 [INFO] Выключение VM (hard) ...
+17:29:57 [INFO] VM выключена.
+17:29:57 [INFO] Обнаружено 2 недостающих файлов, пробую disk-rescue...
+17:29:57 [INFO] disk-rescue: диск смонтирован (/tmp/vm_rescue_j9mz05vy), забираю 2 файл(ов)...
+17:29:57 [WARNING] disk-rescue: C:\runner\runner_stdout_cc89b9be-4050-46ad-89eb-16225378621b.log не найден и на диске
+17:29:57 [WARNING] disk-rescue: C:\runner\runner_stderr_cc89b9be-4050-46ad-89eb-16225378621b.log не найден и на диске
+17:29:57 [INFO] --- Sample 26/32: benign_handbrake_transcode_001 ---
+17:29:57 [INFO] ============================================================
+17:29:57 [INFO] sample_id=benign_handbrake_transcode_001  run_id=069ef624-febf-4ae3-b75f-f9232157bf2d
+17:29:57 [INFO] ============================================================
+17:29:57 [INFO] Откат VM к snapshot 'Snapshot 21' ...
+17:29:57 [INFO] Откат выполнен.
+17:29:57 [INFO] Запуск VM (nogui) ...
+17:29:58 [INFO] VM запущена. Ждём 40 сек начальной загрузки ...
+17:30:38 [INFO] Ожидание VMware Tools (timeout=600s) ...
+17:30:41 [INFO] VMware Tools готовы (попытка 1).
+17:30:44 [INFO] Запуск в guest: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NonInteractive -Command New-Item -Path 'C:\runner' -ItemType Directory -Force | Out-Null
+17:30:46 [INFO] Директория в guest создана: C:\runner
+17:30:46 [INFO] Конфиг: sample_id=benign_handbrake_transcode_001 duration=300s post_kill=30s vm_label=vm_a_5min
+17:30:46 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/tmp/_tmp_run_config_069ef624-febf-4ae3-b75f-f9232157bf2d.json  ->  C:\runner\single_run_config.json
+17:30:47 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/guest_runner_poc.py  ->  C:\runner\guest_runner_poc.py
+17:30:47 [INFO] Свежий guest_runner скопирован в VM.
+17:30:47 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/clean_workload.py  ->  C:\runner\clean_workload.py
+17:30:48 [INFO] clean_workload.py скопирован в VM.
+17:30:48 [INFO] Запуск в guest: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NonInteractive -Command Start-Process -FilePath 'C:\Python311\python.exe' -ArgumentList @('C:\runner\guest_runner_poc.py','--config','C:\runner\single_run_config.json') -NoNewWindow -RedirectStandardOutput 'C:\runner\runner_stdout_069ef624-febf-4ae3-b75f-f9232157bf2d.log' -RedirectStandardError 'C:\runner\runner_stderr_069ef624-febf-4ae3-b75f-f9232157bf2d.log'
+17:30:50 [INFO] guest_runner запущен. Ждём READY_FOR_PULL ...
+17:30:58 [INFO] Диагностика: python.exe в процессах ✓
+17:30:58 [INFO] Ожидание READY_FOR_PULL.json (timeout=2400s) ...
+17:31:05 [INFO] READY_FOR_PULL.json найден!
+17:31:05 [INFO] Папка прогона: /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_handbrake_transcode_001
+17:31:06 [INFO] Guest -> Host: C:\traces\069ef624-febf-4ae3-b75f-f9232157bf2d\metadata.json  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_handbrake_transcode_001/metadata.json
+17:31:06 [INFO]   OK: metadata.json → benign_handbrake_transcode_001/
+17:31:08 [INFO] Guest -> Host: C:\traces\069ef624-febf-4ae3-b75f-f9232157bf2d\smoke_test.json  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_handbrake_transcode_001/smoke_test.json
+17:31:08 [INFO]   OK: smoke_test.json → benign_handbrake_transcode_001/
+17:31:09 [INFO] Guest -> Host: C:\traces\069ef624-febf-4ae3-b75f-f9232157bf2d\READY_FOR_PULL.json  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_handbrake_transcode_001/READY_FOR_PULL.json
+17:31:10 [INFO]   OK: READY_FOR_PULL.json → benign_handbrake_transcode_001/
+17:31:11 [INFO] Guest -> Host: C:\traces\069ef624-febf-4ae3-b75f-f9232157bf2d\guest_runner.log  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_handbrake_transcode_001/guest_runner.log
+17:31:12 [INFO]   OK: guest_runner.log → benign_handbrake_transcode_001/
+17:31:13 [INFO] Guest -> Host: C:\traces\069ef624-febf-4ae3-b75f-f9232157bf2d\workload_manifest.json  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_handbrake_transcode_001/workload_manifest.json
+17:31:14 [INFO]   OK: workload_manifest.json → benign_handbrake_transcode_001/
+17:31:15 [INFO] Guest -> Host: C:\traces\069ef624-febf-4ae3-b75f-f9232157bf2d\markers.jsonl  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_handbrake_transcode_001/trace/markers.jsonl
+17:31:15 [INFO]   OK: markers.jsonl → trace/
+17:31:17 [INFO] Guest -> Host: C:\traces\069ef624-febf-4ae3-b75f-f9232157bf2d\benign_handbrake_transcode_001_trace.xml  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_handbrake_transcode_001/trace/benign_handbrake_transcode_001_trace.xml
+17:31:22 [INFO]   OK: benign_handbrake_transcode_001_trace.xml → trace/
+17:31:22 [INFO] Pull завершён: 7/7 файлов.
+17:31:22 [INFO] XML trace (по маркерам): 19025379 bytes
+17:31:22 [INFO] Артефакты сохранены: /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_handbrake_transcode_001
+17:31:22 [INFO] events.txt создан: 5138775 bytes
+17:31:22 [INFO] Выключение VM (hard) ...
+17:31:23 [INFO] VM выключена.
+17:31:23 [INFO] Обнаружено 2 недостающих файлов, пробую disk-rescue...
+17:31:23 [INFO] disk-rescue: диск смонтирован (/tmp/vm_rescue_du2vx_o_), забираю 2 файл(ов)...
+17:31:23 [WARNING] disk-rescue: C:\runner\runner_stdout_069ef624-febf-4ae3-b75f-f9232157bf2d.log не найден и на диске
+17:31:23 [WARNING] disk-rescue: C:\runner\runner_stderr_069ef624-febf-4ae3-b75f-f9232157bf2d.log не найден и на диске
+17:31:23 [INFO] --- Sample 27/32: benign_fullcov_tar_create_001 ---
+17:31:23 [INFO] ============================================================
+17:31:23 [INFO] sample_id=benign_fullcov_tar_create_001  run_id=cb2d8835-ce62-4643-95ef-300794f5f48c
+17:31:23 [INFO] ============================================================
+17:31:23 [INFO] Откат VM к snapshot 'Snapshot 21' ...
+17:31:24 [INFO] Откат выполнен.
+17:31:24 [INFO] Запуск VM (nogui) ...
+17:31:25 [INFO] VM запущена. Ждём 40 сек начальной загрузки ...
+17:32:05 [INFO] Ожидание VMware Tools (timeout=600s) ...
+17:32:07 [INFO] VMware Tools готовы (попытка 1).
+17:32:10 [INFO] Запуск в guest: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NonInteractive -Command New-Item -Path 'C:\runner' -ItemType Directory -Force | Out-Null
+17:32:13 [INFO] Директория в guest создана: C:\runner
+17:32:13 [INFO] Конфиг: sample_id=benign_fullcov_tar_create_001 duration=300s post_kill=30s vm_label=vm_a_5min
+17:32:13 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/tmp/_tmp_run_config_cb2d8835-ce62-4643-95ef-300794f5f48c.json  ->  C:\runner\single_run_config.json
+17:32:13 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/guest_runner_poc.py  ->  C:\runner\guest_runner_poc.py
+17:32:14 [INFO] Свежий guest_runner скопирован в VM.
+17:32:14 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/clean_workload.py  ->  C:\runner\clean_workload.py
+17:32:15 [INFO] clean_workload.py скопирован в VM.
+17:32:15 [INFO] Запуск в guest: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NonInteractive -Command Start-Process -FilePath 'C:\Python311\python.exe' -ArgumentList @('C:\runner\guest_runner_poc.py','--config','C:\runner\single_run_config.json') -NoNewWindow -RedirectStandardOutput 'C:\runner\runner_stdout_cb2d8835-ce62-4643-95ef-300794f5f48c.log' -RedirectStandardError 'C:\runner\runner_stderr_cb2d8835-ce62-4643-95ef-300794f5f48c.log'
+17:32:17 [INFO] guest_runner запущен. Ждём READY_FOR_PULL ...
+17:32:25 [INFO] Диагностика: python.exe в процессах ✓
+17:32:25 [INFO] Ожидание READY_FOR_PULL.json (timeout=2400s) ...
+17:32:44 [INFO] READY_FOR_PULL.json найден!
+17:32:44 [INFO] Папка прогона: /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_fullcov_tar_create_001
+17:32:45 [INFO] Guest -> Host: C:\traces\cb2d8835-ce62-4643-95ef-300794f5f48c\metadata.json  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_fullcov_tar_create_001/metadata.json
+17:32:45 [INFO]   OK: metadata.json → benign_fullcov_tar_create_001/
+17:32:46 [INFO] Guest -> Host: C:\traces\cb2d8835-ce62-4643-95ef-300794f5f48c\smoke_test.json  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_fullcov_tar_create_001/smoke_test.json
+17:32:47 [INFO]   OK: smoke_test.json → benign_fullcov_tar_create_001/
+17:32:48 [INFO] Guest -> Host: C:\traces\cb2d8835-ce62-4643-95ef-300794f5f48c\READY_FOR_PULL.json  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_fullcov_tar_create_001/READY_FOR_PULL.json
+17:32:49 [INFO]   OK: READY_FOR_PULL.json → benign_fullcov_tar_create_001/
+17:32:50 [INFO] Guest -> Host: C:\traces\cb2d8835-ce62-4643-95ef-300794f5f48c\guest_runner.log  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_fullcov_tar_create_001/guest_runner.log
+17:32:51 [INFO]   OK: guest_runner.log → benign_fullcov_tar_create_001/
+17:32:52 [INFO] Guest -> Host: C:\traces\cb2d8835-ce62-4643-95ef-300794f5f48c\workload_manifest.json  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_fullcov_tar_create_001/workload_manifest.json
+17:32:53 [INFO]   OK: workload_manifest.json → benign_fullcov_tar_create_001/
+17:32:54 [INFO] Guest -> Host: C:\traces\cb2d8835-ce62-4643-95ef-300794f5f48c\markers.jsonl  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_fullcov_tar_create_001/trace/markers.jsonl
+17:32:54 [INFO]   OK: markers.jsonl → trace/
+17:32:55 [INFO] Guest -> Host: C:\traces\cb2d8835-ce62-4643-95ef-300794f5f48c\benign_fullcov_tar_create_001_trace.xml  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_fullcov_tar_create_001/trace/benign_fullcov_tar_create_001_trace.xml
+17:33:22 [INFO]   OK: benign_fullcov_tar_create_001_trace.xml → trace/
+17:33:22 [INFO] Pull завершён: 7/7 файлов.
+17:33:22 [INFO] XML trace (по маркерам): 102487050 bytes
+17:33:22 [INFO] Артефакты сохранены: /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_fullcov_tar_create_001
+17:33:24 [INFO] events.txt создан: 26789623 bytes
+17:33:24 [INFO] Выключение VM (hard) ...
+17:33:25 [INFO] VM выключена.
+17:33:25 [INFO] Обнаружено 2 недостающих файлов, пробую disk-rescue...
+17:33:25 [INFO] disk-rescue: диск смонтирован (/tmp/vm_rescue_qj031z2e), забираю 2 файл(ов)...
+17:33:25 [INFO] disk-rescue: восстановлен runner_stdout_cb2d8835-ce62-4643-95ef-300794f5f48c.log (0 bytes)
+17:33:25 [INFO] disk-rescue: восстановлен runner_stderr_cb2d8835-ce62-4643-95ef-300794f5f48c.log (3826 bytes)
+17:33:25 [INFO] --- Sample 28/32: benign_fullcov_robocopy_mirror_001 ---
+17:33:25 [INFO] ============================================================
+17:33:25 [INFO] sample_id=benign_fullcov_robocopy_mirror_001  run_id=32436354-0194-4200-b724-866c72308d07
+17:33:25 [INFO] ============================================================
+17:33:25 [INFO] Откат VM к snapshot 'Snapshot 21' ...
+17:33:25 [INFO] Откат выполнен.
+17:33:25 [INFO] Запуск VM (nogui) ...
+17:33:26 [INFO] VM запущена. Ждём 40 сек начальной загрузки ...
+17:34:06 [INFO] Ожидание VMware Tools (timeout=600s) ...
+17:34:09 [INFO] VMware Tools готовы (попытка 1).
+17:34:12 [INFO] Запуск в guest: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NonInteractive -Command New-Item -Path 'C:\runner' -ItemType Directory -Force | Out-Null
+17:34:14 [INFO] Директория в guest создана: C:\runner
+17:34:14 [INFO] Конфиг: sample_id=benign_fullcov_robocopy_mirror_001 duration=300s post_kill=30s vm_label=vm_a_5min
+17:34:14 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/tmp/_tmp_run_config_32436354-0194-4200-b724-866c72308d07.json  ->  C:\runner\single_run_config.json
+17:34:15 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/guest_runner_poc.py  ->  C:\runner\guest_runner_poc.py
+17:34:16 [INFO] Свежий guest_runner скопирован в VM.
+17:34:16 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/clean_workload.py  ->  C:\runner\clean_workload.py
+17:34:16 [INFO] clean_workload.py скопирован в VM.
+17:34:16 [INFO] Запуск в guest: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NonInteractive -Command Start-Process -FilePath 'C:\Python311\python.exe' -ArgumentList @('C:\runner\guest_runner_poc.py','--config','C:\runner\single_run_config.json') -NoNewWindow -RedirectStandardOutput 'C:\runner\runner_stdout_32436354-0194-4200-b724-866c72308d07.log' -RedirectStandardError 'C:\runner\runner_stderr_32436354-0194-4200-b724-866c72308d07.log'
+17:34:18 [INFO] guest_runner запущен. Ждём READY_FOR_PULL ...
+17:34:26 [INFO] Диагностика: python.exe в процессах ✓
+17:34:26 [INFO] Ожидание READY_FOR_PULL.json (timeout=2400s) ...
+17:34:33 [INFO] READY_FOR_PULL.json найден!
+17:34:33 [INFO] Папка прогона: /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_fullcov_robocopy_mirror_001
+17:34:34 [INFO] Guest -> Host: C:\traces\32436354-0194-4200-b724-866c72308d07\metadata.json  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_fullcov_robocopy_mirror_001/metadata.json
+17:34:34 [INFO]   OK: metadata.json → benign_fullcov_robocopy_mirror_001/
+17:34:35 [INFO] Guest -> Host: C:\traces\32436354-0194-4200-b724-866c72308d07\smoke_test.json  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_fullcov_robocopy_mirror_001/smoke_test.json
+17:34:36 [INFO]   OK: smoke_test.json → benign_fullcov_robocopy_mirror_001/
+17:34:37 [INFO] Guest -> Host: C:\traces\32436354-0194-4200-b724-866c72308d07\READY_FOR_PULL.json  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_fullcov_robocopy_mirror_001/READY_FOR_PULL.json
+17:34:38 [INFO]   OK: READY_FOR_PULL.json → benign_fullcov_robocopy_mirror_001/
+17:34:39 [INFO] Guest -> Host: C:\traces\32436354-0194-4200-b724-866c72308d07\guest_runner.log  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_fullcov_robocopy_mirror_001/guest_runner.log
+17:34:40 [INFO]   OK: guest_runner.log → benign_fullcov_robocopy_mirror_001/
+17:34:41 [INFO] Guest -> Host: C:\traces\32436354-0194-4200-b724-866c72308d07\workload_manifest.json  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_fullcov_robocopy_mirror_001/workload_manifest.json
+17:34:42 [INFO]   OK: workload_manifest.json → benign_fullcov_robocopy_mirror_001/
+17:34:43 [INFO] Guest -> Host: C:\traces\32436354-0194-4200-b724-866c72308d07\markers.jsonl  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_fullcov_robocopy_mirror_001/trace/markers.jsonl
+17:34:43 [INFO]   OK: markers.jsonl → trace/
+17:34:44 [INFO] Guest -> Host: C:\traces\32436354-0194-4200-b724-866c72308d07\benign_fullcov_robocopy_mirror_001_trace.xml  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_fullcov_robocopy_mirror_001/trace/benign_fullcov_robocopy_mirror_001_trace.xml
+17:34:51 [INFO]   OK: benign_fullcov_robocopy_mirror_001_trace.xml → trace/
+17:34:51 [INFO] Pull завершён: 7/7 файлов.
+17:34:51 [INFO] XML trace (по маркерам): 24023428 bytes
+17:34:51 [INFO] Артефакты сохранены: /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_fullcov_robocopy_mirror_001
+17:34:52 [INFO] events.txt создан: 6284847 bytes
+17:34:52 [INFO] Выключение VM (hard) ...
+17:34:52 [INFO] VM выключена.
+17:34:52 [INFO] Обнаружено 2 недостающих файлов, пробую disk-rescue...
+17:34:52 [INFO] disk-rescue: диск смонтирован (/tmp/vm_rescue_6_hwxfwj), забираю 2 файл(ов)...
+17:34:52 [WARNING] disk-rescue: C:\runner\runner_stdout_32436354-0194-4200-b724-866c72308d07.log не найден и на диске
+17:34:52 [WARNING] disk-rescue: C:\runner\runner_stderr_32436354-0194-4200-b724-866c72308d07.log не найден и на диске
+17:34:53 [INFO] --- Sample 29/32: benign_fullcov_xcopy_tree_001 ---
+17:34:53 [INFO] ============================================================
+17:34:53 [INFO] sample_id=benign_fullcov_xcopy_tree_001  run_id=fca63bcf-34e5-4611-8ce3-770ed06c2f68
+17:34:53 [INFO] ============================================================
+17:34:53 [INFO] Откат VM к snapshot 'Snapshot 21' ...
+17:34:53 [INFO] Откат выполнен.
+17:34:53 [INFO] Запуск VM (nogui) ...
+17:34:54 [INFO] VM запущена. Ждём 40 сек начальной загрузки ...
+17:35:34 [INFO] Ожидание VMware Tools (timeout=600s) ...
+17:35:36 [INFO] VMware Tools готовы (попытка 1).
+17:35:39 [INFO] Запуск в guest: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NonInteractive -Command New-Item -Path 'C:\runner' -ItemType Directory -Force | Out-Null
+17:35:42 [INFO] Директория в guest создана: C:\runner
+17:35:42 [INFO] Конфиг: sample_id=benign_fullcov_xcopy_tree_001 duration=300s post_kill=30s vm_label=vm_a_5min
+17:35:42 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/tmp/_tmp_run_config_fca63bcf-34e5-4611-8ce3-770ed06c2f68.json  ->  C:\runner\single_run_config.json
+17:35:42 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/guest_runner_poc.py  ->  C:\runner\guest_runner_poc.py
+17:35:43 [INFO] Свежий guest_runner скопирован в VM.
+17:35:43 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/clean_workload.py  ->  C:\runner\clean_workload.py
+17:35:44 [INFO] clean_workload.py скопирован в VM.
+17:35:44 [INFO] Запуск в guest: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NonInteractive -Command Start-Process -FilePath 'C:\Python311\python.exe' -ArgumentList @('C:\runner\guest_runner_poc.py','--config','C:\runner\single_run_config.json') -NoNewWindow -RedirectStandardOutput 'C:\runner\runner_stdout_fca63bcf-34e5-4611-8ce3-770ed06c2f68.log' -RedirectStandardError 'C:\runner\runner_stderr_fca63bcf-34e5-4611-8ce3-770ed06c2f68.log'
+17:35:46 [INFO] guest_runner запущен. Ждём READY_FOR_PULL ...
+17:35:53 [INFO] Диагностика: python.exe в процессах ✓
+17:35:53 [INFO] Ожидание READY_FOR_PULL.json (timeout=2400s) ...
+17:36:00 [INFO] READY_FOR_PULL.json найден!
+17:36:00 [INFO] Папка прогона: /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_fullcov_xcopy_tree_001
+17:36:01 [INFO] Guest -> Host: C:\traces\fca63bcf-34e5-4611-8ce3-770ed06c2f68\metadata.json  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_fullcov_xcopy_tree_001/metadata.json
+17:36:02 [INFO]   OK: metadata.json → benign_fullcov_xcopy_tree_001/
+17:36:03 [INFO] Guest -> Host: C:\traces\fca63bcf-34e5-4611-8ce3-770ed06c2f68\smoke_test.json  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_fullcov_xcopy_tree_001/smoke_test.json
+17:36:04 [INFO]   OK: smoke_test.json → benign_fullcov_xcopy_tree_001/
+17:36:05 [INFO] Guest -> Host: C:\traces\fca63bcf-34e5-4611-8ce3-770ed06c2f68\READY_FOR_PULL.json  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_fullcov_xcopy_tree_001/READY_FOR_PULL.json
+17:36:05 [INFO]   OK: READY_FOR_PULL.json → benign_fullcov_xcopy_tree_001/
+17:36:06 [INFO] Guest -> Host: C:\traces\fca63bcf-34e5-4611-8ce3-770ed06c2f68\guest_runner.log  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_fullcov_xcopy_tree_001/guest_runner.log
+17:36:07 [INFO]   OK: guest_runner.log → benign_fullcov_xcopy_tree_001/
+17:36:08 [INFO] Guest -> Host: C:\traces\fca63bcf-34e5-4611-8ce3-770ed06c2f68\workload_manifest.json  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_fullcov_xcopy_tree_001/workload_manifest.json
+17:36:09 [INFO]   OK: workload_manifest.json → benign_fullcov_xcopy_tree_001/
+17:36:10 [INFO] Guest -> Host: C:\traces\fca63bcf-34e5-4611-8ce3-770ed06c2f68\markers.jsonl  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_fullcov_xcopy_tree_001/trace/markers.jsonl
+17:36:11 [INFO]   OK: markers.jsonl → trace/
+17:36:12 [INFO] Guest -> Host: C:\traces\fca63bcf-34e5-4611-8ce3-770ed06c2f68\benign_fullcov_xcopy_tree_001_trace.xml  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_fullcov_xcopy_tree_001/trace/benign_fullcov_xcopy_tree_001_trace.xml
+17:36:18 [INFO]   OK: benign_fullcov_xcopy_tree_001_trace.xml → trace/
+17:36:18 [INFO] Pull завершён: 7/7 файлов.
+17:36:18 [INFO] XML trace (по маркерам): 24243738 bytes
+17:36:18 [INFO] Артефакты сохранены: /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_fullcov_xcopy_tree_001
+17:36:19 [INFO] events.txt создан: 6307989 bytes
+17:36:19 [INFO] Выключение VM (hard) ...
+17:36:19 [INFO] VM выключена.
+17:36:19 [INFO] Обнаружено 2 недостающих файлов, пробую disk-rescue...
+17:36:20 [INFO] disk-rescue: диск смонтирован (/tmp/vm_rescue__105wp06), забираю 2 файл(ов)...
+17:36:20 [WARNING] disk-rescue: C:\runner\runner_stdout_fca63bcf-34e5-4611-8ce3-770ed06c2f68.log не найден и на диске
+17:36:20 [WARNING] disk-rescue: C:\runner\runner_stderr_fca63bcf-34e5-4611-8ce3-770ed06c2f68.log не найден и на диске
+17:36:20 [INFO] --- Sample 30/32: benign_fullcov_sdelete_secure_wipe_001 ---
+17:36:20 [INFO] ============================================================
+17:36:20 [INFO] sample_id=benign_fullcov_sdelete_secure_wipe_001  run_id=90d042a4-d6f8-4e84-930f-d7149fbee808
+17:36:20 [INFO] ============================================================
+17:36:20 [INFO] Откат VM к snapshot 'Snapshot 21' ...
+17:36:20 [INFO] Откат выполнен.
+17:36:20 [INFO] Запуск VM (nogui) ...
+17:36:21 [INFO] VM запущена. Ждём 40 сек начальной загрузки ...
+17:37:01 [INFO] Ожидание VMware Tools (timeout=600s) ...
+17:37:04 [INFO] VMware Tools готовы (попытка 1).
+17:37:07 [INFO] Запуск в guest: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NonInteractive -Command New-Item -Path 'C:\runner' -ItemType Directory -Force | Out-Null
+17:37:09 [INFO] Директория в guest создана: C:\runner
+17:37:09 [INFO] Конфиг: sample_id=benign_fullcov_sdelete_secure_wipe_001 duration=300s post_kill=30s vm_label=vm_a_5min
+17:37:09 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/tmp/_tmp_run_config_90d042a4-d6f8-4e84-930f-d7149fbee808.json  ->  C:\runner\single_run_config.json
+17:37:10 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/guest_runner_poc.py  ->  C:\runner\guest_runner_poc.py
+17:37:10 [INFO] Свежий guest_runner скопирован в VM.
+17:37:10 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/clean_workload.py  ->  C:\runner\clean_workload.py
+17:37:11 [INFO] clean_workload.py скопирован в VM.
+17:37:11 [INFO] Запуск в guest: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NonInteractive -Command Start-Process -FilePath 'C:\Python311\python.exe' -ArgumentList @('C:\runner\guest_runner_poc.py','--config','C:\runner\single_run_config.json') -NoNewWindow -RedirectStandardOutput 'C:\runner\runner_stdout_90d042a4-d6f8-4e84-930f-d7149fbee808.log' -RedirectStandardError 'C:\runner\runner_stderr_90d042a4-d6f8-4e84-930f-d7149fbee808.log'
+17:37:13 [INFO] guest_runner запущен. Ждём READY_FOR_PULL ...
+17:37:21 [INFO] Диагностика: python.exe в процессах ✓
+17:37:21 [INFO] Ожидание READY_FOR_PULL.json (timeout=2400s) ...
+17:37:51 [INFO] READY_FOR_PULL.json найден!
+17:37:51 [INFO] Папка прогона: /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_fullcov_sdelete_secure_wipe_001
+17:37:52 [INFO] Guest -> Host: C:\traces\90d042a4-d6f8-4e84-930f-d7149fbee808\metadata.json  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_fullcov_sdelete_secure_wipe_001/metadata.json
+17:37:53 [INFO]   OK: metadata.json → benign_fullcov_sdelete_secure_wipe_001/
+17:37:54 [INFO] Guest -> Host: C:\traces\90d042a4-d6f8-4e84-930f-d7149fbee808\smoke_test.json  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_fullcov_sdelete_secure_wipe_001/smoke_test.json
+17:37:55 [INFO]   OK: smoke_test.json → benign_fullcov_sdelete_secure_wipe_001/
+17:37:56 [INFO] Guest -> Host: C:\traces\90d042a4-d6f8-4e84-930f-d7149fbee808\READY_FOR_PULL.json  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_fullcov_sdelete_secure_wipe_001/READY_FOR_PULL.json
+17:37:56 [INFO]   OK: READY_FOR_PULL.json → benign_fullcov_sdelete_secure_wipe_001/
+17:37:57 [INFO] Guest -> Host: C:\traces\90d042a4-d6f8-4e84-930f-d7149fbee808\guest_runner.log  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_fullcov_sdelete_secure_wipe_001/guest_runner.log
+17:37:58 [INFO]   OK: guest_runner.log → benign_fullcov_sdelete_secure_wipe_001/
+17:37:59 [INFO] Guest -> Host: C:\traces\90d042a4-d6f8-4e84-930f-d7149fbee808\workload_manifest.json  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_fullcov_sdelete_secure_wipe_001/workload_manifest.json
+17:38:00 [INFO]   OK: workload_manifest.json → benign_fullcov_sdelete_secure_wipe_001/
+17:38:01 [INFO] Guest -> Host: C:\traces\90d042a4-d6f8-4e84-930f-d7149fbee808\markers.jsonl  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_fullcov_sdelete_secure_wipe_001/trace/markers.jsonl
+17:38:02 [INFO]   OK: markers.jsonl → trace/
+17:38:03 [INFO] Guest -> Host: C:\traces\90d042a4-d6f8-4e84-930f-d7149fbee808\benign_fullcov_sdelete_secure_wipe_001_trace.xml  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_fullcov_sdelete_secure_wipe_001/trace/benign_fullcov_sdelete_secure_wipe_001_trace.xml
+17:38:46 [INFO]   OK: benign_fullcov_sdelete_secure_wipe_001_trace.xml → trace/
+17:38:46 [INFO] Pull завершён: 7/7 файлов.
+17:38:46 [INFO] XML trace (по маркерам): 168468825 bytes
+17:38:46 [INFO] Артефакты сохранены: /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_fullcov_sdelete_secure_wipe_001
+17:38:49 [INFO] events.txt создан: 48116393 bytes
+17:38:49 [INFO] Выключение VM (hard) ...
+17:38:50 [INFO] VM выключена.
+17:38:50 [INFO] Обнаружено 2 недостающих файлов, пробую disk-rescue...
+17:38:50 [INFO] disk-rescue: диск смонтирован (/tmp/vm_rescue_6o42kvl2), забираю 2 файл(ов)...
+17:38:50 [INFO] disk-rescue: восстановлен runner_stdout_90d042a4-d6f8-4e84-930f-d7149fbee808.log (0 bytes)
+17:38:50 [INFO] disk-rescue: восстановлен runner_stderr_90d042a4-d6f8-4e84-930f-d7149fbee808.log (2680 bytes)
+17:38:50 [INFO] --- Sample 31/32: benign_fullcov_7zip_create_7z_encrypted_001 ---
+17:38:50 [INFO] ============================================================
+17:38:50 [INFO] sample_id=benign_fullcov_7zip_create_7z_encrypted_001  run_id=1434a645-7469-4f0e-a01a-d54902287ee4
+17:38:50 [INFO] ============================================================
+17:38:50 [INFO] Откат VM к snapshot 'Snapshot 21' ...
+17:38:50 [INFO] Откат выполнен.
+17:38:50 [INFO] Запуск VM (nogui) ...
+17:38:51 [INFO] VM запущена. Ждём 40 сек начальной загрузки ...
+17:39:31 [INFO] Ожидание VMware Tools (timeout=600s) ...
+17:39:34 [INFO] VMware Tools готовы (попытка 1).
+17:39:37 [INFO] Запуск в guest: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NonInteractive -Command New-Item -Path 'C:\runner' -ItemType Directory -Force | Out-Null
+17:39:39 [INFO] Директория в guest создана: C:\runner
+17:39:39 [INFO] Конфиг: sample_id=benign_fullcov_7zip_create_7z_encrypted_001 duration=300s post_kill=30s vm_label=vm_a_5min
+17:39:39 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/tmp/_tmp_run_config_1434a645-7469-4f0e-a01a-d54902287ee4.json  ->  C:\runner\single_run_config.json
+17:39:40 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/guest_runner_poc.py  ->  C:\runner\guest_runner_poc.py
+17:39:41 [INFO] Свежий guest_runner скопирован в VM.
+17:39:41 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/clean_workload.py  ->  C:\runner\clean_workload.py
+17:39:41 [INFO] clean_workload.py скопирован в VM.
+17:39:41 [INFO] Запуск в guest: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NonInteractive -Command Start-Process -FilePath 'C:\Python311\python.exe' -ArgumentList @('C:\runner\guest_runner_poc.py','--config','C:\runner\single_run_config.json') -NoNewWindow -RedirectStandardOutput 'C:\runner\runner_stdout_1434a645-7469-4f0e-a01a-d54902287ee4.log' -RedirectStandardError 'C:\runner\runner_stderr_1434a645-7469-4f0e-a01a-d54902287ee4.log'
+17:39:43 [INFO] guest_runner запущен. Ждём READY_FOR_PULL ...
+17:39:51 [INFO] Диагностика: python.exe в процессах ✓
+17:39:51 [INFO] Ожидание READY_FOR_PULL.json (timeout=2400s) ...
+17:40:10 [INFO] READY_FOR_PULL.json найден!
+17:40:10 [INFO] Папка прогона: /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_fullcov_7zip_create_7z_encrypted_001
+17:40:11 [INFO] Guest -> Host: C:\traces\1434a645-7469-4f0e-a01a-d54902287ee4\metadata.json  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_fullcov_7zip_create_7z_encrypted_001/metadata.json
+17:40:11 [INFO]   OK: metadata.json → benign_fullcov_7zip_create_7z_encrypted_001/
+17:40:12 [INFO] Guest -> Host: C:\traces\1434a645-7469-4f0e-a01a-d54902287ee4\smoke_test.json  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_fullcov_7zip_create_7z_encrypted_001/smoke_test.json
+17:40:13 [INFO]   OK: smoke_test.json → benign_fullcov_7zip_create_7z_encrypted_001/
+17:40:14 [INFO] Guest -> Host: C:\traces\1434a645-7469-4f0e-a01a-d54902287ee4\READY_FOR_PULL.json  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_fullcov_7zip_create_7z_encrypted_001/READY_FOR_PULL.json
+17:40:15 [INFO]   OK: READY_FOR_PULL.json → benign_fullcov_7zip_create_7z_encrypted_001/
+17:40:16 [INFO] Guest -> Host: C:\traces\1434a645-7469-4f0e-a01a-d54902287ee4\guest_runner.log  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_fullcov_7zip_create_7z_encrypted_001/guest_runner.log
+17:40:16 [INFO]   OK: guest_runner.log → benign_fullcov_7zip_create_7z_encrypted_001/
+17:40:18 [INFO] Guest -> Host: C:\traces\1434a645-7469-4f0e-a01a-d54902287ee4\workload_manifest.json  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_fullcov_7zip_create_7z_encrypted_001/workload_manifest.json
+17:40:18 [INFO]   OK: workload_manifest.json → benign_fullcov_7zip_create_7z_encrypted_001/
+17:40:19 [INFO] Guest -> Host: C:\traces\1434a645-7469-4f0e-a01a-d54902287ee4\markers.jsonl  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_fullcov_7zip_create_7z_encrypted_001/trace/markers.jsonl
+17:40:20 [INFO]   OK: markers.jsonl → trace/
+17:40:21 [INFO] Guest -> Host: C:\traces\1434a645-7469-4f0e-a01a-d54902287ee4\benign_fullcov_7zip_create_7z_encrypted_001_trace.xml  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_fullcov_7zip_create_7z_encrypted_001/trace/benign_fullcov_7zip_create_7z_encrypted_001_trace.xml
+17:40:37 [INFO]   OK: benign_fullcov_7zip_create_7z_encrypted_001_trace.xml → trace/
+17:40:37 [INFO] Pull завершён: 7/7 файлов.
+17:40:37 [INFO] XML trace (по маркерам): 61434606 bytes
+17:40:37 [INFO] Артефакты сохранены: /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_fullcov_7zip_create_7z_encrypted_001
+17:40:38 [INFO] events.txt создан: 16537967 bytes
+17:40:38 [INFO] Выключение VM (hard) ...
+17:40:39 [INFO] VM выключена.
+17:40:39 [INFO] Обнаружено 2 недостающих файлов, пробую disk-rescue...
+17:40:39 [INFO] disk-rescue: диск смонтирован (/tmp/vm_rescue_wm97oe1t), забираю 2 файл(ов)...
+17:40:39 [WARNING] disk-rescue: C:\runner\runner_stdout_1434a645-7469-4f0e-a01a-d54902287ee4.log не найден и на диске
+17:40:39 [WARNING] disk-rescue: C:\runner\runner_stderr_1434a645-7469-4f0e-a01a-d54902287ee4.log не найден и на диске
+17:40:39 [INFO] --- Sample 32/32: benign_fullcov_rclone_copy_local_001 ---
+17:40:39 [INFO] ============================================================
+17:40:39 [INFO] sample_id=benign_fullcov_rclone_copy_local_001  run_id=097c920d-0d58-4163-b46e-b3918d3ab9fd
+17:40:39 [INFO] ============================================================
+17:40:39 [INFO] Откат VM к snapshot 'Snapshot 21' ...
+17:40:39 [INFO] Откат выполнен.
+17:40:39 [INFO] Запуск VM (nogui) ...
+17:40:40 [INFO] VM запущена. Ждём 40 сек начальной загрузки ...
+17:41:20 [INFO] Ожидание VMware Tools (timeout=600s) ...
+17:41:23 [INFO] VMware Tools готовы (попытка 1).
+17:41:26 [INFO] Запуск в guest: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NonInteractive -Command New-Item -Path 'C:\runner' -ItemType Directory -Force | Out-Null
+17:41:28 [INFO] Директория в guest создана: C:\runner
+17:41:28 [INFO] Конфиг: sample_id=benign_fullcov_rclone_copy_local_001 duration=300s post_kill=30s vm_label=vm_a_5min
+17:41:28 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/tmp/_tmp_run_config_097c920d-0d58-4163-b46e-b3918d3ab9fd.json  ->  C:\runner\single_run_config.json
+17:41:29 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/guest_runner_poc.py  ->  C:\runner\guest_runner_poc.py
+17:41:29 [INFO] Свежий guest_runner скопирован в VM.
+17:41:29 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/clean_workload.py  ->  C:\runner\clean_workload.py
+17:41:30 [INFO] clean_workload.py скопирован в VM.
+17:41:30 [INFO] Запуск в guest: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NonInteractive -Command Start-Process -FilePath 'C:\Python311\python.exe' -ArgumentList @('C:\runner\guest_runner_poc.py','--config','C:\runner\single_run_config.json') -NoNewWindow -RedirectStandardOutput 'C:\runner\runner_stdout_097c920d-0d58-4163-b46e-b3918d3ab9fd.log' -RedirectStandardError 'C:\runner\runner_stderr_097c920d-0d58-4163-b46e-b3918d3ab9fd.log'
+17:41:32 [INFO] guest_runner запущен. Ждём READY_FOR_PULL ...
+17:41:40 [INFO] Диагностика: python.exe в процессах ✓
+17:41:40 [INFO] Ожидание READY_FOR_PULL.json (timeout=2400s) ...
+17:42:05 [INFO] READY_FOR_PULL.json найден!
+17:42:05 [INFO] Папка прогона: /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_fullcov_rclone_copy_local_001
+17:42:05 [INFO] Guest -> Host: C:\traces\097c920d-0d58-4163-b46e-b3918d3ab9fd\metadata.json  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_fullcov_rclone_copy_local_001/metadata.json
+17:42:06 [INFO]   OK: metadata.json → benign_fullcov_rclone_copy_local_001/
+17:42:07 [INFO] Guest -> Host: C:\traces\097c920d-0d58-4163-b46e-b3918d3ab9fd\smoke_test.json  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_fullcov_rclone_copy_local_001/smoke_test.json
+17:42:08 [INFO]   OK: smoke_test.json → benign_fullcov_rclone_copy_local_001/
+17:42:09 [INFO] Guest -> Host: C:\traces\097c920d-0d58-4163-b46e-b3918d3ab9fd\READY_FOR_PULL.json  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_fullcov_rclone_copy_local_001/READY_FOR_PULL.json
+17:42:09 [INFO]   OK: READY_FOR_PULL.json → benign_fullcov_rclone_copy_local_001/
+17:42:11 [INFO] Guest -> Host: C:\traces\097c920d-0d58-4163-b46e-b3918d3ab9fd\guest_runner.log  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_fullcov_rclone_copy_local_001/guest_runner.log
+17:42:11 [INFO]   OK: guest_runner.log → benign_fullcov_rclone_copy_local_001/
+17:42:12 [INFO] Guest -> Host: C:\traces\097c920d-0d58-4163-b46e-b3918d3ab9fd\workload_manifest.json  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_fullcov_rclone_copy_local_001/workload_manifest.json
+17:42:13 [INFO]   OK: workload_manifest.json → benign_fullcov_rclone_copy_local_001/
+17:42:14 [INFO] Guest -> Host: C:\traces\097c920d-0d58-4163-b46e-b3918d3ab9fd\markers.jsonl  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_fullcov_rclone_copy_local_001/trace/markers.jsonl
+17:42:15 [INFO]   OK: markers.jsonl → trace/
+17:42:16 [INFO] Guest -> Host: C:\traces\097c920d-0d58-4163-b46e-b3918d3ab9fd\benign_fullcov_rclone_copy_local_001_trace.xml  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_fullcov_rclone_copy_local_001/trace/benign_fullcov_rclone_copy_local_001_trace.xml
+17:42:32 [INFO]   OK: benign_fullcov_rclone_copy_local_001_trace.xml → trace/
+17:42:32 [INFO] Pull завершён: 7/7 файлов.
+17:42:32 [INFO] XML trace (по маркерам): 59861381 bytes
+17:42:32 [INFO] Артефакты сохранены: /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_fullcov_rclone_copy_local_001
+17:42:33 [INFO] events.txt создан: 16595962 bytes
+17:42:33 [INFO] Выключение VM (hard) ...
+17:42:33 [INFO] VM выключена.
+17:42:33 [INFO] Обнаружено 2 недостающих файлов, пробую disk-rescue...
+17:42:34 [INFO] disk-rescue: диск смонтирован (/tmp/vm_rescue_g050tk26), забираю 2 файл(ов)...
+17:42:34 [INFO] disk-rescue: восстановлен runner_stdout_097c920d-0d58-4163-b46e-b3918d3ab9fd.log (0 bytes)
+17:42:34 [INFO] disk-rescue: восстановлен runner_stderr_097c920d-0d58-4163-b46e-b3918d3ab9fd.log (4410 bytes)
+17:42:34 [INFO] Batch завершён: 32/32 успешно. Manifest: /home/p-tomilova/sns_runs_benigns/batch_manifest.json

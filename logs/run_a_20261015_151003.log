@@ -1,0 +1,531 @@
+15:10:03 [INFO] Конфиг загружен из /home/p-tomilova/Vm_Orcestr_clean/configs/vmware_config_a.json
+15:10:03 [INFO] test_plan загружен: 11 samples
+15:10:03 [INFO] --- Sample 1/11: benign_oxipng_optimize_inplace_r01 ---
+15:10:03 [INFO] ============================================================
+15:10:03 [INFO] sample_id=benign_oxipng_optimize_inplace_r01  run_id=64cc946c-30cc-4834-aede-970aed56d3ad
+15:10:03 [INFO] ============================================================
+15:10:03 [INFO] Откат VM к snapshot 'Snapshot 26' ...
+15:10:04 [INFO] Откат выполнен.
+15:10:04 [INFO] Запуск VM (nogui) ...
+15:10:05 [INFO] VM запущена. Ждём 40 сек начальной загрузки ...
+15:10:45 [INFO] Ожидание VMware Tools (timeout=600s) ...
+15:10:47 [INFO] VMware Tools готовы (попытка 1).
+15:10:50 [INFO] Запуск в guest: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NonInteractive -Command New-Item -Path 'C:\runner' -ItemType Directory -Force | Out-Null
+15:10:52 [INFO] Директория в guest создана: C:\runner
+15:10:52 [INFO] Конфиг: sample_id=benign_oxipng_optimize_inplace_r01 duration=300s post_kill=30s vm_label=vm_a_5min
+15:10:52 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/tmp/_tmp_run_config_64cc946c-30cc-4834-aede-970aed56d3ad.json  ->  C:\runner\single_run_config.json
+15:10:53 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/guest_runner_poc.py  ->  C:\runner\guest_runner_poc.py
+15:10:54 [INFO] Свежий guest_runner скопирован в VM.
+15:10:54 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/clean_workload.py  ->  C:\runner\clean_workload.py
+15:10:55 [INFO] clean_workload.py скопирован в VM.
+15:10:55 [INFO] Запуск в guest: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NonInteractive -Command Start-Process -FilePath 'C:\Python311\python.exe' -ArgumentList @('C:\runner\guest_runner_poc.py','--config','C:\runner\single_run_config.json') -NoNewWindow -RedirectStandardOutput 'C:\runner\runner_stdout_64cc946c-30cc-4834-aede-970aed56d3ad.log' -RedirectStandardError 'C:\runner\runner_stderr_64cc946c-30cc-4834-aede-970aed56d3ad.log'
+15:10:57 [INFO] guest_runner запущен. Ждём READY_FOR_PULL ...
+15:11:05 [INFO] Диагностика: python.exe в процессах ✓
+15:11:05 [INFO] Ожидание READY_FOR_PULL.json (timeout=2400s) ...
+15:11:18 [INFO] READY_FOR_PULL.json найден!
+15:11:18 [INFO] Папка прогона: /home/p-tomilova/sns_runs_benign_add/vm_a_5min/benign_oxipng_optimize_inplace_r01
+15:11:19 [INFO] Guest -> Host: C:\traces\64cc946c-30cc-4834-aede-970aed56d3ad\metadata.json  ->  /home/p-tomilova/sns_runs_benign_add/vm_a_5min/benign_oxipng_optimize_inplace_r01/metadata.json
+15:11:20 [INFO]   OK: metadata.json → benign_oxipng_optimize_inplace_r01/
+15:11:21 [INFO] Guest -> Host: C:\traces\64cc946c-30cc-4834-aede-970aed56d3ad\smoke_test.json  ->  /home/p-tomilova/sns_runs_benign_add/vm_a_5min/benign_oxipng_optimize_inplace_r01/smoke_test.json
+15:11:22 [INFO]   OK: smoke_test.json → benign_oxipng_optimize_inplace_r01/
+15:11:23 [INFO] Guest -> Host: C:\traces\64cc946c-30cc-4834-aede-970aed56d3ad\READY_FOR_PULL.json  ->  /home/p-tomilova/sns_runs_benign_add/vm_a_5min/benign_oxipng_optimize_inplace_r01/READY_FOR_PULL.json
+15:11:24 [INFO]   OK: READY_FOR_PULL.json → benign_oxipng_optimize_inplace_r01/
+15:11:25 [INFO] Guest -> Host: C:\traces\64cc946c-30cc-4834-aede-970aed56d3ad\guest_runner.log  ->  /home/p-tomilova/sns_runs_benign_add/vm_a_5min/benign_oxipng_optimize_inplace_r01/guest_runner.log
+15:11:26 [INFO]   OK: guest_runner.log → benign_oxipng_optimize_inplace_r01/
+15:11:27 [INFO] Guest -> Host: C:\traces\64cc946c-30cc-4834-aede-970aed56d3ad\workload_manifest.json  ->  /home/p-tomilova/sns_runs_benign_add/vm_a_5min/benign_oxipng_optimize_inplace_r01/workload_manifest.json
+15:11:27 [INFO]   OK: workload_manifest.json → benign_oxipng_optimize_inplace_r01/
+15:11:29 [INFO] Guest -> Host: C:\traces\64cc946c-30cc-4834-aede-970aed56d3ad\markers.jsonl  ->  /home/p-tomilova/sns_runs_benign_add/vm_a_5min/benign_oxipng_optimize_inplace_r01/trace/markers.jsonl
+15:11:29 [INFO]   OK: markers.jsonl → trace/
+15:11:31 [INFO] Guest -> Host: C:\traces\64cc946c-30cc-4834-aede-970aed56d3ad\benign_oxipng_optimize_inplace_r01_trace.xml  ->  /home/p-tomilova/sns_runs_benign_add/vm_a_5min/benign_oxipng_optimize_inplace_r01/trace/benign_oxipng_optimize_inplace_r01_trace.xml
+15:11:37 [INFO]   OK: benign_oxipng_optimize_inplace_r01_trace.xml → trace/
+15:11:37 [INFO] Pull завершён: 7/7 файлов.
+15:11:37 [INFO] XML trace (по маркерам): 22000779 bytes
+15:11:37 [INFO] Артефакты сохранены: /home/p-tomilova/sns_runs_benign_add/vm_a_5min/benign_oxipng_optimize_inplace_r01
+15:11:37 [INFO] events.txt создан: 5771239 bytes
+15:11:37 [INFO] Выключение VM (hard) ...
+15:11:38 [INFO] VM выключена.
+15:11:38 [INFO] Обнаружено 2 недостающих файлов, пробую disk-rescue...
+15:11:38 [INFO] disk-rescue: диск смонтирован (/tmp/vm_rescue_5dswkq8u), забираю 2 файл(ов)...
+15:11:38 [INFO] disk-rescue: восстановлен runner_stdout_64cc946c-30cc-4834-aede-970aed56d3ad.log (0 bytes)
+15:11:38 [INFO] disk-rescue: восстановлен runner_stderr_64cc946c-30cc-4834-aede-970aed56d3ad.log (563 bytes)
+15:11:38 [INFO] --- Sample 2/11: benign_oxipng_optimize_inplace_r02 ---
+15:11:38 [INFO] ============================================================
+15:11:38 [INFO] sample_id=benign_oxipng_optimize_inplace_r02  run_id=076a8234-45e1-487d-810a-0d4533598b93
+15:11:38 [INFO] ============================================================
+15:11:38 [INFO] Откат VM к snapshot 'Snapshot 26' ...
+15:11:39 [INFO] Откат выполнен.
+15:11:39 [INFO] Запуск VM (nogui) ...
+15:11:40 [INFO] VM запущена. Ждём 40 сек начальной загрузки ...
+15:12:20 [INFO] Ожидание VMware Tools (timeout=600s) ...
+15:12:23 [INFO] VMware Tools готовы (попытка 1).
+15:12:26 [INFO] Запуск в guest: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NonInteractive -Command New-Item -Path 'C:\runner' -ItemType Directory -Force | Out-Null
+15:12:28 [INFO] Директория в guest создана: C:\runner
+15:12:28 [INFO] Конфиг: sample_id=benign_oxipng_optimize_inplace_r02 duration=300s post_kill=30s vm_label=vm_a_5min
+15:12:28 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/tmp/_tmp_run_config_076a8234-45e1-487d-810a-0d4533598b93.json  ->  C:\runner\single_run_config.json
+15:12:29 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/guest_runner_poc.py  ->  C:\runner\guest_runner_poc.py
+15:12:30 [INFO] Свежий guest_runner скопирован в VM.
+15:12:30 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/clean_workload.py  ->  C:\runner\clean_workload.py
+15:12:30 [INFO] clean_workload.py скопирован в VM.
+15:12:30 [INFO] Запуск в guest: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NonInteractive -Command Start-Process -FilePath 'C:\Python311\python.exe' -ArgumentList @('C:\runner\guest_runner_poc.py','--config','C:\runner\single_run_config.json') -NoNewWindow -RedirectStandardOutput 'C:\runner\runner_stdout_076a8234-45e1-487d-810a-0d4533598b93.log' -RedirectStandardError 'C:\runner\runner_stderr_076a8234-45e1-487d-810a-0d4533598b93.log'
+15:12:33 [INFO] guest_runner запущен. Ждём READY_FOR_PULL ...
+15:12:40 [INFO] Диагностика: python.exe в процессах ✓
+15:12:40 [INFO] Ожидание READY_FOR_PULL.json (timeout=2400s) ...
+15:12:48 [INFO] READY_FOR_PULL.json найден!
+15:12:48 [INFO] Папка прогона: /home/p-tomilova/sns_runs_benign_add/vm_a_5min/benign_oxipng_optimize_inplace_r02
+15:12:49 [INFO] Guest -> Host: C:\traces\076a8234-45e1-487d-810a-0d4533598b93\metadata.json  ->  /home/p-tomilova/sns_runs_benign_add/vm_a_5min/benign_oxipng_optimize_inplace_r02/metadata.json
+15:12:50 [INFO]   OK: metadata.json → benign_oxipng_optimize_inplace_r02/
+15:12:51 [INFO] Guest -> Host: C:\traces\076a8234-45e1-487d-810a-0d4533598b93\smoke_test.json  ->  /home/p-tomilova/sns_runs_benign_add/vm_a_5min/benign_oxipng_optimize_inplace_r02/smoke_test.json
+15:12:52 [INFO]   OK: smoke_test.json → benign_oxipng_optimize_inplace_r02/
+15:12:53 [INFO] Guest -> Host: C:\traces\076a8234-45e1-487d-810a-0d4533598b93\READY_FOR_PULL.json  ->  /home/p-tomilova/sns_runs_benign_add/vm_a_5min/benign_oxipng_optimize_inplace_r02/READY_FOR_PULL.json
+15:12:53 [INFO]   OK: READY_FOR_PULL.json → benign_oxipng_optimize_inplace_r02/
+15:12:54 [INFO] Guest -> Host: C:\traces\076a8234-45e1-487d-810a-0d4533598b93\guest_runner.log  ->  /home/p-tomilova/sns_runs_benign_add/vm_a_5min/benign_oxipng_optimize_inplace_r02/guest_runner.log
+15:12:55 [INFO]   OK: guest_runner.log → benign_oxipng_optimize_inplace_r02/
+15:12:57 [INFO] Guest -> Host: C:\traces\076a8234-45e1-487d-810a-0d4533598b93\workload_manifest.json  ->  /home/p-tomilova/sns_runs_benign_add/vm_a_5min/benign_oxipng_optimize_inplace_r02/workload_manifest.json
+15:12:57 [INFO]   OK: workload_manifest.json → benign_oxipng_optimize_inplace_r02/
+15:12:58 [INFO] Guest -> Host: C:\traces\076a8234-45e1-487d-810a-0d4533598b93\markers.jsonl  ->  /home/p-tomilova/sns_runs_benign_add/vm_a_5min/benign_oxipng_optimize_inplace_r02/trace/markers.jsonl
+15:12:59 [INFO]   OK: markers.jsonl → trace/
+15:13:00 [INFO] Guest -> Host: C:\traces\076a8234-45e1-487d-810a-0d4533598b93\benign_oxipng_optimize_inplace_r02_trace.xml  ->  /home/p-tomilova/sns_runs_benign_add/vm_a_5min/benign_oxipng_optimize_inplace_r02/trace/benign_oxipng_optimize_inplace_r02_trace.xml
+15:13:07 [INFO]   OK: benign_oxipng_optimize_inplace_r02_trace.xml → trace/
+15:13:07 [INFO] Pull завершён: 7/7 файлов.
+15:13:07 [INFO] XML trace (по маркерам): 23794560 bytes
+15:13:07 [INFO] Артефакты сохранены: /home/p-tomilova/sns_runs_benign_add/vm_a_5min/benign_oxipng_optimize_inplace_r02
+15:13:08 [INFO] events.txt создан: 6426131 bytes
+15:13:08 [INFO] Выключение VM (hard) ...
+15:13:08 [INFO] VM выключена.
+15:13:08 [INFO] Обнаружено 2 недостающих файлов, пробую disk-rescue...
+15:13:09 [INFO] disk-rescue: диск смонтирован (/tmp/vm_rescue_j0abbpq5), забираю 2 файл(ов)...
+15:13:09 [WARNING] disk-rescue: C:\runner\runner_stdout_076a8234-45e1-487d-810a-0d4533598b93.log не найден и на диске
+15:13:09 [WARNING] disk-rescue: C:\runner\runner_stderr_076a8234-45e1-487d-810a-0d4533598b93.log не найден и на диске
+15:13:09 [INFO] --- Sample 3/11: benign_oxipng_optimize_inplace_r03 ---
+15:13:09 [INFO] ============================================================
+15:13:09 [INFO] sample_id=benign_oxipng_optimize_inplace_r03  run_id=cada8b36-61e2-4d7f-80e6-a3a61d684c4a
+15:13:09 [INFO] ============================================================
+15:13:09 [INFO] Откат VM к snapshot 'Snapshot 26' ...
+15:13:09 [INFO] Откат выполнен.
+15:13:09 [INFO] Запуск VM (nogui) ...
+15:13:10 [INFO] VM запущена. Ждём 40 сек начальной загрузки ...
+15:13:50 [INFO] Ожидание VMware Tools (timeout=600s) ...
+15:13:53 [INFO] VMware Tools готовы (попытка 1).
+15:13:56 [INFO] Запуск в guest: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NonInteractive -Command New-Item -Path 'C:\runner' -ItemType Directory -Force | Out-Null
+15:13:58 [INFO] Директория в guest создана: C:\runner
+15:13:58 [INFO] Конфиг: sample_id=benign_oxipng_optimize_inplace_r03 duration=300s post_kill=30s vm_label=vm_a_5min
+15:13:58 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/tmp/_tmp_run_config_cada8b36-61e2-4d7f-80e6-a3a61d684c4a.json  ->  C:\runner\single_run_config.json
+15:13:59 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/guest_runner_poc.py  ->  C:\runner\guest_runner_poc.py
+15:14:00 [INFO] Свежий guest_runner скопирован в VM.
+15:14:00 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/clean_workload.py  ->  C:\runner\clean_workload.py
+15:14:01 [INFO] clean_workload.py скопирован в VM.
+15:14:01 [INFO] Запуск в guest: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NonInteractive -Command Start-Process -FilePath 'C:\Python311\python.exe' -ArgumentList @('C:\runner\guest_runner_poc.py','--config','C:\runner\single_run_config.json') -NoNewWindow -RedirectStandardOutput 'C:\runner\runner_stdout_cada8b36-61e2-4d7f-80e6-a3a61d684c4a.log' -RedirectStandardError 'C:\runner\runner_stderr_cada8b36-61e2-4d7f-80e6-a3a61d684c4a.log'
+15:14:03 [INFO] guest_runner запущен. Ждём READY_FOR_PULL ...
+15:14:11 [INFO] Диагностика: python.exe в процессах ✓
+15:14:11 [INFO] Ожидание READY_FOR_PULL.json (timeout=2400s) ...
+15:14:24 [INFO] READY_FOR_PULL.json найден!
+15:14:24 [INFO] Папка прогона: /home/p-tomilova/sns_runs_benign_add/vm_a_5min/benign_oxipng_optimize_inplace_r03
+15:14:25 [INFO] Guest -> Host: C:\traces\cada8b36-61e2-4d7f-80e6-a3a61d684c4a\metadata.json  ->  /home/p-tomilova/sns_runs_benign_add/vm_a_5min/benign_oxipng_optimize_inplace_r03/metadata.json
+15:14:25 [INFO]   OK: metadata.json → benign_oxipng_optimize_inplace_r03/
+15:14:27 [INFO] Guest -> Host: C:\traces\cada8b36-61e2-4d7f-80e6-a3a61d684c4a\smoke_test.json  ->  /home/p-tomilova/sns_runs_benign_add/vm_a_5min/benign_oxipng_optimize_inplace_r03/smoke_test.json
+15:14:27 [INFO]   OK: smoke_test.json → benign_oxipng_optimize_inplace_r03/
+15:14:28 [INFO] Guest -> Host: C:\traces\cada8b36-61e2-4d7f-80e6-a3a61d684c4a\READY_FOR_PULL.json  ->  /home/p-tomilova/sns_runs_benign_add/vm_a_5min/benign_oxipng_optimize_inplace_r03/READY_FOR_PULL.json
+15:14:29 [INFO]   OK: READY_FOR_PULL.json → benign_oxipng_optimize_inplace_r03/
+15:14:30 [INFO] Guest -> Host: C:\traces\cada8b36-61e2-4d7f-80e6-a3a61d684c4a\guest_runner.log  ->  /home/p-tomilova/sns_runs_benign_add/vm_a_5min/benign_oxipng_optimize_inplace_r03/guest_runner.log
+15:14:31 [INFO]   OK: guest_runner.log → benign_oxipng_optimize_inplace_r03/
+15:14:32 [INFO] Guest -> Host: C:\traces\cada8b36-61e2-4d7f-80e6-a3a61d684c4a\workload_manifest.json  ->  /home/p-tomilova/sns_runs_benign_add/vm_a_5min/benign_oxipng_optimize_inplace_r03/workload_manifest.json
+15:14:33 [INFO]   OK: workload_manifest.json → benign_oxipng_optimize_inplace_r03/
+15:14:34 [INFO] Guest -> Host: C:\traces\cada8b36-61e2-4d7f-80e6-a3a61d684c4a\markers.jsonl  ->  /home/p-tomilova/sns_runs_benign_add/vm_a_5min/benign_oxipng_optimize_inplace_r03/trace/markers.jsonl
+15:14:35 [INFO]   OK: markers.jsonl → trace/
+15:14:36 [INFO] Guest -> Host: C:\traces\cada8b36-61e2-4d7f-80e6-a3a61d684c4a\benign_oxipng_optimize_inplace_r03_trace.xml  ->  /home/p-tomilova/sns_runs_benign_add/vm_a_5min/benign_oxipng_optimize_inplace_r03/trace/benign_oxipng_optimize_inplace_r03_trace.xml
+15:14:41 [INFO]   OK: benign_oxipng_optimize_inplace_r03_trace.xml → trace/
+15:14:41 [INFO] Pull завершён: 7/7 файлов.
+15:14:41 [INFO] XML trace (по маркерам): 16385961 bytes
+15:14:41 [INFO] Артефакты сохранены: /home/p-tomilova/sns_runs_benign_add/vm_a_5min/benign_oxipng_optimize_inplace_r03
+15:14:41 [INFO] events.txt создан: 4216239 bytes
+15:14:41 [INFO] Выключение VM (hard) ...
+15:14:41 [INFO] VM выключена.
+15:14:41 [INFO] Обнаружено 2 недостающих файлов, пробую disk-rescue...
+15:14:42 [INFO] disk-rescue: диск смонтирован (/tmp/vm_rescue_t9inl57s), забираю 2 файл(ов)...
+15:14:42 [WARNING] disk-rescue: не удалось скопировать C:\runner\runner_stdout_cada8b36-61e2-4d7f-80e6-a3a61d684c4a.log: [Errno 5] Input/output error: '/tmp/vm_rescue_t9inl57s/runner/runner_stdout_cada8b36-61e2-4d7f-80e6-a3a61d684c4a.log'
+15:14:42 [INFO] disk-rescue: восстановлен runner_stderr_cada8b36-61e2-4d7f-80e6-a3a61d684c4a.log (515 bytes)
+15:14:42 [INFO] --- Sample 4/11: benign_oxipng_optimize_inplace_r04 ---
+15:14:42 [INFO] ============================================================
+15:14:42 [INFO] sample_id=benign_oxipng_optimize_inplace_r04  run_id=09f755a8-fd8d-4dac-824b-53f7ac0889b3
+15:14:42 [INFO] ============================================================
+15:14:42 [INFO] Откат VM к snapshot 'Snapshot 26' ...
+15:14:42 [INFO] Откат выполнен.
+15:14:42 [INFO] Запуск VM (nogui) ...
+15:14:43 [INFO] VM запущена. Ждём 40 сек начальной загрузки ...
+15:15:23 [INFO] Ожидание VMware Tools (timeout=600s) ...
+15:15:26 [INFO] VMware Tools готовы (попытка 1).
+15:15:29 [INFO] Запуск в guest: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NonInteractive -Command New-Item -Path 'C:\runner' -ItemType Directory -Force | Out-Null
+15:15:31 [INFO] Директория в guest создана: C:\runner
+15:15:31 [INFO] Конфиг: sample_id=benign_oxipng_optimize_inplace_r04 duration=300s post_kill=30s vm_label=vm_a_5min
+15:15:31 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/tmp/_tmp_run_config_09f755a8-fd8d-4dac-824b-53f7ac0889b3.json  ->  C:\runner\single_run_config.json
+15:15:32 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/guest_runner_poc.py  ->  C:\runner\guest_runner_poc.py
+15:15:33 [INFO] Свежий guest_runner скопирован в VM.
+15:15:33 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/clean_workload.py  ->  C:\runner\clean_workload.py
+15:15:34 [INFO] clean_workload.py скопирован в VM.
+15:15:34 [INFO] Запуск в guest: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NonInteractive -Command Start-Process -FilePath 'C:\Python311\python.exe' -ArgumentList @('C:\runner\guest_runner_poc.py','--config','C:\runner\single_run_config.json') -NoNewWindow -RedirectStandardOutput 'C:\runner\runner_stdout_09f755a8-fd8d-4dac-824b-53f7ac0889b3.log' -RedirectStandardError 'C:\runner\runner_stderr_09f755a8-fd8d-4dac-824b-53f7ac0889b3.log'
+15:15:36 [INFO] guest_runner запущен. Ждём READY_FOR_PULL ...
+15:15:43 [INFO] Диагностика: python.exe в процессах ✓
+15:15:43 [INFO] Ожидание READY_FOR_PULL.json (timeout=2400s) ...
+15:15:50 [INFO] READY_FOR_PULL.json найден!
+15:15:50 [INFO] Папка прогона: /home/p-tomilova/sns_runs_benign_add/vm_a_5min/benign_oxipng_optimize_inplace_r04
+15:15:52 [INFO] Guest -> Host: C:\traces\09f755a8-fd8d-4dac-824b-53f7ac0889b3\metadata.json  ->  /home/p-tomilova/sns_runs_benign_add/vm_a_5min/benign_oxipng_optimize_inplace_r04/metadata.json
+15:15:52 [INFO]   OK: metadata.json → benign_oxipng_optimize_inplace_r04/
+15:15:53 [INFO] Guest -> Host: C:\traces\09f755a8-fd8d-4dac-824b-53f7ac0889b3\smoke_test.json  ->  /home/p-tomilova/sns_runs_benign_add/vm_a_5min/benign_oxipng_optimize_inplace_r04/smoke_test.json
+15:15:54 [INFO]   OK: smoke_test.json → benign_oxipng_optimize_inplace_r04/
+15:15:55 [INFO] Guest -> Host: C:\traces\09f755a8-fd8d-4dac-824b-53f7ac0889b3\READY_FOR_PULL.json  ->  /home/p-tomilova/sns_runs_benign_add/vm_a_5min/benign_oxipng_optimize_inplace_r04/READY_FOR_PULL.json
+15:15:56 [INFO]   OK: READY_FOR_PULL.json → benign_oxipng_optimize_inplace_r04/
+15:15:57 [INFO] Guest -> Host: C:\traces\09f755a8-fd8d-4dac-824b-53f7ac0889b3\guest_runner.log  ->  /home/p-tomilova/sns_runs_benign_add/vm_a_5min/benign_oxipng_optimize_inplace_r04/guest_runner.log
+15:15:58 [INFO]   OK: guest_runner.log → benign_oxipng_optimize_inplace_r04/
+15:15:59 [INFO] Guest -> Host: C:\traces\09f755a8-fd8d-4dac-824b-53f7ac0889b3\workload_manifest.json  ->  /home/p-tomilova/sns_runs_benign_add/vm_a_5min/benign_oxipng_optimize_inplace_r04/workload_manifest.json
+15:15:59 [INFO]   OK: workload_manifest.json → benign_oxipng_optimize_inplace_r04/
+15:16:01 [INFO] Guest -> Host: C:\traces\09f755a8-fd8d-4dac-824b-53f7ac0889b3\markers.jsonl  ->  /home/p-tomilova/sns_runs_benign_add/vm_a_5min/benign_oxipng_optimize_inplace_r04/trace/markers.jsonl
+15:16:01 [INFO]   OK: markers.jsonl → trace/
+15:16:03 [INFO] Guest -> Host: C:\traces\09f755a8-fd8d-4dac-824b-53f7ac0889b3\benign_oxipng_optimize_inplace_r04_trace.xml  ->  /home/p-tomilova/sns_runs_benign_add/vm_a_5min/benign_oxipng_optimize_inplace_r04/trace/benign_oxipng_optimize_inplace_r04_trace.xml
+15:16:10 [INFO]   OK: benign_oxipng_optimize_inplace_r04_trace.xml → trace/
+15:16:10 [INFO] Pull завершён: 7/7 файлов.
+15:16:10 [INFO] XML trace (по маркерам): 26002143 bytes
+15:16:10 [INFO] Артефакты сохранены: /home/p-tomilova/sns_runs_benign_add/vm_a_5min/benign_oxipng_optimize_inplace_r04
+15:16:10 [INFO] events.txt создан: 6860766 bytes
+15:16:11 [INFO] Выключение VM (hard) ...
+15:16:11 [INFO] VM выключена.
+15:16:11 [INFO] Обнаружено 2 недостающих файлов, пробую disk-rescue...
+15:16:11 [INFO] disk-rescue: диск смонтирован (/tmp/vm_rescue_jiqcfw03), забираю 2 файл(ов)...
+15:16:11 [WARNING] disk-rescue: C:\runner\runner_stdout_09f755a8-fd8d-4dac-824b-53f7ac0889b3.log не найден и на диске
+15:16:11 [WARNING] disk-rescue: C:\runner\runner_stderr_09f755a8-fd8d-4dac-824b-53f7ac0889b3.log не найден и на диске
+15:16:11 [INFO] --- Sample 5/11: benign_oxipng_optimize_inplace_r05 ---
+15:16:11 [INFO] ============================================================
+15:16:11 [INFO] sample_id=benign_oxipng_optimize_inplace_r05  run_id=95f54e87-1f80-4818-89e8-a87d99cc1e87
+15:16:11 [INFO] ============================================================
+15:16:11 [INFO] Откат VM к snapshot 'Snapshot 26' ...
+15:16:12 [INFO] Откат выполнен.
+15:16:12 [INFO] Запуск VM (nogui) ...
+15:16:13 [INFO] VM запущена. Ждём 40 сек начальной загрузки ...
+15:16:53 [INFO] Ожидание VMware Tools (timeout=600s) ...
+15:16:56 [INFO] VMware Tools готовы (попытка 1).
+15:16:59 [INFO] Запуск в guest: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NonInteractive -Command New-Item -Path 'C:\runner' -ItemType Directory -Force | Out-Null
+15:17:01 [INFO] Директория в guest создана: C:\runner
+15:17:01 [INFO] Конфиг: sample_id=benign_oxipng_optimize_inplace_r05 duration=300s post_kill=30s vm_label=vm_a_5min
+15:17:01 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/tmp/_tmp_run_config_95f54e87-1f80-4818-89e8-a87d99cc1e87.json  ->  C:\runner\single_run_config.json
+15:17:02 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/guest_runner_poc.py  ->  C:\runner\guest_runner_poc.py
+15:17:02 [INFO] Свежий guest_runner скопирован в VM.
+15:17:02 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/clean_workload.py  ->  C:\runner\clean_workload.py
+15:17:03 [INFO] clean_workload.py скопирован в VM.
+15:17:03 [INFO] Запуск в guest: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NonInteractive -Command Start-Process -FilePath 'C:\Python311\python.exe' -ArgumentList @('C:\runner\guest_runner_poc.py','--config','C:\runner\single_run_config.json') -NoNewWindow -RedirectStandardOutput 'C:\runner\runner_stdout_95f54e87-1f80-4818-89e8-a87d99cc1e87.log' -RedirectStandardError 'C:\runner\runner_stderr_95f54e87-1f80-4818-89e8-a87d99cc1e87.log'
+15:17:05 [INFO] guest_runner запущен. Ждём READY_FOR_PULL ...
+15:17:13 [INFO] Диагностика: python.exe в процессах ✓
+15:17:13 [INFO] Ожидание READY_FOR_PULL.json (timeout=2400s) ...
+15:17:20 [INFO] READY_FOR_PULL.json найден!
+15:17:20 [INFO] Папка прогона: /home/p-tomilova/sns_runs_benign_add/vm_a_5min/benign_oxipng_optimize_inplace_r05
+15:17:21 [INFO] Guest -> Host: C:\traces\95f54e87-1f80-4818-89e8-a87d99cc1e87\metadata.json  ->  /home/p-tomilova/sns_runs_benign_add/vm_a_5min/benign_oxipng_optimize_inplace_r05/metadata.json
+15:17:22 [INFO]   OK: metadata.json → benign_oxipng_optimize_inplace_r05/
+15:17:23 [INFO] Guest -> Host: C:\traces\95f54e87-1f80-4818-89e8-a87d99cc1e87\smoke_test.json  ->  /home/p-tomilova/sns_runs_benign_add/vm_a_5min/benign_oxipng_optimize_inplace_r05/smoke_test.json
+15:17:24 [INFO]   OK: smoke_test.json → benign_oxipng_optimize_inplace_r05/
+15:17:25 [INFO] Guest -> Host: C:\traces\95f54e87-1f80-4818-89e8-a87d99cc1e87\READY_FOR_PULL.json  ->  /home/p-tomilova/sns_runs_benign_add/vm_a_5min/benign_oxipng_optimize_inplace_r05/READY_FOR_PULL.json
+15:17:26 [INFO]   OK: READY_FOR_PULL.json → benign_oxipng_optimize_inplace_r05/
+15:17:27 [INFO] Guest -> Host: C:\traces\95f54e87-1f80-4818-89e8-a87d99cc1e87\guest_runner.log  ->  /home/p-tomilova/sns_runs_benign_add/vm_a_5min/benign_oxipng_optimize_inplace_r05/guest_runner.log
+15:17:28 [INFO]   OK: guest_runner.log → benign_oxipng_optimize_inplace_r05/
+15:17:29 [INFO] Guest -> Host: C:\traces\95f54e87-1f80-4818-89e8-a87d99cc1e87\workload_manifest.json  ->  /home/p-tomilova/sns_runs_benign_add/vm_a_5min/benign_oxipng_optimize_inplace_r05/workload_manifest.json
+15:17:30 [INFO]   OK: workload_manifest.json → benign_oxipng_optimize_inplace_r05/
+15:17:31 [INFO] Guest -> Host: C:\traces\95f54e87-1f80-4818-89e8-a87d99cc1e87\markers.jsonl  ->  /home/p-tomilova/sns_runs_benign_add/vm_a_5min/benign_oxipng_optimize_inplace_r05/trace/markers.jsonl
+15:17:32 [INFO]   OK: markers.jsonl → trace/
+15:17:33 [INFO] Guest -> Host: C:\traces\95f54e87-1f80-4818-89e8-a87d99cc1e87\benign_oxipng_optimize_inplace_r05_trace.xml  ->  /home/p-tomilova/sns_runs_benign_add/vm_a_5min/benign_oxipng_optimize_inplace_r05/trace/benign_oxipng_optimize_inplace_r05_trace.xml
+15:17:41 [INFO]   OK: benign_oxipng_optimize_inplace_r05_trace.xml → trace/
+15:17:41 [INFO] Pull завершён: 7/7 файлов.
+15:17:41 [INFO] XML trace (по маркерам): 27098656 bytes
+15:17:41 [INFO] Артефакты сохранены: /home/p-tomilova/sns_runs_benign_add/vm_a_5min/benign_oxipng_optimize_inplace_r05
+15:17:41 [INFO] events.txt создан: 7122075 bytes
+15:17:41 [INFO] Выключение VM (hard) ...
+15:17:42 [INFO] VM выключена.
+15:17:42 [INFO] Обнаружено 2 недостающих файлов, пробую disk-rescue...
+15:17:42 [INFO] disk-rescue: диск смонтирован (/tmp/vm_rescue_ak19yarf), забираю 2 файл(ов)...
+15:17:42 [WARNING] disk-rescue: C:\runner\runner_stdout_95f54e87-1f80-4818-89e8-a87d99cc1e87.log не найден и на диске
+15:17:42 [WARNING] disk-rescue: C:\runner\runner_stderr_95f54e87-1f80-4818-89e8-a87d99cc1e87.log не найден и на диске
+15:17:42 [INFO] --- Sample 6/11: benign_oxipng_optimize_inplace_r06 ---
+15:17:42 [INFO] ============================================================
+15:17:42 [INFO] sample_id=benign_oxipng_optimize_inplace_r06  run_id=d49855bb-aca6-4d56-a90f-f7eb098a8014
+15:17:42 [INFO] ============================================================
+15:17:42 [INFO] Откат VM к snapshot 'Snapshot 26' ...
+15:17:42 [INFO] Откат выполнен.
+15:17:42 [INFO] Запуск VM (nogui) ...
+15:17:43 [INFO] VM запущена. Ждём 40 сек начальной загрузки ...
+15:18:24 [INFO] Ожидание VMware Tools (timeout=600s) ...
+15:18:26 [INFO] VMware Tools готовы (попытка 1).
+15:18:29 [INFO] Запуск в guest: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NonInteractive -Command New-Item -Path 'C:\runner' -ItemType Directory -Force | Out-Null
+15:18:31 [INFO] Директория в guest создана: C:\runner
+15:18:31 [INFO] Конфиг: sample_id=benign_oxipng_optimize_inplace_r06 duration=300s post_kill=30s vm_label=vm_a_5min
+15:18:31 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/tmp/_tmp_run_config_d49855bb-aca6-4d56-a90f-f7eb098a8014.json  ->  C:\runner\single_run_config.json
+15:18:32 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/guest_runner_poc.py  ->  C:\runner\guest_runner_poc.py
+15:18:33 [INFO] Свежий guest_runner скопирован в VM.
+15:18:33 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/clean_workload.py  ->  C:\runner\clean_workload.py
+15:18:34 [INFO] clean_workload.py скопирован в VM.
+15:18:34 [INFO] Запуск в guest: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NonInteractive -Command Start-Process -FilePath 'C:\Python311\python.exe' -ArgumentList @('C:\runner\guest_runner_poc.py','--config','C:\runner\single_run_config.json') -NoNewWindow -RedirectStandardOutput 'C:\runner\runner_stdout_d49855bb-aca6-4d56-a90f-f7eb098a8014.log' -RedirectStandardError 'C:\runner\runner_stderr_d49855bb-aca6-4d56-a90f-f7eb098a8014.log'
+15:18:36 [INFO] guest_runner запущен. Ждём READY_FOR_PULL ...
+15:18:44 [INFO] Диагностика: python.exe в процессах ✓
+15:18:44 [INFO] Ожидание READY_FOR_PULL.json (timeout=2400s) ...
+15:18:57 [INFO] READY_FOR_PULL.json найден!
+15:18:57 [INFO] Папка прогона: /home/p-tomilova/sns_runs_benign_add/vm_a_5min/benign_oxipng_optimize_inplace_r06
+15:18:57 [INFO] Guest -> Host: C:\traces\d49855bb-aca6-4d56-a90f-f7eb098a8014\metadata.json  ->  /home/p-tomilova/sns_runs_benign_add/vm_a_5min/benign_oxipng_optimize_inplace_r06/metadata.json
+15:18:58 [INFO]   OK: metadata.json → benign_oxipng_optimize_inplace_r06/
+15:18:59 [INFO] Guest -> Host: C:\traces\d49855bb-aca6-4d56-a90f-f7eb098a8014\smoke_test.json  ->  /home/p-tomilova/sns_runs_benign_add/vm_a_5min/benign_oxipng_optimize_inplace_r06/smoke_test.json
+15:19:00 [INFO]   OK: smoke_test.json → benign_oxipng_optimize_inplace_r06/
+15:19:01 [INFO] Guest -> Host: C:\traces\d49855bb-aca6-4d56-a90f-f7eb098a8014\READY_FOR_PULL.json  ->  /home/p-tomilova/sns_runs_benign_add/vm_a_5min/benign_oxipng_optimize_inplace_r06/READY_FOR_PULL.json
+15:19:02 [INFO]   OK: READY_FOR_PULL.json → benign_oxipng_optimize_inplace_r06/
+15:19:03 [INFO] Guest -> Host: C:\traces\d49855bb-aca6-4d56-a90f-f7eb098a8014\guest_runner.log  ->  /home/p-tomilova/sns_runs_benign_add/vm_a_5min/benign_oxipng_optimize_inplace_r06/guest_runner.log
+15:19:04 [INFO]   OK: guest_runner.log → benign_oxipng_optimize_inplace_r06/
+15:19:05 [INFO] Guest -> Host: C:\traces\d49855bb-aca6-4d56-a90f-f7eb098a8014\workload_manifest.json  ->  /home/p-tomilova/sns_runs_benign_add/vm_a_5min/benign_oxipng_optimize_inplace_r06/workload_manifest.json
+15:19:05 [INFO]   OK: workload_manifest.json → benign_oxipng_optimize_inplace_r06/
+15:19:07 [INFO] Guest -> Host: C:\traces\d49855bb-aca6-4d56-a90f-f7eb098a8014\markers.jsonl  ->  /home/p-tomilova/sns_runs_benign_add/vm_a_5min/benign_oxipng_optimize_inplace_r06/trace/markers.jsonl
+15:19:07 [INFO]   OK: markers.jsonl → trace/
+15:19:08 [INFO] Guest -> Host: C:\traces\d49855bb-aca6-4d56-a90f-f7eb098a8014\benign_oxipng_optimize_inplace_r06_trace.xml  ->  /home/p-tomilova/sns_runs_benign_add/vm_a_5min/benign_oxipng_optimize_inplace_r06/trace/benign_oxipng_optimize_inplace_r06_trace.xml
+15:19:16 [INFO]   OK: benign_oxipng_optimize_inplace_r06_trace.xml → trace/
+15:19:16 [INFO] Pull завершён: 7/7 файлов.
+15:19:16 [INFO] XML trace (по маркерам): 25357261 bytes
+15:19:16 [INFO] Артефакты сохранены: /home/p-tomilova/sns_runs_benign_add/vm_a_5min/benign_oxipng_optimize_inplace_r06
+15:19:16 [INFO] events.txt создан: 6674089 bytes
+15:19:16 [INFO] Выключение VM (hard) ...
+15:19:17 [INFO] VM выключена.
+15:19:17 [INFO] Обнаружено 2 недостающих файлов, пробую disk-rescue...
+15:19:17 [INFO] disk-rescue: диск смонтирован (/tmp/vm_rescue_souffp6c), забираю 2 файл(ов)...
+15:19:17 [WARNING] disk-rescue: не удалось скопировать C:\runner\runner_stdout_d49855bb-aca6-4d56-a90f-f7eb098a8014.log: [Errno 5] Input/output error: '/tmp/vm_rescue_souffp6c/runner/runner_stdout_d49855bb-aca6-4d56-a90f-f7eb098a8014.log'
+15:19:17 [INFO] disk-rescue: восстановлен runner_stderr_d49855bb-aca6-4d56-a90f-f7eb098a8014.log (517 bytes)
+15:19:17 [INFO] --- Sample 7/11: benign_oxipng_optimize_inplace_r07 ---
+15:19:17 [INFO] ============================================================
+15:19:17 [INFO] sample_id=benign_oxipng_optimize_inplace_r07  run_id=1d818727-8e7e-4a89-a5a9-b876f3529d58
+15:19:17 [INFO] ============================================================
+15:19:17 [INFO] Откат VM к snapshot 'Snapshot 26' ...
+15:19:18 [INFO] Откат выполнен.
+15:19:18 [INFO] Запуск VM (nogui) ...
+15:19:19 [INFO] VM запущена. Ждём 40 сек начальной загрузки ...
+15:19:59 [INFO] Ожидание VMware Tools (timeout=600s) ...
+15:20:01 [INFO] VMware Tools готовы (попытка 1).
+15:20:04 [INFO] Запуск в guest: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NonInteractive -Command New-Item -Path 'C:\runner' -ItemType Directory -Force | Out-Null
+15:20:06 [INFO] Директория в guest создана: C:\runner
+15:20:06 [INFO] Конфиг: sample_id=benign_oxipng_optimize_inplace_r07 duration=300s post_kill=30s vm_label=vm_a_5min
+15:20:06 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/tmp/_tmp_run_config_1d818727-8e7e-4a89-a5a9-b876f3529d58.json  ->  C:\runner\single_run_config.json
+15:20:07 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/guest_runner_poc.py  ->  C:\runner\guest_runner_poc.py
+15:20:08 [INFO] Свежий guest_runner скопирован в VM.
+15:20:08 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/clean_workload.py  ->  C:\runner\clean_workload.py
+15:20:09 [INFO] clean_workload.py скопирован в VM.
+15:20:09 [INFO] Запуск в guest: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NonInteractive -Command Start-Process -FilePath 'C:\Python311\python.exe' -ArgumentList @('C:\runner\guest_runner_poc.py','--config','C:\runner\single_run_config.json') -NoNewWindow -RedirectStandardOutput 'C:\runner\runner_stdout_1d818727-8e7e-4a89-a5a9-b876f3529d58.log' -RedirectStandardError 'C:\runner\runner_stderr_1d818727-8e7e-4a89-a5a9-b876f3529d58.log'
+15:20:11 [INFO] guest_runner запущен. Ждём READY_FOR_PULL ...
+15:20:19 [INFO] Диагностика: python.exe в процессах ✓
+15:20:19 [INFO] Ожидание READY_FOR_PULL.json (timeout=2400s) ...
+15:20:26 [INFO] READY_FOR_PULL.json найден!
+15:20:26 [INFO] Папка прогона: /home/p-tomilova/sns_runs_benign_add/vm_a_5min/benign_oxipng_optimize_inplace_r07
+15:20:27 [INFO] Guest -> Host: C:\traces\1d818727-8e7e-4a89-a5a9-b876f3529d58\metadata.json  ->  /home/p-tomilova/sns_runs_benign_add/vm_a_5min/benign_oxipng_optimize_inplace_r07/metadata.json
+15:20:28 [INFO]   OK: metadata.json → benign_oxipng_optimize_inplace_r07/
+15:20:29 [INFO] Guest -> Host: C:\traces\1d818727-8e7e-4a89-a5a9-b876f3529d58\smoke_test.json  ->  /home/p-tomilova/sns_runs_benign_add/vm_a_5min/benign_oxipng_optimize_inplace_r07/smoke_test.json
+15:20:29 [INFO]   OK: smoke_test.json → benign_oxipng_optimize_inplace_r07/
+15:20:31 [INFO] Guest -> Host: C:\traces\1d818727-8e7e-4a89-a5a9-b876f3529d58\READY_FOR_PULL.json  ->  /home/p-tomilova/sns_runs_benign_add/vm_a_5min/benign_oxipng_optimize_inplace_r07/READY_FOR_PULL.json
+15:20:31 [INFO]   OK: READY_FOR_PULL.json → benign_oxipng_optimize_inplace_r07/
+15:20:32 [INFO] Guest -> Host: C:\traces\1d818727-8e7e-4a89-a5a9-b876f3529d58\guest_runner.log  ->  /home/p-tomilova/sns_runs_benign_add/vm_a_5min/benign_oxipng_optimize_inplace_r07/guest_runner.log
+15:20:33 [INFO]   OK: guest_runner.log → benign_oxipng_optimize_inplace_r07/
+15:20:34 [INFO] Guest -> Host: C:\traces\1d818727-8e7e-4a89-a5a9-b876f3529d58\workload_manifest.json  ->  /home/p-tomilova/sns_runs_benign_add/vm_a_5min/benign_oxipng_optimize_inplace_r07/workload_manifest.json
+15:20:35 [INFO]   OK: workload_manifest.json → benign_oxipng_optimize_inplace_r07/
+15:20:36 [INFO] Guest -> Host: C:\traces\1d818727-8e7e-4a89-a5a9-b876f3529d58\markers.jsonl  ->  /home/p-tomilova/sns_runs_benign_add/vm_a_5min/benign_oxipng_optimize_inplace_r07/trace/markers.jsonl
+15:20:37 [INFO]   OK: markers.jsonl → trace/
+15:20:38 [INFO] Guest -> Host: C:\traces\1d818727-8e7e-4a89-a5a9-b876f3529d58\benign_oxipng_optimize_inplace_r07_trace.xml  ->  /home/p-tomilova/sns_runs_benign_add/vm_a_5min/benign_oxipng_optimize_inplace_r07/trace/benign_oxipng_optimize_inplace_r07_trace.xml
+15:20:45 [INFO]   OK: benign_oxipng_optimize_inplace_r07_trace.xml → trace/
+15:20:45 [INFO] Pull завершён: 7/7 файлов.
+15:20:45 [INFO] XML trace (по маркерам): 24776057 bytes
+15:20:45 [INFO] Артефакты сохранены: /home/p-tomilova/sns_runs_benign_add/vm_a_5min/benign_oxipng_optimize_inplace_r07
+15:20:45 [INFO] events.txt создан: 6507236 bytes
+15:20:46 [INFO] Выключение VM (hard) ...
+15:20:46 [INFO] VM выключена.
+15:20:46 [INFO] Обнаружено 2 недостающих файлов, пробую disk-rescue...
+15:20:46 [INFO] disk-rescue: диск смонтирован (/tmp/vm_rescue_9x2diuja), забираю 2 файл(ов)...
+15:20:46 [WARNING] disk-rescue: C:\runner\runner_stdout_1d818727-8e7e-4a89-a5a9-b876f3529d58.log не найден и на диске
+15:20:46 [WARNING] disk-rescue: C:\runner\runner_stderr_1d818727-8e7e-4a89-a5a9-b876f3529d58.log не найден и на диске
+15:20:46 [INFO] --- Sample 8/11: benign_oxipng_optimize_inplace_r08 ---
+15:20:46 [INFO] ============================================================
+15:20:46 [INFO] sample_id=benign_oxipng_optimize_inplace_r08  run_id=11175922-4af9-4d78-93d7-5f5e5523d1a2
+15:20:46 [INFO] ============================================================
+15:20:46 [INFO] Откат VM к snapshot 'Snapshot 26' ...
+15:20:47 [INFO] Откат выполнен.
+15:20:47 [INFO] Запуск VM (nogui) ...
+15:20:48 [INFO] VM запущена. Ждём 40 сек начальной загрузки ...
+15:21:28 [INFO] Ожидание VMware Tools (timeout=600s) ...
+15:21:31 [INFO] VMware Tools готовы (попытка 1).
+15:21:34 [INFO] Запуск в guest: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NonInteractive -Command New-Item -Path 'C:\runner' -ItemType Directory -Force | Out-Null
+15:21:36 [INFO] Директория в guest создана: C:\runner
+15:21:36 [INFO] Конфиг: sample_id=benign_oxipng_optimize_inplace_r08 duration=300s post_kill=30s vm_label=vm_a_5min
+15:21:36 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/tmp/_tmp_run_config_11175922-4af9-4d78-93d7-5f5e5523d1a2.json  ->  C:\runner\single_run_config.json
+15:21:37 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/guest_runner_poc.py  ->  C:\runner\guest_runner_poc.py
+15:21:38 [INFO] Свежий guest_runner скопирован в VM.
+15:21:38 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/clean_workload.py  ->  C:\runner\clean_workload.py
+15:21:38 [INFO] clean_workload.py скопирован в VM.
+15:21:38 [INFO] Запуск в guest: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NonInteractive -Command Start-Process -FilePath 'C:\Python311\python.exe' -ArgumentList @('C:\runner\guest_runner_poc.py','--config','C:\runner\single_run_config.json') -NoNewWindow -RedirectStandardOutput 'C:\runner\runner_stdout_11175922-4af9-4d78-93d7-5f5e5523d1a2.log' -RedirectStandardError 'C:\runner\runner_stderr_11175922-4af9-4d78-93d7-5f5e5523d1a2.log'
+15:21:40 [INFO] guest_runner запущен. Ждём READY_FOR_PULL ...
+15:21:48 [INFO] Диагностика: python.exe в процессах ✓
+15:21:48 [INFO] Ожидание READY_FOR_PULL.json (timeout=2400s) ...
+15:21:55 [INFO] READY_FOR_PULL.json найден!
+15:21:55 [INFO] Папка прогона: /home/p-tomilova/sns_runs_benign_add/vm_a_5min/benign_oxipng_optimize_inplace_r08
+15:21:56 [INFO] Guest -> Host: C:\traces\11175922-4af9-4d78-93d7-5f5e5523d1a2\metadata.json  ->  /home/p-tomilova/sns_runs_benign_add/vm_a_5min/benign_oxipng_optimize_inplace_r08/metadata.json
+15:21:57 [INFO]   OK: metadata.json → benign_oxipng_optimize_inplace_r08/
+15:21:58 [INFO] Guest -> Host: C:\traces\11175922-4af9-4d78-93d7-5f5e5523d1a2\smoke_test.json  ->  /home/p-tomilova/sns_runs_benign_add/vm_a_5min/benign_oxipng_optimize_inplace_r08/smoke_test.json
+15:21:59 [INFO]   OK: smoke_test.json → benign_oxipng_optimize_inplace_r08/
+15:22:00 [INFO] Guest -> Host: C:\traces\11175922-4af9-4d78-93d7-5f5e5523d1a2\READY_FOR_PULL.json  ->  /home/p-tomilova/sns_runs_benign_add/vm_a_5min/benign_oxipng_optimize_inplace_r08/READY_FOR_PULL.json
+15:22:01 [INFO]   OK: READY_FOR_PULL.json → benign_oxipng_optimize_inplace_r08/
+15:22:02 [INFO] Guest -> Host: C:\traces\11175922-4af9-4d78-93d7-5f5e5523d1a2\guest_runner.log  ->  /home/p-tomilova/sns_runs_benign_add/vm_a_5min/benign_oxipng_optimize_inplace_r08/guest_runner.log
+15:22:03 [INFO]   OK: guest_runner.log → benign_oxipng_optimize_inplace_r08/
+15:22:04 [INFO] Guest -> Host: C:\traces\11175922-4af9-4d78-93d7-5f5e5523d1a2\workload_manifest.json  ->  /home/p-tomilova/sns_runs_benign_add/vm_a_5min/benign_oxipng_optimize_inplace_r08/workload_manifest.json
+15:22:05 [INFO]   OK: workload_manifest.json → benign_oxipng_optimize_inplace_r08/
+15:22:06 [INFO] Guest -> Host: C:\traces\11175922-4af9-4d78-93d7-5f5e5523d1a2\markers.jsonl  ->  /home/p-tomilova/sns_runs_benign_add/vm_a_5min/benign_oxipng_optimize_inplace_r08/trace/markers.jsonl
+15:22:06 [INFO]   OK: markers.jsonl → trace/
+15:22:08 [INFO] Guest -> Host: C:\traces\11175922-4af9-4d78-93d7-5f5e5523d1a2\benign_oxipng_optimize_inplace_r08_trace.xml  ->  /home/p-tomilova/sns_runs_benign_add/vm_a_5min/benign_oxipng_optimize_inplace_r08/trace/benign_oxipng_optimize_inplace_r08_trace.xml
+15:22:15 [INFO]   OK: benign_oxipng_optimize_inplace_r08_trace.xml → trace/
+15:22:15 [INFO] Pull завершён: 7/7 файлов.
+15:22:15 [INFO] XML trace (по маркерам): 27042187 bytes
+15:22:15 [INFO] Артефакты сохранены: /home/p-tomilova/sns_runs_benign_add/vm_a_5min/benign_oxipng_optimize_inplace_r08
+15:22:16 [INFO] events.txt создан: 7119337 bytes
+15:22:16 [INFO] Выключение VM (hard) ...
+15:22:16 [INFO] VM выключена.
+15:22:16 [INFO] Обнаружено 2 недостающих файлов, пробую disk-rescue...
+15:22:16 [INFO] disk-rescue: диск смонтирован (/tmp/vm_rescue_1q1yv72j), забираю 2 файл(ов)...
+15:22:16 [WARNING] disk-rescue: C:\runner\runner_stdout_11175922-4af9-4d78-93d7-5f5e5523d1a2.log не найден и на диске
+15:22:16 [WARNING] disk-rescue: C:\runner\runner_stderr_11175922-4af9-4d78-93d7-5f5e5523d1a2.log не найден и на диске
+15:22:16 [INFO] --- Sample 9/11: benign_oxipng_optimize_inplace_r09 ---
+15:22:16 [INFO] ============================================================
+15:22:16 [INFO] sample_id=benign_oxipng_optimize_inplace_r09  run_id=6883b6c4-2940-4f7a-a212-85636af3e729
+15:22:16 [INFO] ============================================================
+15:22:16 [INFO] Откат VM к snapshot 'Snapshot 26' ...
+15:22:17 [INFO] Откат выполнен.
+15:22:17 [INFO] Запуск VM (nogui) ...
+15:22:18 [INFO] VM запущена. Ждём 40 сек начальной загрузки ...
+15:22:58 [INFO] Ожидание VMware Tools (timeout=600s) ...
+15:23:01 [INFO] VMware Tools готовы (попытка 1).
+15:23:04 [INFO] Запуск в guest: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NonInteractive -Command New-Item -Path 'C:\runner' -ItemType Directory -Force | Out-Null
+15:23:06 [INFO] Директория в guest создана: C:\runner
+15:23:06 [INFO] Конфиг: sample_id=benign_oxipng_optimize_inplace_r09 duration=300s post_kill=30s vm_label=vm_a_5min
+15:23:06 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/tmp/_tmp_run_config_6883b6c4-2940-4f7a-a212-85636af3e729.json  ->  C:\runner\single_run_config.json
+15:23:07 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/guest_runner_poc.py  ->  C:\runner\guest_runner_poc.py
+15:23:07 [INFO] Свежий guest_runner скопирован в VM.
+15:23:07 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/clean_workload.py  ->  C:\runner\clean_workload.py
+15:23:08 [INFO] clean_workload.py скопирован в VM.
+15:23:08 [INFO] Запуск в guest: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NonInteractive -Command Start-Process -FilePath 'C:\Python311\python.exe' -ArgumentList @('C:\runner\guest_runner_poc.py','--config','C:\runner\single_run_config.json') -NoNewWindow -RedirectStandardOutput 'C:\runner\runner_stdout_6883b6c4-2940-4f7a-a212-85636af3e729.log' -RedirectStandardError 'C:\runner\runner_stderr_6883b6c4-2940-4f7a-a212-85636af3e729.log'
+15:23:10 [INFO] guest_runner запущен. Ждём READY_FOR_PULL ...
+15:23:18 [INFO] Диагностика: python.exe в процессах ✓
+15:23:18 [INFO] Ожидание READY_FOR_PULL.json (timeout=2400s) ...
+15:23:31 [INFO] READY_FOR_PULL.json найден!
+15:23:31 [INFO] Папка прогона: /home/p-tomilova/sns_runs_benign_add/vm_a_5min/benign_oxipng_optimize_inplace_r09
+15:23:32 [INFO] Guest -> Host: C:\traces\6883b6c4-2940-4f7a-a212-85636af3e729\metadata.json  ->  /home/p-tomilova/sns_runs_benign_add/vm_a_5min/benign_oxipng_optimize_inplace_r09/metadata.json
+15:23:32 [INFO]   OK: metadata.json → benign_oxipng_optimize_inplace_r09/
+15:23:34 [INFO] Guest -> Host: C:\traces\6883b6c4-2940-4f7a-a212-85636af3e729\smoke_test.json  ->  /home/p-tomilova/sns_runs_benign_add/vm_a_5min/benign_oxipng_optimize_inplace_r09/smoke_test.json
+15:23:34 [INFO]   OK: smoke_test.json → benign_oxipng_optimize_inplace_r09/
+15:23:35 [INFO] Guest -> Host: C:\traces\6883b6c4-2940-4f7a-a212-85636af3e729\READY_FOR_PULL.json  ->  /home/p-tomilova/sns_runs_benign_add/vm_a_5min/benign_oxipng_optimize_inplace_r09/READY_FOR_PULL.json
+15:23:36 [INFO]   OK: READY_FOR_PULL.json → benign_oxipng_optimize_inplace_r09/
+15:23:37 [INFO] Guest -> Host: C:\traces\6883b6c4-2940-4f7a-a212-85636af3e729\guest_runner.log  ->  /home/p-tomilova/sns_runs_benign_add/vm_a_5min/benign_oxipng_optimize_inplace_r09/guest_runner.log
+15:23:38 [INFO]   OK: guest_runner.log → benign_oxipng_optimize_inplace_r09/
+15:23:39 [INFO] Guest -> Host: C:\traces\6883b6c4-2940-4f7a-a212-85636af3e729\workload_manifest.json  ->  /home/p-tomilova/sns_runs_benign_add/vm_a_5min/benign_oxipng_optimize_inplace_r09/workload_manifest.json
+15:23:40 [INFO]   OK: workload_manifest.json → benign_oxipng_optimize_inplace_r09/
+15:23:41 [INFO] Guest -> Host: C:\traces\6883b6c4-2940-4f7a-a212-85636af3e729\markers.jsonl  ->  /home/p-tomilova/sns_runs_benign_add/vm_a_5min/benign_oxipng_optimize_inplace_r09/trace/markers.jsonl
+15:23:42 [INFO]   OK: markers.jsonl → trace/
+15:23:43 [INFO] Guest -> Host: C:\traces\6883b6c4-2940-4f7a-a212-85636af3e729\benign_oxipng_optimize_inplace_r09_trace.xml  ->  /home/p-tomilova/sns_runs_benign_add/vm_a_5min/benign_oxipng_optimize_inplace_r09/trace/benign_oxipng_optimize_inplace_r09_trace.xml
+15:23:50 [INFO]   OK: benign_oxipng_optimize_inplace_r09_trace.xml → trace/
+15:23:50 [INFO] Pull завершён: 7/7 файлов.
+15:23:50 [INFO] XML trace (по маркерам): 27699937 bytes
+15:23:50 [INFO] Артефакты сохранены: /home/p-tomilova/sns_runs_benign_add/vm_a_5min/benign_oxipng_optimize_inplace_r09
+15:23:51 [INFO] events.txt создан: 7300250 bytes
+15:23:51 [INFO] Выключение VM (hard) ...
+15:23:51 [INFO] VM выключена.
+15:23:51 [INFO] Обнаружено 2 недостающих файлов, пробую disk-rescue...
+15:23:52 [INFO] disk-rescue: диск смонтирован (/tmp/vm_rescue_2_oyif9j), забираю 2 файл(ов)...
+15:23:52 [WARNING] disk-rescue: не удалось скопировать C:\runner\runner_stdout_6883b6c4-2940-4f7a-a212-85636af3e729.log: [Errno 5] Input/output error: '/tmp/vm_rescue_2_oyif9j/runner/runner_stdout_6883b6c4-2940-4f7a-a212-85636af3e729.log'
+15:23:52 [INFO] disk-rescue: восстановлен runner_stderr_6883b6c4-2940-4f7a-a212-85636af3e729.log (517 bytes)
+15:23:52 [INFO] --- Sample 10/11: benign_oxipng_optimize_inplace_r10 ---
+15:23:52 [INFO] ============================================================
+15:23:52 [INFO] sample_id=benign_oxipng_optimize_inplace_r10  run_id=a34480d6-5c17-4084-9a18-77e083e37b9d
+15:23:52 [INFO] ============================================================
+15:23:52 [INFO] Откат VM к snapshot 'Snapshot 26' ...
+15:23:52 [INFO] Откат выполнен.
+15:23:52 [INFO] Запуск VM (nogui) ...
+15:23:53 [INFO] VM запущена. Ждём 40 сек начальной загрузки ...
+15:24:33 [INFO] Ожидание VMware Tools (timeout=600s) ...
+15:24:36 [INFO] VMware Tools готовы (попытка 1).
+15:24:39 [INFO] Запуск в guest: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NonInteractive -Command New-Item -Path 'C:\runner' -ItemType Directory -Force | Out-Null
+15:24:41 [INFO] Директория в guest создана: C:\runner
+15:24:41 [INFO] Конфиг: sample_id=benign_oxipng_optimize_inplace_r10 duration=300s post_kill=30s vm_label=vm_a_5min
+15:24:41 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/tmp/_tmp_run_config_a34480d6-5c17-4084-9a18-77e083e37b9d.json  ->  C:\runner\single_run_config.json
+15:24:42 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/guest_runner_poc.py  ->  C:\runner\guest_runner_poc.py
+15:24:43 [INFO] Свежий guest_runner скопирован в VM.
+15:24:43 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/clean_workload.py  ->  C:\runner\clean_workload.py
+15:24:43 [INFO] clean_workload.py скопирован в VM.
+15:24:43 [INFO] Запуск в guest: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NonInteractive -Command Start-Process -FilePath 'C:\Python311\python.exe' -ArgumentList @('C:\runner\guest_runner_poc.py','--config','C:\runner\single_run_config.json') -NoNewWindow -RedirectStandardOutput 'C:\runner\runner_stdout_a34480d6-5c17-4084-9a18-77e083e37b9d.log' -RedirectStandardError 'C:\runner\runner_stderr_a34480d6-5c17-4084-9a18-77e083e37b9d.log'
+15:24:45 [INFO] guest_runner запущен. Ждём READY_FOR_PULL ...
+15:24:53 [INFO] Диагностика: python.exe в процессах ✓
+15:24:53 [INFO] Ожидание READY_FOR_PULL.json (timeout=2400s) ...
+15:25:00 [INFO] READY_FOR_PULL.json найден!
+15:25:00 [INFO] Папка прогона: /home/p-tomilova/sns_runs_benign_add/vm_a_5min/benign_oxipng_optimize_inplace_r10
+15:25:01 [INFO] Guest -> Host: C:\traces\a34480d6-5c17-4084-9a18-77e083e37b9d\metadata.json  ->  /home/p-tomilova/sns_runs_benign_add/vm_a_5min/benign_oxipng_optimize_inplace_r10/metadata.json
+15:25:02 [INFO]   OK: metadata.json → benign_oxipng_optimize_inplace_r10/
+15:25:03 [INFO] Guest -> Host: C:\traces\a34480d6-5c17-4084-9a18-77e083e37b9d\smoke_test.json  ->  /home/p-tomilova/sns_runs_benign_add/vm_a_5min/benign_oxipng_optimize_inplace_r10/smoke_test.json
+15:25:04 [INFO]   OK: smoke_test.json → benign_oxipng_optimize_inplace_r10/
+15:25:05 [INFO] Guest -> Host: C:\traces\a34480d6-5c17-4084-9a18-77e083e37b9d\READY_FOR_PULL.json  ->  /home/p-tomilova/sns_runs_benign_add/vm_a_5min/benign_oxipng_optimize_inplace_r10/READY_FOR_PULL.json
+15:25:05 [INFO]   OK: READY_FOR_PULL.json → benign_oxipng_optimize_inplace_r10/
+15:25:07 [INFO] Guest -> Host: C:\traces\a34480d6-5c17-4084-9a18-77e083e37b9d\guest_runner.log  ->  /home/p-tomilova/sns_runs_benign_add/vm_a_5min/benign_oxipng_optimize_inplace_r10/guest_runner.log
+15:25:07 [INFO]   OK: guest_runner.log → benign_oxipng_optimize_inplace_r10/
+15:25:08 [INFO] Guest -> Host: C:\traces\a34480d6-5c17-4084-9a18-77e083e37b9d\workload_manifest.json  ->  /home/p-tomilova/sns_runs_benign_add/vm_a_5min/benign_oxipng_optimize_inplace_r10/workload_manifest.json
+15:25:09 [INFO]   OK: workload_manifest.json → benign_oxipng_optimize_inplace_r10/
+15:25:10 [INFO] Guest -> Host: C:\traces\a34480d6-5c17-4084-9a18-77e083e37b9d\markers.jsonl  ->  /home/p-tomilova/sns_runs_benign_add/vm_a_5min/benign_oxipng_optimize_inplace_r10/trace/markers.jsonl
+15:25:11 [INFO]   OK: markers.jsonl → trace/
+15:25:12 [INFO] Guest -> Host: C:\traces\a34480d6-5c17-4084-9a18-77e083e37b9d\benign_oxipng_optimize_inplace_r10_trace.xml  ->  /home/p-tomilova/sns_runs_benign_add/vm_a_5min/benign_oxipng_optimize_inplace_r10/trace/benign_oxipng_optimize_inplace_r10_trace.xml
+15:25:19 [INFO]   OK: benign_oxipng_optimize_inplace_r10_trace.xml → trace/
+15:25:19 [INFO] Pull завершён: 7/7 файлов.
+15:25:19 [INFO] XML trace (по маркерам): 25127863 bytes
+15:25:19 [INFO] Артефакты сохранены: /home/p-tomilova/sns_runs_benign_add/vm_a_5min/benign_oxipng_optimize_inplace_r10
+15:25:20 [INFO] events.txt создан: 6588913 bytes
+15:25:20 [INFO] Выключение VM (hard) ...
+15:25:20 [INFO] VM выключена.
+15:25:20 [INFO] Обнаружено 2 недостающих файлов, пробую disk-rescue...
+15:25:20 [INFO] disk-rescue: диск смонтирован (/tmp/vm_rescue_34ju8qud), забираю 2 файл(ов)...
+15:25:20 [WARNING] disk-rescue: C:\runner\runner_stdout_a34480d6-5c17-4084-9a18-77e083e37b9d.log не найден и на диске
+15:25:20 [WARNING] disk-rescue: C:\runner\runner_stderr_a34480d6-5c17-4084-9a18-77e083e37b9d.log не найден и на диске
+15:25:21 [INFO] --- Sample 11/11: benign_xz_compress_files_r04 ---
+15:25:21 [INFO] ============================================================
+15:25:21 [INFO] sample_id=benign_xz_compress_files_r04  run_id=056be110-7b9f-4919-9f1f-0b6635557590
+15:25:21 [INFO] ============================================================
+15:25:21 [INFO] Откат VM к snapshot 'Snapshot 26' ...
+15:25:21 [INFO] Откат выполнен.
+15:25:21 [INFO] Запуск VM (nogui) ...
+15:25:22 [INFO] VM запущена. Ждём 40 сек начальной загрузки ...
+15:26:02 [INFO] Ожидание VMware Tools (timeout=600s) ...
+15:26:05 [INFO] VMware Tools готовы (попытка 1).
+15:26:08 [INFO] Запуск в guest: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NonInteractive -Command New-Item -Path 'C:\runner' -ItemType Directory -Force | Out-Null
+15:26:10 [INFO] Директория в guest создана: C:\runner
+15:26:10 [INFO] Конфиг: sample_id=benign_xz_compress_files_r04 duration=300s post_kill=30s vm_label=vm_a_5min
+15:26:10 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/tmp/_tmp_run_config_056be110-7b9f-4919-9f1f-0b6635557590.json  ->  C:\runner\single_run_config.json
+15:26:11 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/guest_runner_poc.py  ->  C:\runner\guest_runner_poc.py
+15:26:11 [INFO] Свежий guest_runner скопирован в VM.
+15:26:11 [INFO] Host -> Guest: /home/p-tomilova/Vm_Orcestr_clean/src/clean_workload.py  ->  C:\runner\clean_workload.py
+15:26:12 [INFO] clean_workload.py скопирован в VM.
+15:26:12 [INFO] Запуск в guest: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NonInteractive -Command Start-Process -FilePath 'C:\Python311\python.exe' -ArgumentList @('C:\runner\guest_runner_poc.py','--config','C:\runner\single_run_config.json') -NoNewWindow -RedirectStandardOutput 'C:\runner\runner_stdout_056be110-7b9f-4919-9f1f-0b6635557590.log' -RedirectStandardError 'C:\runner\runner_stderr_056be110-7b9f-4919-9f1f-0b6635557590.log'
+15:26:14 [INFO] guest_runner запущен. Ждём READY_FOR_PULL ...
+15:26:22 [INFO] Диагностика: python.exe в процессах ✓
+15:26:22 [INFO] Ожидание READY_FOR_PULL.json (timeout=2400s) ...
+15:26:52 [INFO] READY_FOR_PULL.json найден!
+15:26:52 [INFO] Папка прогона: /home/p-tomilova/sns_runs_benign_add/vm_a_5min/benign_xz_compress_files_r04
+15:26:53 [INFO] Guest -> Host: C:\traces\056be110-7b9f-4919-9f1f-0b6635557590\metadata.json  ->  /home/p-tomilova/sns_runs_benign_add/vm_a_5min/benign_xz_compress_files_r04/metadata.json
+15:26:54 [INFO]   OK: metadata.json → benign_xz_compress_files_r04/
+15:26:55 [INFO] Guest -> Host: C:\traces\056be110-7b9f-4919-9f1f-0b6635557590\smoke_test.json  ->  /home/p-tomilova/sns_runs_benign_add/vm_a_5min/benign_xz_compress_files_r04/smoke_test.json
+15:26:56 [INFO]   OK: smoke_test.json → benign_xz_compress_files_r04/
+15:26:57 [INFO] Guest -> Host: C:\traces\056be110-7b9f-4919-9f1f-0b6635557590\READY_FOR_PULL.json  ->  /home/p-tomilova/sns_runs_benign_add/vm_a_5min/benign_xz_compress_files_r04/READY_FOR_PULL.json
+15:26:58 [INFO]   OK: READY_FOR_PULL.json → benign_xz_compress_files_r04/
+15:26:59 [INFO] Guest -> Host: C:\traces\056be110-7b9f-4919-9f1f-0b6635557590\guest_runner.log  ->  /home/p-tomilova/sns_runs_benign_add/vm_a_5min/benign_xz_compress_files_r04/guest_runner.log
+15:27:00 [INFO]   OK: guest_runner.log → benign_xz_compress_files_r04/
+15:27:01 [INFO] Guest -> Host: C:\traces\056be110-7b9f-4919-9f1f-0b6635557590\workload_manifest.json  ->  /home/p-tomilova/sns_runs_benign_add/vm_a_5min/benign_xz_compress_files_r04/workload_manifest.json
+15:27:02 [INFO]   OK: workload_manifest.json → benign_xz_compress_files_r04/
+15:27:03 [INFO] Guest -> Host: C:\traces\056be110-7b9f-4919-9f1f-0b6635557590\markers.jsonl  ->  /home/p-tomilova/sns_runs_benign_add/vm_a_5min/benign_xz_compress_files_r04/trace/markers.jsonl
+15:27:03 [INFO]   OK: markers.jsonl → trace/
+15:27:05 [INFO] Guest -> Host: C:\traces\056be110-7b9f-4919-9f1f-0b6635557590\benign_xz_compress_files_r04_trace.xml  ->  /home/p-tomilova/sns_runs_benign_add/vm_a_5min/benign_xz_compress_files_r04/trace/benign_xz_compress_files_r04_trace.xml
+15:27:22 [INFO]   OK: benign_xz_compress_files_r04_trace.xml → trace/
+15:27:22 [INFO] Pull завершён: 7/7 файлов.
+15:27:22 [INFO] XML trace (по маркерам): 64168879 bytes
+15:27:22 [INFO] Артефакты сохранены: /home/p-tomilova/sns_runs_benign_add/vm_a_5min/benign_xz_compress_files_r04
+15:27:22 [INFO] events.txt создан: 16685530 bytes
+15:27:23 [INFO] Выключение VM (hard) ...
+15:27:23 [INFO] VM выключена.
+15:27:23 [INFO] Обнаружено 2 недостающих файлов, пробую disk-rescue...
+15:27:23 [INFO] disk-rescue: диск смонтирован (/tmp/vm_rescue_5n8nx1b8), забираю 2 файл(ов)...
+15:27:23 [WARNING] disk-rescue: не удалось скопировать C:\runner\runner_stdout_056be110-7b9f-4919-9f1f-0b6635557590.log: [Errno 5] Input/output error: '/tmp/vm_rescue_5n8nx1b8/runner/runner_stdout_056be110-7b9f-4919-9f1f-0b6635557590.log'
+15:27:23 [INFO] disk-rescue: восстановлен runner_stderr_056be110-7b9f-4919-9f1f-0b6635557590.log (356 bytes)
+15:27:23 [INFO] Batch завершён: 11/11 успешно. Manifest: /home/p-tomilova/sns_runs_benign_add/batch_manifest.json

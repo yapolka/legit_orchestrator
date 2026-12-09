@@ -1,0 +1,1577 @@
+[
+  {
+    "sample_id": "benign_fullcov_tar_create_r01",
+    "name": "benign_fullcov_tar_create_r01",
+    "label": "benign",
+    "family": "tar_builtin_fullcov",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "full_coverage: весь payload случайными батчами 3-15 файлов, без искусственных пауз",
+    "workload": {
+      "scenario": "multi_batch_random",
+      "base_scenario": "tar_create",
+      "full_coverage": true,
+      "selection": {
+        "min_files": 3,
+        "max_files": 15,
+        "max_total_bytes": 1047527424,
+        "max_file_bytes": 16777216
+      }
+    }
+  },
+  {
+    "sample_id": "benign_fullcov_tar_create_r02",
+    "name": "benign_fullcov_tar_create_r02",
+    "label": "benign",
+    "family": "tar_builtin_fullcov",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "full_coverage: весь payload случайными батчами 3-15 файлов, без искусственных пауз",
+    "workload": {
+      "scenario": "multi_batch_random",
+      "base_scenario": "tar_create",
+      "full_coverage": true,
+      "selection": {
+        "min_files": 3,
+        "max_files": 15,
+        "max_total_bytes": 1047527424,
+        "max_file_bytes": 16777216
+      }
+    }
+  },
+  {
+    "sample_id": "benign_fullcov_tar_create_r03",
+    "name": "benign_fullcov_tar_create_r03",
+    "label": "benign",
+    "family": "tar_builtin_fullcov",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "full_coverage: весь payload случайными батчами 3-15 файлов, без искусственных пауз",
+    "workload": {
+      "scenario": "multi_batch_random",
+      "base_scenario": "tar_create",
+      "full_coverage": true,
+      "selection": {
+        "min_files": 3,
+        "max_files": 15,
+        "max_total_bytes": 1047527424,
+        "max_file_bytes": 16777216
+      }
+    }
+  },
+  {
+    "sample_id": "benign_fullcov_tar_create_r04",
+    "name": "benign_fullcov_tar_create_r04",
+    "label": "benign",
+    "family": "tar_builtin_fullcov",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "full_coverage: весь payload случайными батчами 3-15 файлов, без искусственных пауз",
+    "workload": {
+      "scenario": "multi_batch_random",
+      "base_scenario": "tar_create",
+      "full_coverage": true,
+      "selection": {
+        "min_files": 3,
+        "max_files": 15,
+        "max_total_bytes": 1047527424,
+        "max_file_bytes": 16777216
+      }
+    }
+  },
+  {
+    "sample_id": "benign_fullcov_tar_create_r05",
+    "name": "benign_fullcov_tar_create_r05",
+    "label": "benign",
+    "family": "tar_builtin_fullcov",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "full_coverage: весь payload случайными батчами 3-15 файлов, без искусственных пауз",
+    "workload": {
+      "scenario": "multi_batch_random",
+      "base_scenario": "tar_create",
+      "full_coverage": true,
+      "selection": {
+        "min_files": 3,
+        "max_files": 15,
+        "max_total_bytes": 1047527424,
+        "max_file_bytes": 16777216
+      }
+    }
+  },
+  {
+    "sample_id": "benign_fullcov_tar_create_r06",
+    "name": "benign_fullcov_tar_create_r06",
+    "label": "benign",
+    "family": "tar_builtin_fullcov",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "full_coverage: весь payload случайными батчами 3-15 файлов, без искусственных пауз",
+    "workload": {
+      "scenario": "multi_batch_random",
+      "base_scenario": "tar_create",
+      "full_coverage": true,
+      "selection": {
+        "min_files": 3,
+        "max_files": 15,
+        "max_total_bytes": 1047527424,
+        "max_file_bytes": 16777216
+      }
+    }
+  },
+  {
+    "sample_id": "benign_fullcov_tar_create_r07",
+    "name": "benign_fullcov_tar_create_r07",
+    "label": "benign",
+    "family": "tar_builtin_fullcov",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "full_coverage: весь payload случайными батчами 3-15 файлов, без искусственных пауз",
+    "workload": {
+      "scenario": "multi_batch_random",
+      "base_scenario": "tar_create",
+      "full_coverage": true,
+      "selection": {
+        "min_files": 3,
+        "max_files": 15,
+        "max_total_bytes": 1047527424,
+        "max_file_bytes": 16777216
+      }
+    }
+  },
+  {
+    "sample_id": "benign_fullcov_tar_create_r08",
+    "name": "benign_fullcov_tar_create_r08",
+    "label": "benign",
+    "family": "tar_builtin_fullcov",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "full_coverage: весь payload случайными батчами 3-15 файлов, без искусственных пауз",
+    "workload": {
+      "scenario": "multi_batch_random",
+      "base_scenario": "tar_create",
+      "full_coverage": true,
+      "selection": {
+        "min_files": 3,
+        "max_files": 15,
+        "max_total_bytes": 1047527424,
+        "max_file_bytes": 16777216
+      }
+    }
+  },
+  {
+    "sample_id": "benign_fullcov_tar_create_r09",
+    "name": "benign_fullcov_tar_create_r09",
+    "label": "benign",
+    "family": "tar_builtin_fullcov",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "full_coverage: весь payload случайными батчами 3-15 файлов, без искусственных пауз",
+    "workload": {
+      "scenario": "multi_batch_random",
+      "base_scenario": "tar_create",
+      "full_coverage": true,
+      "selection": {
+        "min_files": 3,
+        "max_files": 15,
+        "max_total_bytes": 1047527424,
+        "max_file_bytes": 16777216
+      }
+    }
+  },
+  {
+    "sample_id": "benign_fullcov_tar_create_r10",
+    "name": "benign_fullcov_tar_create_r10",
+    "label": "benign",
+    "family": "tar_builtin_fullcov",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "full_coverage: весь payload случайными батчами 3-15 файлов, без искусственных пауз",
+    "workload": {
+      "scenario": "multi_batch_random",
+      "base_scenario": "tar_create",
+      "full_coverage": true,
+      "selection": {
+        "min_files": 3,
+        "max_files": 15,
+        "max_total_bytes": 1047527424,
+        "max_file_bytes": 16777216
+      }
+    }
+  },
+  {
+    "sample_id": "benign_fullcov_tar_create_r11",
+    "name": "benign_fullcov_tar_create_r11",
+    "label": "benign",
+    "family": "tar_builtin_fullcov",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "full_coverage: весь payload случайными батчами 3-15 файлов, без искусственных пауз",
+    "workload": {
+      "scenario": "multi_batch_random",
+      "base_scenario": "tar_create",
+      "full_coverage": true,
+      "selection": {
+        "min_files": 3,
+        "max_files": 15,
+        "max_total_bytes": 1047527424,
+        "max_file_bytes": 16777216
+      }
+    }
+  },
+  {
+    "sample_id": "benign_fullcov_tar_create_r12",
+    "name": "benign_fullcov_tar_create_r12",
+    "label": "benign",
+    "family": "tar_builtin_fullcov",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "full_coverage: весь payload случайными батчами 3-15 файлов, без искусственных пауз",
+    "workload": {
+      "scenario": "multi_batch_random",
+      "base_scenario": "tar_create",
+      "full_coverage": true,
+      "selection": {
+        "min_files": 3,
+        "max_files": 15,
+        "max_total_bytes": 1047527424,
+        "max_file_bytes": 16777216
+      }
+    }
+  },
+  {
+    "sample_id": "benign_fullcov_tar_create_r13",
+    "name": "benign_fullcov_tar_create_r13",
+    "label": "benign",
+    "family": "tar_builtin_fullcov",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "full_coverage: весь payload случайными батчами 3-15 файлов, без искусственных пауз",
+    "workload": {
+      "scenario": "multi_batch_random",
+      "base_scenario": "tar_create",
+      "full_coverage": true,
+      "selection": {
+        "min_files": 3,
+        "max_files": 15,
+        "max_total_bytes": 1047527424,
+        "max_file_bytes": 16777216
+      }
+    }
+  },
+  {
+    "sample_id": "benign_fullcov_tar_create_r14",
+    "name": "benign_fullcov_tar_create_r14",
+    "label": "benign",
+    "family": "tar_builtin_fullcov",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "full_coverage: весь payload случайными батчами 3-15 файлов, без искусственных пауз",
+    "workload": {
+      "scenario": "multi_batch_random",
+      "base_scenario": "tar_create",
+      "full_coverage": true,
+      "selection": {
+        "min_files": 3,
+        "max_files": 15,
+        "max_total_bytes": 1047527424,
+        "max_file_bytes": 16777216
+      }
+    }
+  },
+  {
+    "sample_id": "benign_fullcov_tar_create_r15",
+    "name": "benign_fullcov_tar_create_r15",
+    "label": "benign",
+    "family": "tar_builtin_fullcov",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "full_coverage: весь payload случайными батчами 3-15 файлов, без искусственных пауз",
+    "workload": {
+      "scenario": "multi_batch_random",
+      "base_scenario": "tar_create",
+      "full_coverage": true,
+      "selection": {
+        "min_files": 3,
+        "max_files": 15,
+        "max_total_bytes": 1047527424,
+        "max_file_bytes": 16777216
+      }
+    }
+  },
+  {
+    "sample_id": "benign_fullcov_robocopy_mirror_r01",
+    "name": "benign_fullcov_robocopy_mirror_r01",
+    "label": "benign",
+    "family": "robocopy_fullcov",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "full_coverage: весь payload случайными батчами 3-15 файлов, без искусственных пауз",
+    "workload": {
+      "scenario": "multi_batch_random",
+      "base_scenario": "robocopy_mirror",
+      "full_coverage": true,
+      "selection": {
+        "min_files": 3,
+        "max_files": 15,
+        "max_total_bytes": 1047527424,
+        "max_file_bytes": 16777216
+      }
+    }
+  },
+  {
+    "sample_id": "benign_fullcov_robocopy_mirror_r02",
+    "name": "benign_fullcov_robocopy_mirror_r02",
+    "label": "benign",
+    "family": "robocopy_fullcov",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "full_coverage: весь payload случайными батчами 3-15 файлов, без искусственных пауз",
+    "workload": {
+      "scenario": "multi_batch_random",
+      "base_scenario": "robocopy_mirror",
+      "full_coverage": true,
+      "selection": {
+        "min_files": 3,
+        "max_files": 15,
+        "max_total_bytes": 1047527424,
+        "max_file_bytes": 16777216
+      }
+    }
+  },
+  {
+    "sample_id": "benign_fullcov_robocopy_mirror_r03",
+    "name": "benign_fullcov_robocopy_mirror_r03",
+    "label": "benign",
+    "family": "robocopy_fullcov",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "full_coverage: весь payload случайными батчами 3-15 файлов, без искусственных пауз",
+    "workload": {
+      "scenario": "multi_batch_random",
+      "base_scenario": "robocopy_mirror",
+      "full_coverage": true,
+      "selection": {
+        "min_files": 3,
+        "max_files": 15,
+        "max_total_bytes": 1047527424,
+        "max_file_bytes": 16777216
+      }
+    }
+  },
+  {
+    "sample_id": "benign_fullcov_robocopy_mirror_r04",
+    "name": "benign_fullcov_robocopy_mirror_r04",
+    "label": "benign",
+    "family": "robocopy_fullcov",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "full_coverage: весь payload случайными батчами 3-15 файлов, без искусственных пауз",
+    "workload": {
+      "scenario": "multi_batch_random",
+      "base_scenario": "robocopy_mirror",
+      "full_coverage": true,
+      "selection": {
+        "min_files": 3,
+        "max_files": 15,
+        "max_total_bytes": 1047527424,
+        "max_file_bytes": 16777216
+      }
+    }
+  },
+  {
+    "sample_id": "benign_fullcov_robocopy_mirror_r05",
+    "name": "benign_fullcov_robocopy_mirror_r05",
+    "label": "benign",
+    "family": "robocopy_fullcov",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "full_coverage: весь payload случайными батчами 3-15 файлов, без искусственных пауз",
+    "workload": {
+      "scenario": "multi_batch_random",
+      "base_scenario": "robocopy_mirror",
+      "full_coverage": true,
+      "selection": {
+        "min_files": 3,
+        "max_files": 15,
+        "max_total_bytes": 1047527424,
+        "max_file_bytes": 16777216
+      }
+    }
+  },
+  {
+    "sample_id": "benign_fullcov_robocopy_mirror_r06",
+    "name": "benign_fullcov_robocopy_mirror_r06",
+    "label": "benign",
+    "family": "robocopy_fullcov",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "full_coverage: весь payload случайными батчами 3-15 файлов, без искусственных пауз",
+    "workload": {
+      "scenario": "multi_batch_random",
+      "base_scenario": "robocopy_mirror",
+      "full_coverage": true,
+      "selection": {
+        "min_files": 3,
+        "max_files": 15,
+        "max_total_bytes": 1047527424,
+        "max_file_bytes": 16777216
+      }
+    }
+  },
+  {
+    "sample_id": "benign_fullcov_robocopy_mirror_r07",
+    "name": "benign_fullcov_robocopy_mirror_r07",
+    "label": "benign",
+    "family": "robocopy_fullcov",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "full_coverage: весь payload случайными батчами 3-15 файлов, без искусственных пауз",
+    "workload": {
+      "scenario": "multi_batch_random",
+      "base_scenario": "robocopy_mirror",
+      "full_coverage": true,
+      "selection": {
+        "min_files": 3,
+        "max_files": 15,
+        "max_total_bytes": 1047527424,
+        "max_file_bytes": 16777216
+      }
+    }
+  },
+  {
+    "sample_id": "benign_fullcov_robocopy_mirror_r08",
+    "name": "benign_fullcov_robocopy_mirror_r08",
+    "label": "benign",
+    "family": "robocopy_fullcov",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "full_coverage: весь payload случайными батчами 3-15 файлов, без искусственных пауз",
+    "workload": {
+      "scenario": "multi_batch_random",
+      "base_scenario": "robocopy_mirror",
+      "full_coverage": true,
+      "selection": {
+        "min_files": 3,
+        "max_files": 15,
+        "max_total_bytes": 1047527424,
+        "max_file_bytes": 16777216
+      }
+    }
+  },
+  {
+    "sample_id": "benign_fullcov_robocopy_mirror_r09",
+    "name": "benign_fullcov_robocopy_mirror_r09",
+    "label": "benign",
+    "family": "robocopy_fullcov",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "full_coverage: весь payload случайными батчами 3-15 файлов, без искусственных пауз",
+    "workload": {
+      "scenario": "multi_batch_random",
+      "base_scenario": "robocopy_mirror",
+      "full_coverage": true,
+      "selection": {
+        "min_files": 3,
+        "max_files": 15,
+        "max_total_bytes": 1047527424,
+        "max_file_bytes": 16777216
+      }
+    }
+  },
+  {
+    "sample_id": "benign_fullcov_robocopy_mirror_r10",
+    "name": "benign_fullcov_robocopy_mirror_r10",
+    "label": "benign",
+    "family": "robocopy_fullcov",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "full_coverage: весь payload случайными батчами 3-15 файлов, без искусственных пауз",
+    "workload": {
+      "scenario": "multi_batch_random",
+      "base_scenario": "robocopy_mirror",
+      "full_coverage": true,
+      "selection": {
+        "min_files": 3,
+        "max_files": 15,
+        "max_total_bytes": 1047527424,
+        "max_file_bytes": 16777216
+      }
+    }
+  },
+  {
+    "sample_id": "benign_fullcov_robocopy_mirror_r11",
+    "name": "benign_fullcov_robocopy_mirror_r11",
+    "label": "benign",
+    "family": "robocopy_fullcov",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "full_coverage: весь payload случайными батчами 3-15 файлов, без искусственных пауз",
+    "workload": {
+      "scenario": "multi_batch_random",
+      "base_scenario": "robocopy_mirror",
+      "full_coverage": true,
+      "selection": {
+        "min_files": 3,
+        "max_files": 15,
+        "max_total_bytes": 1047527424,
+        "max_file_bytes": 16777216
+      }
+    }
+  },
+  {
+    "sample_id": "benign_fullcov_robocopy_mirror_r12",
+    "name": "benign_fullcov_robocopy_mirror_r12",
+    "label": "benign",
+    "family": "robocopy_fullcov",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "full_coverage: весь payload случайными батчами 3-15 файлов, без искусственных пауз",
+    "workload": {
+      "scenario": "multi_batch_random",
+      "base_scenario": "robocopy_mirror",
+      "full_coverage": true,
+      "selection": {
+        "min_files": 3,
+        "max_files": 15,
+        "max_total_bytes": 1047527424,
+        "max_file_bytes": 16777216
+      }
+    }
+  },
+  {
+    "sample_id": "benign_fullcov_robocopy_mirror_r13",
+    "name": "benign_fullcov_robocopy_mirror_r13",
+    "label": "benign",
+    "family": "robocopy_fullcov",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "full_coverage: весь payload случайными батчами 3-15 файлов, без искусственных пауз",
+    "workload": {
+      "scenario": "multi_batch_random",
+      "base_scenario": "robocopy_mirror",
+      "full_coverage": true,
+      "selection": {
+        "min_files": 3,
+        "max_files": 15,
+        "max_total_bytes": 1047527424,
+        "max_file_bytes": 16777216
+      }
+    }
+  },
+  {
+    "sample_id": "benign_fullcov_robocopy_mirror_r14",
+    "name": "benign_fullcov_robocopy_mirror_r14",
+    "label": "benign",
+    "family": "robocopy_fullcov",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "full_coverage: весь payload случайными батчами 3-15 файлов, без искусственных пауз",
+    "workload": {
+      "scenario": "multi_batch_random",
+      "base_scenario": "robocopy_mirror",
+      "full_coverage": true,
+      "selection": {
+        "min_files": 3,
+        "max_files": 15,
+        "max_total_bytes": 1047527424,
+        "max_file_bytes": 16777216
+      }
+    }
+  },
+  {
+    "sample_id": "benign_fullcov_robocopy_mirror_r15",
+    "name": "benign_fullcov_robocopy_mirror_r15",
+    "label": "benign",
+    "family": "robocopy_fullcov",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "full_coverage: весь payload случайными батчами 3-15 файлов, без искусственных пауз",
+    "workload": {
+      "scenario": "multi_batch_random",
+      "base_scenario": "robocopy_mirror",
+      "full_coverage": true,
+      "selection": {
+        "min_files": 3,
+        "max_files": 15,
+        "max_total_bytes": 1047527424,
+        "max_file_bytes": 16777216
+      }
+    }
+  },
+  {
+    "sample_id": "benign_fullcov_xcopy_tree_r01",
+    "name": "benign_fullcov_xcopy_tree_r01",
+    "label": "benign",
+    "family": "xcopy_fullcov",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "full_coverage: весь payload случайными батчами 3-15 файлов, без искусственных пауз",
+    "workload": {
+      "scenario": "multi_batch_random",
+      "base_scenario": "xcopy_tree",
+      "full_coverage": true,
+      "selection": {
+        "min_files": 3,
+        "max_files": 15,
+        "max_total_bytes": 1047527424,
+        "max_file_bytes": 16777216
+      }
+    }
+  },
+  {
+    "sample_id": "benign_fullcov_xcopy_tree_r02",
+    "name": "benign_fullcov_xcopy_tree_r02",
+    "label": "benign",
+    "family": "xcopy_fullcov",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "full_coverage: весь payload случайными батчами 3-15 файлов, без искусственных пауз",
+    "workload": {
+      "scenario": "multi_batch_random",
+      "base_scenario": "xcopy_tree",
+      "full_coverage": true,
+      "selection": {
+        "min_files": 3,
+        "max_files": 15,
+        "max_total_bytes": 1047527424,
+        "max_file_bytes": 16777216
+      }
+    }
+  },
+  {
+    "sample_id": "benign_fullcov_xcopy_tree_r03",
+    "name": "benign_fullcov_xcopy_tree_r03",
+    "label": "benign",
+    "family": "xcopy_fullcov",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "full_coverage: весь payload случайными батчами 3-15 файлов, без искусственных пауз",
+    "workload": {
+      "scenario": "multi_batch_random",
+      "base_scenario": "xcopy_tree",
+      "full_coverage": true,
+      "selection": {
+        "min_files": 3,
+        "max_files": 15,
+        "max_total_bytes": 1047527424,
+        "max_file_bytes": 16777216
+      }
+    }
+  },
+  {
+    "sample_id": "benign_fullcov_xcopy_tree_r04",
+    "name": "benign_fullcov_xcopy_tree_r04",
+    "label": "benign",
+    "family": "xcopy_fullcov",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "full_coverage: весь payload случайными батчами 3-15 файлов, без искусственных пауз",
+    "workload": {
+      "scenario": "multi_batch_random",
+      "base_scenario": "xcopy_tree",
+      "full_coverage": true,
+      "selection": {
+        "min_files": 3,
+        "max_files": 15,
+        "max_total_bytes": 1047527424,
+        "max_file_bytes": 16777216
+      }
+    }
+  },
+  {
+    "sample_id": "benign_fullcov_xcopy_tree_r05",
+    "name": "benign_fullcov_xcopy_tree_r05",
+    "label": "benign",
+    "family": "xcopy_fullcov",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "full_coverage: весь payload случайными батчами 3-15 файлов, без искусственных пауз",
+    "workload": {
+      "scenario": "multi_batch_random",
+      "base_scenario": "xcopy_tree",
+      "full_coverage": true,
+      "selection": {
+        "min_files": 3,
+        "max_files": 15,
+        "max_total_bytes": 1047527424,
+        "max_file_bytes": 16777216
+      }
+    }
+  },
+  {
+    "sample_id": "benign_fullcov_xcopy_tree_r06",
+    "name": "benign_fullcov_xcopy_tree_r06",
+    "label": "benign",
+    "family": "xcopy_fullcov",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "full_coverage: весь payload случайными батчами 3-15 файлов, без искусственных пауз",
+    "workload": {
+      "scenario": "multi_batch_random",
+      "base_scenario": "xcopy_tree",
+      "full_coverage": true,
+      "selection": {
+        "min_files": 3,
+        "max_files": 15,
+        "max_total_bytes": 1047527424,
+        "max_file_bytes": 16777216
+      }
+    }
+  },
+  {
+    "sample_id": "benign_fullcov_xcopy_tree_r07",
+    "name": "benign_fullcov_xcopy_tree_r07",
+    "label": "benign",
+    "family": "xcopy_fullcov",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "full_coverage: весь payload случайными батчами 3-15 файлов, без искусственных пауз",
+    "workload": {
+      "scenario": "multi_batch_random",
+      "base_scenario": "xcopy_tree",
+      "full_coverage": true,
+      "selection": {
+        "min_files": 3,
+        "max_files": 15,
+        "max_total_bytes": 1047527424,
+        "max_file_bytes": 16777216
+      }
+    }
+  },
+  {
+    "sample_id": "benign_fullcov_xcopy_tree_r08",
+    "name": "benign_fullcov_xcopy_tree_r08",
+    "label": "benign",
+    "family": "xcopy_fullcov",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "full_coverage: весь payload случайными батчами 3-15 файлов, без искусственных пауз",
+    "workload": {
+      "scenario": "multi_batch_random",
+      "base_scenario": "xcopy_tree",
+      "full_coverage": true,
+      "selection": {
+        "min_files": 3,
+        "max_files": 15,
+        "max_total_bytes": 1047527424,
+        "max_file_bytes": 16777216
+      }
+    }
+  },
+  {
+    "sample_id": "benign_fullcov_xcopy_tree_r09",
+    "name": "benign_fullcov_xcopy_tree_r09",
+    "label": "benign",
+    "family": "xcopy_fullcov",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "full_coverage: весь payload случайными батчами 3-15 файлов, без искусственных пауз",
+    "workload": {
+      "scenario": "multi_batch_random",
+      "base_scenario": "xcopy_tree",
+      "full_coverage": true,
+      "selection": {
+        "min_files": 3,
+        "max_files": 15,
+        "max_total_bytes": 1047527424,
+        "max_file_bytes": 16777216
+      }
+    }
+  },
+  {
+    "sample_id": "benign_fullcov_xcopy_tree_r10",
+    "name": "benign_fullcov_xcopy_tree_r10",
+    "label": "benign",
+    "family": "xcopy_fullcov",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "full_coverage: весь payload случайными батчами 3-15 файлов, без искусственных пауз",
+    "workload": {
+      "scenario": "multi_batch_random",
+      "base_scenario": "xcopy_tree",
+      "full_coverage": true,
+      "selection": {
+        "min_files": 3,
+        "max_files": 15,
+        "max_total_bytes": 1047527424,
+        "max_file_bytes": 16777216
+      }
+    }
+  },
+  {
+    "sample_id": "benign_fullcov_xcopy_tree_r11",
+    "name": "benign_fullcov_xcopy_tree_r11",
+    "label": "benign",
+    "family": "xcopy_fullcov",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "full_coverage: весь payload случайными батчами 3-15 файлов, без искусственных пауз",
+    "workload": {
+      "scenario": "multi_batch_random",
+      "base_scenario": "xcopy_tree",
+      "full_coverage": true,
+      "selection": {
+        "min_files": 3,
+        "max_files": 15,
+        "max_total_bytes": 1047527424,
+        "max_file_bytes": 16777216
+      }
+    }
+  },
+  {
+    "sample_id": "benign_fullcov_xcopy_tree_r12",
+    "name": "benign_fullcov_xcopy_tree_r12",
+    "label": "benign",
+    "family": "xcopy_fullcov",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "full_coverage: весь payload случайными батчами 3-15 файлов, без искусственных пауз",
+    "workload": {
+      "scenario": "multi_batch_random",
+      "base_scenario": "xcopy_tree",
+      "full_coverage": true,
+      "selection": {
+        "min_files": 3,
+        "max_files": 15,
+        "max_total_bytes": 1047527424,
+        "max_file_bytes": 16777216
+      }
+    }
+  },
+  {
+    "sample_id": "benign_fullcov_xcopy_tree_r13",
+    "name": "benign_fullcov_xcopy_tree_r13",
+    "label": "benign",
+    "family": "xcopy_fullcov",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "full_coverage: весь payload случайными батчами 3-15 файлов, без искусственных пауз",
+    "workload": {
+      "scenario": "multi_batch_random",
+      "base_scenario": "xcopy_tree",
+      "full_coverage": true,
+      "selection": {
+        "min_files": 3,
+        "max_files": 15,
+        "max_total_bytes": 1047527424,
+        "max_file_bytes": 16777216
+      }
+    }
+  },
+  {
+    "sample_id": "benign_fullcov_xcopy_tree_r14",
+    "name": "benign_fullcov_xcopy_tree_r14",
+    "label": "benign",
+    "family": "xcopy_fullcov",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "full_coverage: весь payload случайными батчами 3-15 файлов, без искусственных пауз",
+    "workload": {
+      "scenario": "multi_batch_random",
+      "base_scenario": "xcopy_tree",
+      "full_coverage": true,
+      "selection": {
+        "min_files": 3,
+        "max_files": 15,
+        "max_total_bytes": 1047527424,
+        "max_file_bytes": 16777216
+      }
+    }
+  },
+  {
+    "sample_id": "benign_fullcov_xcopy_tree_r15",
+    "name": "benign_fullcov_xcopy_tree_r15",
+    "label": "benign",
+    "family": "xcopy_fullcov",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "full_coverage: весь payload случайными батчами 3-15 файлов, без искусственных пауз",
+    "workload": {
+      "scenario": "multi_batch_random",
+      "base_scenario": "xcopy_tree",
+      "full_coverage": true,
+      "selection": {
+        "min_files": 3,
+        "max_files": 15,
+        "max_total_bytes": 1047527424,
+        "max_file_bytes": 16777216
+      }
+    }
+  },
+  {
+    "sample_id": "benign_fullcov_sdelete_secure_wipe_r01",
+    "name": "benign_fullcov_sdelete_secure_wipe_r01",
+    "label": "benign",
+    "family": "sdelete_fullcov",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "full_coverage: весь payload случайными батчами 3-15 файлов, без искусственных пауз",
+    "workload": {
+      "scenario": "multi_batch_random",
+      "base_scenario": "sdelete_secure_wipe",
+      "full_coverage": true,
+      "selection": {
+        "min_files": 3,
+        "max_files": 15,
+        "max_total_bytes": 1047527424,
+        "max_file_bytes": 16777216
+      }
+    }
+  },
+  {
+    "sample_id": "benign_fullcov_sdelete_secure_wipe_r02",
+    "name": "benign_fullcov_sdelete_secure_wipe_r02",
+    "label": "benign",
+    "family": "sdelete_fullcov",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "full_coverage: весь payload случайными батчами 3-15 файлов, без искусственных пауз",
+    "workload": {
+      "scenario": "multi_batch_random",
+      "base_scenario": "sdelete_secure_wipe",
+      "full_coverage": true,
+      "selection": {
+        "min_files": 3,
+        "max_files": 15,
+        "max_total_bytes": 1047527424,
+        "max_file_bytes": 16777216
+      }
+    }
+  },
+  {
+    "sample_id": "benign_fullcov_sdelete_secure_wipe_r03",
+    "name": "benign_fullcov_sdelete_secure_wipe_r03",
+    "label": "benign",
+    "family": "sdelete_fullcov",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "full_coverage: весь payload случайными батчами 3-15 файлов, без искусственных пауз",
+    "workload": {
+      "scenario": "multi_batch_random",
+      "base_scenario": "sdelete_secure_wipe",
+      "full_coverage": true,
+      "selection": {
+        "min_files": 3,
+        "max_files": 15,
+        "max_total_bytes": 1047527424,
+        "max_file_bytes": 16777216
+      }
+    }
+  },
+  {
+    "sample_id": "benign_fullcov_sdelete_secure_wipe_r04",
+    "name": "benign_fullcov_sdelete_secure_wipe_r04",
+    "label": "benign",
+    "family": "sdelete_fullcov",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "full_coverage: весь payload случайными батчами 3-15 файлов, без искусственных пауз",
+    "workload": {
+      "scenario": "multi_batch_random",
+      "base_scenario": "sdelete_secure_wipe",
+      "full_coverage": true,
+      "selection": {
+        "min_files": 3,
+        "max_files": 15,
+        "max_total_bytes": 1047527424,
+        "max_file_bytes": 16777216
+      }
+    }
+  },
+  {
+    "sample_id": "benign_fullcov_sdelete_secure_wipe_r05",
+    "name": "benign_fullcov_sdelete_secure_wipe_r05",
+    "label": "benign",
+    "family": "sdelete_fullcov",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "full_coverage: весь payload случайными батчами 3-15 файлов, без искусственных пауз",
+    "workload": {
+      "scenario": "multi_batch_random",
+      "base_scenario": "sdelete_secure_wipe",
+      "full_coverage": true,
+      "selection": {
+        "min_files": 3,
+        "max_files": 15,
+        "max_total_bytes": 1047527424,
+        "max_file_bytes": 16777216
+      }
+    }
+  },
+  {
+    "sample_id": "benign_fullcov_sdelete_secure_wipe_r06",
+    "name": "benign_fullcov_sdelete_secure_wipe_r06",
+    "label": "benign",
+    "family": "sdelete_fullcov",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "full_coverage: весь payload случайными батчами 3-15 файлов, без искусственных пауз",
+    "workload": {
+      "scenario": "multi_batch_random",
+      "base_scenario": "sdelete_secure_wipe",
+      "full_coverage": true,
+      "selection": {
+        "min_files": 3,
+        "max_files": 15,
+        "max_total_bytes": 1047527424,
+        "max_file_bytes": 16777216
+      }
+    }
+  },
+  {
+    "sample_id": "benign_fullcov_sdelete_secure_wipe_r07",
+    "name": "benign_fullcov_sdelete_secure_wipe_r07",
+    "label": "benign",
+    "family": "sdelete_fullcov",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "full_coverage: весь payload случайными батчами 3-15 файлов, без искусственных пауз",
+    "workload": {
+      "scenario": "multi_batch_random",
+      "base_scenario": "sdelete_secure_wipe",
+      "full_coverage": true,
+      "selection": {
+        "min_files": 3,
+        "max_files": 15,
+        "max_total_bytes": 1047527424,
+        "max_file_bytes": 16777216
+      }
+    }
+  },
+  {
+    "sample_id": "benign_fullcov_sdelete_secure_wipe_r08",
+    "name": "benign_fullcov_sdelete_secure_wipe_r08",
+    "label": "benign",
+    "family": "sdelete_fullcov",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "full_coverage: весь payload случайными батчами 3-15 файлов, без искусственных пауз",
+    "workload": {
+      "scenario": "multi_batch_random",
+      "base_scenario": "sdelete_secure_wipe",
+      "full_coverage": true,
+      "selection": {
+        "min_files": 3,
+        "max_files": 15,
+        "max_total_bytes": 1047527424,
+        "max_file_bytes": 16777216
+      }
+    }
+  },
+  {
+    "sample_id": "benign_fullcov_sdelete_secure_wipe_r09",
+    "name": "benign_fullcov_sdelete_secure_wipe_r09",
+    "label": "benign",
+    "family": "sdelete_fullcov",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "full_coverage: весь payload случайными батчами 3-15 файлов, без искусственных пауз",
+    "workload": {
+      "scenario": "multi_batch_random",
+      "base_scenario": "sdelete_secure_wipe",
+      "full_coverage": true,
+      "selection": {
+        "min_files": 3,
+        "max_files": 15,
+        "max_total_bytes": 1047527424,
+        "max_file_bytes": 16777216
+      }
+    }
+  },
+  {
+    "sample_id": "benign_fullcov_sdelete_secure_wipe_r10",
+    "name": "benign_fullcov_sdelete_secure_wipe_r10",
+    "label": "benign",
+    "family": "sdelete_fullcov",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "full_coverage: весь payload случайными батчами 3-15 файлов, без искусственных пауз",
+    "workload": {
+      "scenario": "multi_batch_random",
+      "base_scenario": "sdelete_secure_wipe",
+      "full_coverage": true,
+      "selection": {
+        "min_files": 3,
+        "max_files": 15,
+        "max_total_bytes": 1047527424,
+        "max_file_bytes": 16777216
+      }
+    }
+  },
+  {
+    "sample_id": "benign_fullcov_sdelete_secure_wipe_r11",
+    "name": "benign_fullcov_sdelete_secure_wipe_r11",
+    "label": "benign",
+    "family": "sdelete_fullcov",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "full_coverage: весь payload случайными батчами 3-15 файлов, без искусственных пауз",
+    "workload": {
+      "scenario": "multi_batch_random",
+      "base_scenario": "sdelete_secure_wipe",
+      "full_coverage": true,
+      "selection": {
+        "min_files": 3,
+        "max_files": 15,
+        "max_total_bytes": 1047527424,
+        "max_file_bytes": 16777216
+      }
+    }
+  },
+  {
+    "sample_id": "benign_fullcov_sdelete_secure_wipe_r12",
+    "name": "benign_fullcov_sdelete_secure_wipe_r12",
+    "label": "benign",
+    "family": "sdelete_fullcov",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "full_coverage: весь payload случайными батчами 3-15 файлов, без искусственных пауз",
+    "workload": {
+      "scenario": "multi_batch_random",
+      "base_scenario": "sdelete_secure_wipe",
+      "full_coverage": true,
+      "selection": {
+        "min_files": 3,
+        "max_files": 15,
+        "max_total_bytes": 1047527424,
+        "max_file_bytes": 16777216
+      }
+    }
+  },
+  {
+    "sample_id": "benign_fullcov_sdelete_secure_wipe_r13",
+    "name": "benign_fullcov_sdelete_secure_wipe_r13",
+    "label": "benign",
+    "family": "sdelete_fullcov",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "full_coverage: весь payload случайными батчами 3-15 файлов, без искусственных пауз",
+    "workload": {
+      "scenario": "multi_batch_random",
+      "base_scenario": "sdelete_secure_wipe",
+      "full_coverage": true,
+      "selection": {
+        "min_files": 3,
+        "max_files": 15,
+        "max_total_bytes": 1047527424,
+        "max_file_bytes": 16777216
+      }
+    }
+  },
+  {
+    "sample_id": "benign_fullcov_sdelete_secure_wipe_r14",
+    "name": "benign_fullcov_sdelete_secure_wipe_r14",
+    "label": "benign",
+    "family": "sdelete_fullcov",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "full_coverage: весь payload случайными батчами 3-15 файлов, без искусственных пауз",
+    "workload": {
+      "scenario": "multi_batch_random",
+      "base_scenario": "sdelete_secure_wipe",
+      "full_coverage": true,
+      "selection": {
+        "min_files": 3,
+        "max_files": 15,
+        "max_total_bytes": 1047527424,
+        "max_file_bytes": 16777216
+      }
+    }
+  },
+  {
+    "sample_id": "benign_fullcov_sdelete_secure_wipe_r15",
+    "name": "benign_fullcov_sdelete_secure_wipe_r15",
+    "label": "benign",
+    "family": "sdelete_fullcov",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "full_coverage: весь payload случайными батчами 3-15 файлов, без искусственных пауз",
+    "workload": {
+      "scenario": "multi_batch_random",
+      "base_scenario": "sdelete_secure_wipe",
+      "full_coverage": true,
+      "selection": {
+        "min_files": 3,
+        "max_files": 15,
+        "max_total_bytes": 1047527424,
+        "max_file_bytes": 16777216
+      }
+    }
+  },
+  {
+    "sample_id": "benign_fullcov_7zip_create_7z_encrypted_r01",
+    "name": "benign_fullcov_7zip_create_7z_encrypted_r01",
+    "label": "benign",
+    "family": "7zip_encrypted_fullcov",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "full_coverage: весь payload случайными батчами 3-15 файлов, без искусственных пауз",
+    "workload": {
+      "scenario": "multi_batch_random",
+      "base_scenario": "7zip_create_7z_encrypted",
+      "full_coverage": true,
+      "selection": {
+        "min_files": 3,
+        "max_files": 15,
+        "max_total_bytes": 1047527424,
+        "max_file_bytes": 16777216
+      }
+    }
+  },
+  {
+    "sample_id": "benign_fullcov_7zip_create_7z_encrypted_r02",
+    "name": "benign_fullcov_7zip_create_7z_encrypted_r02",
+    "label": "benign",
+    "family": "7zip_encrypted_fullcov",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "full_coverage: весь payload случайными батчами 3-15 файлов, без искусственных пауз",
+    "workload": {
+      "scenario": "multi_batch_random",
+      "base_scenario": "7zip_create_7z_encrypted",
+      "full_coverage": true,
+      "selection": {
+        "min_files": 3,
+        "max_files": 15,
+        "max_total_bytes": 1047527424,
+        "max_file_bytes": 16777216
+      }
+    }
+  },
+  {
+    "sample_id": "benign_fullcov_7zip_create_7z_encrypted_r03",
+    "name": "benign_fullcov_7zip_create_7z_encrypted_r03",
+    "label": "benign",
+    "family": "7zip_encrypted_fullcov",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "full_coverage: весь payload случайными батчами 3-15 файлов, без искусственных пауз",
+    "workload": {
+      "scenario": "multi_batch_random",
+      "base_scenario": "7zip_create_7z_encrypted",
+      "full_coverage": true,
+      "selection": {
+        "min_files": 3,
+        "max_files": 15,
+        "max_total_bytes": 1047527424,
+        "max_file_bytes": 16777216
+      }
+    }
+  },
+  {
+    "sample_id": "benign_fullcov_7zip_create_7z_encrypted_r04",
+    "name": "benign_fullcov_7zip_create_7z_encrypted_r04",
+    "label": "benign",
+    "family": "7zip_encrypted_fullcov",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "full_coverage: весь payload случайными батчами 3-15 файлов, без искусственных пауз",
+    "workload": {
+      "scenario": "multi_batch_random",
+      "base_scenario": "7zip_create_7z_encrypted",
+      "full_coverage": true,
+      "selection": {
+        "min_files": 3,
+        "max_files": 15,
+        "max_total_bytes": 1047527424,
+        "max_file_bytes": 16777216
+      }
+    }
+  },
+  {
+    "sample_id": "benign_fullcov_7zip_create_7z_encrypted_r05",
+    "name": "benign_fullcov_7zip_create_7z_encrypted_r05",
+    "label": "benign",
+    "family": "7zip_encrypted_fullcov",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "full_coverage: весь payload случайными батчами 3-15 файлов, без искусственных пауз",
+    "workload": {
+      "scenario": "multi_batch_random",
+      "base_scenario": "7zip_create_7z_encrypted",
+      "full_coverage": true,
+      "selection": {
+        "min_files": 3,
+        "max_files": 15,
+        "max_total_bytes": 1047527424,
+        "max_file_bytes": 16777216
+      }
+    }
+  },
+  {
+    "sample_id": "benign_fullcov_7zip_create_7z_encrypted_r06",
+    "name": "benign_fullcov_7zip_create_7z_encrypted_r06",
+    "label": "benign",
+    "family": "7zip_encrypted_fullcov",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "full_coverage: весь payload случайными батчами 3-15 файлов, без искусственных пауз",
+    "workload": {
+      "scenario": "multi_batch_random",
+      "base_scenario": "7zip_create_7z_encrypted",
+      "full_coverage": true,
+      "selection": {
+        "min_files": 3,
+        "max_files": 15,
+        "max_total_bytes": 1047527424,
+        "max_file_bytes": 16777216
+      }
+    }
+  },
+  {
+    "sample_id": "benign_fullcov_7zip_create_7z_encrypted_r07",
+    "name": "benign_fullcov_7zip_create_7z_encrypted_r07",
+    "label": "benign",
+    "family": "7zip_encrypted_fullcov",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "full_coverage: весь payload случайными батчами 3-15 файлов, без искусственных пауз",
+    "workload": {
+      "scenario": "multi_batch_random",
+      "base_scenario": "7zip_create_7z_encrypted",
+      "full_coverage": true,
+      "selection": {
+        "min_files": 3,
+        "max_files": 15,
+        "max_total_bytes": 1047527424,
+        "max_file_bytes": 16777216
+      }
+    }
+  },
+  {
+    "sample_id": "benign_fullcov_7zip_create_7z_encrypted_r08",
+    "name": "benign_fullcov_7zip_create_7z_encrypted_r08",
+    "label": "benign",
+    "family": "7zip_encrypted_fullcov",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "full_coverage: весь payload случайными батчами 3-15 файлов, без искусственных пауз",
+    "workload": {
+      "scenario": "multi_batch_random",
+      "base_scenario": "7zip_create_7z_encrypted",
+      "full_coverage": true,
+      "selection": {
+        "min_files": 3,
+        "max_files": 15,
+        "max_total_bytes": 1047527424,
+        "max_file_bytes": 16777216
+      }
+    }
+  },
+  {
+    "sample_id": "benign_fullcov_7zip_create_7z_encrypted_r09",
+    "name": "benign_fullcov_7zip_create_7z_encrypted_r09",
+    "label": "benign",
+    "family": "7zip_encrypted_fullcov",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "full_coverage: весь payload случайными батчами 3-15 файлов, без искусственных пауз",
+    "workload": {
+      "scenario": "multi_batch_random",
+      "base_scenario": "7zip_create_7z_encrypted",
+      "full_coverage": true,
+      "selection": {
+        "min_files": 3,
+        "max_files": 15,
+        "max_total_bytes": 1047527424,
+        "max_file_bytes": 16777216
+      }
+    }
+  },
+  {
+    "sample_id": "benign_fullcov_7zip_create_7z_encrypted_r10",
+    "name": "benign_fullcov_7zip_create_7z_encrypted_r10",
+    "label": "benign",
+    "family": "7zip_encrypted_fullcov",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "full_coverage: весь payload случайными батчами 3-15 файлов, без искусственных пауз",
+    "workload": {
+      "scenario": "multi_batch_random",
+      "base_scenario": "7zip_create_7z_encrypted",
+      "full_coverage": true,
+      "selection": {
+        "min_files": 3,
+        "max_files": 15,
+        "max_total_bytes": 1047527424,
+        "max_file_bytes": 16777216
+      }
+    }
+  },
+  {
+    "sample_id": "benign_fullcov_7zip_create_7z_encrypted_r11",
+    "name": "benign_fullcov_7zip_create_7z_encrypted_r11",
+    "label": "benign",
+    "family": "7zip_encrypted_fullcov",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "full_coverage: весь payload случайными батчами 3-15 файлов, без искусственных пауз",
+    "workload": {
+      "scenario": "multi_batch_random",
+      "base_scenario": "7zip_create_7z_encrypted",
+      "full_coverage": true,
+      "selection": {
+        "min_files": 3,
+        "max_files": 15,
+        "max_total_bytes": 1047527424,
+        "max_file_bytes": 16777216
+      }
+    }
+  },
+  {
+    "sample_id": "benign_fullcov_7zip_create_7z_encrypted_r12",
+    "name": "benign_fullcov_7zip_create_7z_encrypted_r12",
+    "label": "benign",
+    "family": "7zip_encrypted_fullcov",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "full_coverage: весь payload случайными батчами 3-15 файлов, без искусственных пауз",
+    "workload": {
+      "scenario": "multi_batch_random",
+      "base_scenario": "7zip_create_7z_encrypted",
+      "full_coverage": true,
+      "selection": {
+        "min_files": 3,
+        "max_files": 15,
+        "max_total_bytes": 1047527424,
+        "max_file_bytes": 16777216
+      }
+    }
+  },
+  {
+    "sample_id": "benign_fullcov_7zip_create_7z_encrypted_r13",
+    "name": "benign_fullcov_7zip_create_7z_encrypted_r13",
+    "label": "benign",
+    "family": "7zip_encrypted_fullcov",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "full_coverage: весь payload случайными батчами 3-15 файлов, без искусственных пауз",
+    "workload": {
+      "scenario": "multi_batch_random",
+      "base_scenario": "7zip_create_7z_encrypted",
+      "full_coverage": true,
+      "selection": {
+        "min_files": 3,
+        "max_files": 15,
+        "max_total_bytes": 1047527424,
+        "max_file_bytes": 16777216
+      }
+    }
+  },
+  {
+    "sample_id": "benign_fullcov_7zip_create_7z_encrypted_r14",
+    "name": "benign_fullcov_7zip_create_7z_encrypted_r14",
+    "label": "benign",
+    "family": "7zip_encrypted_fullcov",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "full_coverage: весь payload случайными батчами 3-15 файлов, без искусственных пауз",
+    "workload": {
+      "scenario": "multi_batch_random",
+      "base_scenario": "7zip_create_7z_encrypted",
+      "full_coverage": true,
+      "selection": {
+        "min_files": 3,
+        "max_files": 15,
+        "max_total_bytes": 1047527424,
+        "max_file_bytes": 16777216
+      }
+    }
+  },
+  {
+    "sample_id": "benign_fullcov_7zip_create_7z_encrypted_r15",
+    "name": "benign_fullcov_7zip_create_7z_encrypted_r15",
+    "label": "benign",
+    "family": "7zip_encrypted_fullcov",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "_estimate_note": "full_coverage: весь payload случайными батчами 3-15 файлов, без искусственных пауз",
+    "workload": {
+      "scenario": "multi_batch_random",
+      "base_scenario": "7zip_create_7z_encrypted",
+      "full_coverage": true,
+      "selection": {
+        "min_files": 3,
+        "max_files": 15,
+        "max_total_bytes": 1047527424,
+        "max_file_bytes": 16777216
+      }
+    }
+  }
+]

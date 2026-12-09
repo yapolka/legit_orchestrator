@@ -1,0 +1,83 @@
+[
+  {
+    "sample_id": "benign_multi_batch_tar_001",
+    "name": "benign_multi_batch_tar_001",
+    "label": "benign",
+    "family": "tar_builtin_windowed",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "workload": {
+      "scenario": "multi_batch_random",
+      "base_scenario": "tar_create",
+      "batches": [
+        3,
+        6
+      ],
+      "batch_gap_sec": [
+        3,
+        15
+      ],
+      "selection": {
+        "min_files": 15,
+        "max_files": 35,
+        "max_total_bytes": 33554432,
+        "max_file_bytes": 8388608
+      }
+    }
+  },
+  {
+    "sample_id": "benign_multi_batch_robocopy_001",
+    "name": "benign_multi_batch_robocopy_001",
+    "label": "benign",
+    "family": "robocopy_windowed",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "workload": {
+      "scenario": "multi_batch_random",
+      "base_scenario": "robocopy_mirror",
+      "batches": [
+        3,
+        5
+      ],
+      "batch_gap_sec": [
+        5,
+        20
+      ],
+      "selection": {
+        "min_files": 15,
+        "max_files": 35,
+        "max_total_bytes": 33554432,
+        "max_file_bytes": 8388608
+      }
+    }
+  },
+  {
+    "sample_id": "benign_multi_batch_7zip_encrypted_001",
+    "name": "benign_multi_batch_7zip_encrypted_001",
+    "label": "benign",
+    "family": "7zip_archiver_encrypted_windowed",
+    "duration_sec": 300,
+    "post_kill_wait_sec": 30,
+    "detonation_cwd": "C:\\Users\\admin_ansible\\Documents\\snapshot_payload_100x30",
+    "workload": {
+      "scenario": "multi_batch_random",
+      "base_scenario": "7zip_create_7z_encrypted",
+      "batches": [
+        3,
+        5
+      ],
+      "batch_gap_sec": [
+        5,
+        20
+      ],
+      "selection": {
+        "min_files": 15,
+        "max_files": 35,
+        "max_total_bytes": 33554432,
+        "max_file_bytes": 8388608
+      }
+    }
+  }
+]
