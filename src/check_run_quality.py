@@ -22,6 +22,13 @@ import json
 import sys
 from pathlib import Path
 
+if __package__:
+    from .extract_features_5_ import find_run_dirs
+    from .xml_to_txt import validate_events_txt
+else:
+    from extract_features_5_ import find_run_dirs
+    from xml_to_txt import validate_events_txt
+
 # Ниже — сигнатуры проблем, которые мы сегодня реально ловили в guest_runner.log.
 # Если видим их в логе — это WARN даже при формально успешном прогоне: значит,
 # что-то по дороге деградировало (например, ETL не скопировался, но READY_FOR_PULL
@@ -40,15 +47,18 @@ MIN_MARKERS_LINES = 1       # markers.jsonl должен содержать хо
 
 def load_json_safe(path: Path) -> dict | None:
     try:
-        return json.loads(path.read_text(encoding="utf-8", errors="replace"))
+        payload = json.loads(path.read_text(encoding="utf-8"))
+        return payload if isinstance(payload, dict) else None
     except Exception:
         return None
 
 
-def check_one_sample(sample_dir: Path, verbose: bool) -> dict:
-    sample_id = sample_dir.name
+def check_one_sample(sample_dir: Path, verbose: bool, *,
+                     sample_id: str | None = None, run_id: str = "") -> dict:
+    sample_id = sample_id or sample_dir.name
     report = {
         "sample_id": sample_id,
+        "run_id": run_id,
         "verdict": "OK",
         "reasons": [],
         "warnings": [],
@@ -83,6 +93,14 @@ def check_one_sample(sample_dir: Path, verbose: bool) -> dict:
         if sample_pid in (None, 0, "0"):
             fail(f"sample_pid=0/None в metadata.json (exit_reason={exit_reason!r}) "
                  f"— CreateProcess, похоже, не сработал")
+        if meta.get("is_benign") is True:
+            if exit_reason == "timeout":
+                fail("Легитимная нагрузка превысила лимит ожидания процесса")
+            accepted = meta.get("accepted_exit_codes")
+            if isinstance(accepted, list) and meta.get("exit_code") not in accepted:
+                fail(f"Код возврата {meta.get('exit_code')!r} вне допустимых {accepted!r}")
+            if not (sample_dir / "workload_manifest.json").is_file():
+                warn("Отсутствует workload_manifest.json для легитимной нагрузки")
         if verbose:
             report["files"]["metadata.exit_reason"] = exit_reason
 
@@ -91,6 +109,13 @@ def check_one_sample(sample_dir: Path, verbose: bool) -> dict:
         status = smoke.get("status")
         if status and status != "OK":
             warn(f"smoke_test.json status={status!r} (не OK)")
+        if smoke.get("passed") is False:
+            checks = smoke.get("checks")
+            if not isinstance(checks, dict) or any(
+                checks[name] is False
+                for name in checks if name != "xml_full_exists"
+            ) or checks.get("events_kept") == 0:
+                warn("Часть проверок smoke_test.json не прошла")
 
     # --- 3. guest_runner.log — грепаем на известные сигнатуры проблем ---
     log_path = sample_dir / "guest_runner.log"
@@ -129,16 +154,27 @@ def check_one_sample(sample_dir: Path, verbose: bool) -> dict:
                 warn("в markers.jsonl нет стоп-маркера (не обязательно критично — "
                      "фильтрация умеет считать forced-stop)")
 
-    # --- 5. <sample_id>_trace.xml — есть ли вообще какие-то события ---
-    xml_candidates = list(trace_dir.glob("*_trace.xml")) if trace_dir.exists() else []
-    if not xml_candidates:
-        fail("*_trace.xml отсутствует — данных трассировки нет вообще")
-    else:
-        xml_path = xml_candidates[0]
-        size = xml_path.stat().st_size
-        report["files"]["trace_xml_bytes"] = size
-        if size < MIN_TRACE_XML_BYTES:
-            fail(f"*_trace.xml подозрительно мал ({size} байт) — событий почти нет")
+    # После конвертации может остаться только TXT.
+    txt_candidates = sorted(trace_dir.glob("*_events.txt"))
+    valid_txt = False
+    for txt_path in txt_candidates:
+        try:
+            validate_events_txt(txt_path)
+        except (OSError, ValueError) as exc:
+            warn(f"{txt_path.name}: {exc}")
+        else:
+            report["files"].setdefault("trace_txt_bytes", {})[txt_path.name] = txt_path.stat().st_size
+            valid_txt = True
+
+    if not valid_txt:
+        xml_candidates = sorted(trace_dir.glob("*_trace.xml"))
+        if not xml_candidates:
+            fail("Нет пригодного *_events.txt или исходного *_trace.xml")
+        else:
+            size = max(path.stat().st_size for path in xml_candidates)
+            report["files"]["trace_xml_bytes"] = size
+            if size < MIN_TRACE_XML_BYTES:
+                fail(f"*_trace.xml подозрительно мал ({size} байт) — событий почти нет")
 
     return report
 
@@ -161,7 +197,12 @@ def main():
         print(f"В {root} не найдено ни одной папки с сэмплами.", file=sys.stderr)
         sys.exit(1)
 
-    reports = [check_one_sample(d, args.verbose) for d in sample_dirs]
+    reports = []
+    for sample_dir in sample_dirs:
+        runs = find_run_dirs(sample_dir) or [(sample_dir, "")]
+        for run_dir, run_id in runs:
+            reports.append(check_one_sample(run_dir, args.verbose,
+                                            sample_id=sample_dir.name, run_id=run_id))
 
     ok = [r for r in reports if r["verdict"] == "OK"]
     warn = [r for r in reports if r["verdict"] == "WARN"]
@@ -173,7 +214,8 @@ def main():
 
     for r in reports:
         mark = {"OK": "✓", "WARN": "~", "FAIL": "✗"}[r["verdict"]]
-        print(f"[{mark}] {r['verdict']:5s} {r['sample_id']}")
+        run_suffix = f" / {r['run_id']}" if r["run_id"] else ""
+        print(f"[{mark}] {r['verdict']:5s} {r['sample_id']}{run_suffix}")
         for reason in r["reasons"]:
             print(f"        FAIL: {reason}")
         for w in r["warnings"]:

@@ -226,9 +226,12 @@ def main():
 
     rows = []
     for sample_dir in sorted(p for p in root.iterdir() if p.is_dir()):
-        row = analyze_sample(sample_dir, feat, checkpoints)
-        if row:
-            rows.append(row)
+        for run_dir, run_id in feat.find_run_dirs(sample_dir):
+            row = analyze_sample(run_dir, feat, checkpoints)
+            if row:
+                row["sample_id"] = sample_dir.name
+                row["run_id"] = run_id
+                rows.append(row)
 
     if not rows:
         print("Ни по одному сэмплу не удалось построить кривую "

@@ -811,8 +811,14 @@ def _parse_marker_bounds(markers_path: Path) -> tuple[str | None, str | None, in
 
                 if event == "teststart" and ts:
                     start_iso = ts
-                elif event == "teststop" and ts:
-                    stop_iso = ts
+                elif event == "teststop":
+                    if ts:
+                        stop_iso = ts
+                    if pid is None and obj.get("main_pid"):
+                        try:
+                            pid = int(obj["main_pid"])
+                        except (ValueError, TypeError):
+                            pass
                 elif event == "testpidannounce":
                     p = obj.get("main_pid") or obj.get("pid")
                     if p:
@@ -830,24 +836,19 @@ def filter_xml_by_markers(
     xml_out: Path,
     markers_path: Path,
 ) -> dict:
-    """
-    Быстрый потоковый фильтр XML по времени (start<=SystemTime<=stop).
-    Стрим-парсинг, чтобы не жрать память на 100 МБ.
+    """Обрезает трассу по UTC из SNS-пейлоада и проверяет наличие PID.
 
-    ВАЖНО про время:
-      - markers.jsonl → utc_time = "2026-07-07T12:16:36.878Z" (UTC)
-      - XML SystemTime = "2026-07-07T14:49:24.844876300+02:59" (локальное с TZ)
-    Обе строки парсим в timezone-aware datetime и сравниваем.
+    Для событий без пейлоада использует SystemTime с поправкой по событиям,
+    у которых доступны обе временные отметки.
     """
     import re
     from datetime import datetime, timezone, timedelta
 
     start_iso, stop_iso, target_pid = _parse_marker_bounds(markers_path)
-    log.info("Filter bounds: start=%s stop=%s pid=%s",
-             start_iso, stop_iso, target_pid)
+    log.info("Filter bounds: start=%s stop=%s pid=%s", start_iso, stop_iso, target_pid)
 
     def _parse_iso_to_utc(s: str) -> "datetime | None":
-        """Парсит любой ISO-8601 строку → UTC-aware datetime."""
+        """Парсит любую ISO-8601 строку → UTC-aware datetime."""
         if not s:
             return None
         s = s.strip()
@@ -867,23 +868,17 @@ def filter_xml_by_markers(
     start_dt = _parse_iso_to_utc(start_iso)
     stop_dt  = _parse_iso_to_utc(stop_iso)
 
-    # ФИКС: ransomware часто умирает за миллисекунды, а его "хвост"
-    # (дочерние процессы, файловые операции) продолжает работать.
-    # Берём фиксированное окно от TestStart независимо от TestStop.
+    # Сохраняем прежнее окно фильтрации со служебным запасом после старта.
     WINDOW_AFTER_START_SEC = 60  # можно вынести в config при желании
     if start_dt:
         forced_stop = start_dt + timedelta(seconds=WINDOW_AFTER_START_SEC)
         # используем максимум из TestStop и (TestStart + N сек) — чтобы
-        # не срезать окно если ransomware отработал дольше N сек
+        # сохранить более длинные наблюдения.
         if stop_dt is None or forced_stop > stop_dt:
             log.info("Расширяю окно: TestStop=%s → forced=%s (start+%ds)",
                      stop_dt, forced_stop, WINDOW_AFTER_START_SEC)
             stop_dt = forced_stop
 
-    # Финальный вариант: узкий padding 5s.
-    # SystemTime в XML тайминг '+02:59' парсится Python-ом корректно
-    # (проверено: 18:50:01+02:59 = 15:51:01 UTC), TZ mismatch нет.
-    # Окно [TestStart-5s, TestStop+60s+5s] уже расширено выше (WINDOW_AFTER_START_SEC).
     pad = timedelta(seconds=5)
     if start_dt: start_dt = start_dt - pad
     if stop_dt:  stop_dt  = stop_dt  + pad
@@ -892,10 +887,90 @@ def filter_xml_by_markers(
     RE_EVENT_START = re.compile(r"<Event\b", re.IGNORECASE)
     RE_EVENT_END   = re.compile(r"</Event>", re.IGNORECASE)
     RE_SYSTIME     = re.compile(r'SystemTime="([^"]+)"')
+    RE_BINDATA     = re.compile(r'<BinaryEventData>([0-9a-fA-F]+)</BinaryEventData>')
+    RE_JSON_TS     = re.compile(r'"ts"\s*:\s*([\d.]+)')
+    RE_JSON_PID    = re.compile(r'"pid"\s*:\s*(\d+)')
+
+    def _decode_payload(event_str: str) -> "str | None":
+        """Декодирует BinaryEventData (hex ASCII) одного <Event> блока."""
+        m = RE_BINDATA.search(event_str)
+        if not m:
+            return None
+        try:
+            return bytes.fromhex(m.group(1)).decode("utf-8", errors="replace")
+        except Exception:
+            return None
+
+    def _calibrate_systime_correction(path: Path, max_samples: int = 500) -> timedelta:
+        """
+        Оценивает систематическое расхождение между XML SystemTime (как его
+        парсит Python с учётом заявленного офсета) и авторитетным "ts" из
+        JSON-пейлоада. Смотрит первые max_samples событий, у которых есть
+        оба источника, берёт медиану разницы. correction = SystemTime_utc -
+        ts_utc; при фильтрации фоллбэк-время = SystemTime_utc - correction.
+        Если пар не нашлось (напр. совсем нет декодируемых payload'ов в
+        начале файла) — возвращает timedelta(0), т.е. доверяем SystemTime
+        как есть.
+        """
+        deltas: list[float] = []
+        buf2: list[str] = []
+        in_evt = False
+        try:
+            with open(path, "r", encoding="utf-8", errors="replace") as f:
+                for line in f:
+                    if RE_EVENT_START.search(line):
+                        buf2 = [line]
+                        in_evt = True
+                        continue
+                    if in_evt:
+                        buf2.append(line)
+                        if RE_EVENT_END.search(line):
+                            ev = "".join(buf2)
+                            in_evt = False
+                            buf2 = []
+                            m_sys = RE_SYSTIME.search(ev)
+                            payload = _decode_payload(ev)
+                            if m_sys and payload:
+                                m_ts = RE_JSON_TS.search(payload)
+                                if m_ts:
+                                    sys_dt = _parse_iso_to_utc(m_sys.group(1))
+                                    try:
+                                        ts_dt = datetime.fromtimestamp(
+                                            float(m_ts.group(1)), tz=timezone.utc)
+                                    except Exception:
+                                        ts_dt = None
+                                    if sys_dt is not None and ts_dt is not None:
+                                        deltas.append((sys_dt - ts_dt).total_seconds())
+                            if len(deltas) >= max_samples:
+                                break
+        except Exception as e:
+            log.warning("Калибровка SystemTime-поправки упала: %s", e)
+            return timedelta(0)
+
+        if not deltas:
+            return timedelta(0)
+        deltas.sort()
+        median = deltas[len(deltas) // 2]
+        if abs(median) > 0.5:
+            log.warning(
+                "Обнаружен систематический сдвиг SystemTime относительно "
+                "авторитетного ts из payload: %.3fs (по %d образцам). "
+                "Использую как поправку для событий без декодируемого "
+                "payload (SnCDD/SnSDD события используют ts напрямую и "
+                "поправка на них не влияет).",
+                median, len(deltas),
+            )
+        return timedelta(seconds=median)
+
+    systime_correction = _calibrate_systime_correction(xml_full)
 
     events_total = 0
     events_kept  = 0
     events_no_time = 0
+    events_ts_from_payload = 0
+    events_ts_from_systime = 0
+    found_pids: set[int] = set()
+    want_pids = {target_pid} if target_pid else set()
 
     with open(xml_full, "r", encoding="utf-8", errors="replace") as fin, \
          open(xml_out, "w", encoding="utf-8") as fout:
@@ -918,41 +993,87 @@ def filter_xml_by_markers(
                     event_str = "".join(buf)
                     keep = True
 
-                    if start_dt or stop_dt:
+                    payload = _decode_payload(event_str)
+                    evt_dt: "datetime | None" = None
+                    evt_pid: "int | None" = None
+
+                    if payload:
+                        m_ts = RE_JSON_TS.search(payload)
+                        if m_ts:
+                            try:
+                                evt_dt = datetime.fromtimestamp(
+                                    float(m_ts.group(1)), tz=timezone.utc)
+                                events_ts_from_payload += 1
+                            except Exception:
+                                evt_dt = None
+                        m_pid = RE_JSON_PID.search(payload)
+                        if m_pid:
+                            try:
+                                evt_pid = int(m_pid.group(1))
+                            except Exception:
+                                evt_pid = None
+
+                    if evt_dt is None:
+                        # Фоллбэк: событие без декодируемого JSON-пейлоада
+                        # (другой ETW-провайдер, битый payload и т.п.) —
+                        # используем SystemTime + калиброванную поправку.
                         m = RE_SYSTIME.search(event_str)
                         if m:
-                            evt_dt = _parse_iso_to_utc(m.group(1))
-                            if evt_dt is None:
-                                events_no_time += 1
-                            else:
-                                if start_dt and evt_dt < start_dt:
-                                    keep = False
-                                if keep and stop_dt and evt_dt > stop_dt:
-                                    keep = False
-                        else:
+                            raw_dt = _parse_iso_to_utc(m.group(1))
+                            if raw_dt is not None:
+                                evt_dt = raw_dt - systime_correction
+                                events_ts_from_systime += 1
+
+                    if start_dt or stop_dt:
+                        if evt_dt is None:
                             events_no_time += 1
+                        else:
+                            if start_dt and evt_dt < start_dt:
+                                keep = False
+                            if keep and stop_dt and evt_dt > stop_dt:
+                                keep = False
 
                     if keep:
                         fout.write(event_str)
                         events_kept += 1
+                        if evt_pid is not None and evt_pid in want_pids:
+                            found_pids.add(evt_pid)
 
                     in_event = False
                     buf = []
 
         fout.write("</Events>\n")
 
+    contamination_warning = None
+    if target_pid and target_pid not in found_pids:
+        contamination_warning = (
+            f"ни один из объявленных pid ([{target_pid}]) не найден среди "
+            f"{events_kept} оставленных событий. Сверьте временные маркеры и трассу."
+        )
+        log.warning("%s", contamination_warning)
+
     stats = {
-        "events_total":   events_total,
-        "events_kept":    events_kept,
-        "events_no_time": events_no_time,
-        "target_pid":     target_pid,
-        "start_iso":      start_iso,
-        "stop_iso":       stop_iso,
-        "start_utc":      start_dt.isoformat() if start_dt else None,
-        "stop_utc":       stop_dt.isoformat() if stop_dt else None,
+        "events_total":           events_total,
+        "events_kept":            events_kept,
+        "events_no_time":         events_no_time,
+        "events_ts_from_payload": events_ts_from_payload,
+        "events_ts_from_systime": events_ts_from_systime,
+        "systime_correction_sec": systime_correction.total_seconds(),
+        "target_pid":             target_pid,
+        "found_pids":             sorted(found_pids),
+        "start_iso":              start_iso,
+        "stop_iso":               stop_iso,
+        "start_utc":              start_dt.isoformat() if start_dt else None,
+        "stop_utc":               stop_dt.isoformat() if stop_dt else None,
+        "contamination_warning":  contamination_warning,
     }
-    log.info("Filter: kept %d/%d events (no_time=%d)",
-             events_kept, events_total, events_no_time)
+    log.info(
+        "Filter: kept %d/%d events (no_time=%d, ts_from_payload=%d, "
+        "ts_from_systime=%d, systime_correction=%.3fs)",
+        events_kept, events_total, events_no_time,
+        events_ts_from_payload, events_ts_from_systime,
+        systime_correction.total_seconds(),
+    )
     return stats
 
 
@@ -961,6 +1082,7 @@ def collect_and_convert_trace(
     sample_id: str,
     markers_path: Path,
     tracerpt_timeout: int = 600,
+    buffer_mb: int | None = None,
 ) -> dict:
     """
     Полный конвейер: logman → copy ETL → tracerpt XML → filter XML.
@@ -1008,8 +1130,62 @@ def collect_and_convert_trace(
         return result
     result["etl_source"] = str(src)
 
-    # 2. Копируем ETL локально (SNS может продолжать в него писать —
-    #    делаем моментальный снимок).
+    # 1.5. СТОП сессии ПОСЛЕ резолва пути (важно: именно после -- см. большой
+    #      комментарий в run_sample()). Раньше .etl копировался, пока SNS
+    #      могла продолжать в него писать (сессия -- кольцевой буфер,
+    #      "-max 512 -f bincirc"), что на длинных/высокообъёмных прогонах
+    #      могло дать несогласованный/укороченный снимок при разборе
+    #      tracerpt. Явный stop перед копированием фиксирует файл. ОБЯЗАТЕЛЬНО
+    #      перезапускаем сессию сразу после копирования (см. ниже) -- иначе
+    #      следующий reset_sntrace_session() (использует "logman export -ets",
+    #      которому нужна ЖИВАЯ сессия) не сможет её пересоздать, и ETW
+    #      перестанет писать вообще для всех последующих прогонов.
+    _session_was_stopped = False
+    try:
+        _rs = subprocess.run(
+            [LOGMAN_EXE, "stop", SNS_SESSION, "-ets"],
+            capture_output=True, text=True, timeout=30,
+        )
+        if _rs.returncode == 0:
+            _session_was_stopped = True
+            log.info("SnTrace остановлена перед копированием ETL: OK")
+        else:
+            log.warning("SnTrace stop перед копированием exit=%d: %s",
+                        _rs.returncode, (_rs.stderr or "").strip()[:200])
+    except Exception as _e:
+        log.warning("SnTrace stop перед копированием error: %s", _e)
+
+    try:
+        return _collect_and_convert_trace_body(
+            src, work_dir, sample_id, markers_path, tracerpt_timeout, result, buffer_mb,
+        )
+    finally:
+        if _session_was_stopped:
+            try:
+                _ru = subprocess.run(
+                    [LOGMAN_EXE, "start", SNS_SESSION, "-ets"],
+                    capture_output=True, text=True, timeout=30,
+                )
+                if _ru.returncode == 0:
+                    log.info("SnTrace перезапущена после копирования ETL: OK")
+                else:
+                    log.error("Не удалось возобновить SnTrace (exit=%d): %s",
+                              _ru.returncode, (_ru.stderr or "").strip()[:200])
+            except Exception as _e:
+                log.error("Не удалось возобновить SnTrace: %s", _e)
+
+
+def _collect_and_convert_trace_body(
+    src: Path,
+    work_dir: Path,
+    sample_id: str,
+    markers_path: Path,
+    tracerpt_timeout: int,
+    result: dict,
+    buffer_mb: int | None,
+) -> dict:
+    # 2. Копируем ETL локально (сессия уже остановлена вызывающим кодом —
+    #    делаем консистентный снимок закрытого файла).
     #    ВАЖНО: shutil.copy2 ничем не ограничен по времени. Если файл в этот
     #    момент активно дозаписывается SNS или сканируется антивирусом,
     #    копирование может зависнуть насмерть и утащит за собой весь прогон
@@ -1043,7 +1219,16 @@ def collect_and_convert_trace(
         return result
 
     result["etl_copied"] = True
-    log.info("ETL скопирован: %d bytes", etl_local.stat().st_size)
+    _etl_size = etl_local.stat().st_size
+    result["etl_size_bytes"] = _etl_size
+    log.info("ETL скопирован: %d bytes", _etl_size)
+
+    if buffer_mb:
+        capacity_ratio = _etl_size / (buffer_mb * 1024 * 1024)
+        result["etl_near_buffer_cap"] = capacity_ratio >= 0.9
+        if result["etl_near_buffer_cap"]:
+            log.warning("Размер ETL достиг %.0f%% лимита буфера (%d МБ).",
+                        capacity_ratio * 100, buffer_mb)
 
     # 3. Полный XML через tracerpt
     xml_full = work_dir / f"{sample_id}_full.xml"
@@ -1103,8 +1288,13 @@ def write_smoke_test(work_dir: Path, config: dict, run_info: dict,
     exit_reason = run_info.get("exit_reason", "unknown")
     tr = run_info.get("trace_result", {}) or {}
     sample_id = config.get("sample_id", "")
+    filter_stats = tr.get("filter_stats") or {}
+    sample_ran = exit_reason in ("completed", "timeout")
+    if isinstance(config.get("workload"), dict):
+        sample_ran = (exit_reason == "completed"
+                      and run_info.get("exit_code") in run_info.get("accepted_exit_codes", [0]))
     checks = {
-        "sample_ran":          exit_reason in ("completed", "timeout"),
+        "sample_ran":          sample_ran,
         "sample_pid_obtained": run_info.get("sample_pid") is not None,
         "markers_jsonl_exists":(work_dir / "markers.jsonl").exists(),
         "marker_sns_ok":       markers_ok,
@@ -1112,11 +1302,12 @@ def write_smoke_test(work_dir: Path, config: dict, run_info: dict,
         "xml_trace_ok":        tr.get("xml_trace_ok", False),
         "xml_full_exists":     (work_dir / f"{sample_id}_full.xml").exists(),
         "xml_trace_exists":    (work_dir / f"{sample_id}_trace.xml").exists(),
-        "events_kept":         (tr.get("filter_stats") or {}).get("events_kept", 0),
+        "events_kept":         filter_stats.get("events_kept", 0),
+        "trace_not_contaminated": not filter_stats.get("contamination_warning"),
         "exit_reason":         exit_reason,
     }
     all_passed = all(v for k, v in checks.items()
-                     if k not in ("exit_reason", "events_kept"))
+                     if k not in ("exit_reason", "events_kept", "xml_full_exists"))
     # events_kept > 0 добавим отдельно
     if checks["events_kept"] == 0:
         all_passed = False
@@ -1254,7 +1445,7 @@ def main():
             pid       = run_info.get("sample_pid") or 0,
             status    = "completed" if ran else "failed",
             reason    = run_info["exit_reason"],
-            exit_code = run_info.get("exit_code") or -1,
+            exit_code = run_info.get("exit_code") if run_info.get("exit_code") is not None else -1,
         )
 
         # 6.5. Даём SNS дописать хвост в буферы + форсируем flush.
@@ -1284,6 +1475,7 @@ def main():
         trace_result = collect_and_convert_trace(
             work_dir, sample_id, Path(markers_path),
             tracerpt_timeout=config.get("tracerpt_timeout", 600),
+            buffer_mb=run_info.get("sntrace_reset", {}).get("buffer_capped_mb"),
         )
         etl_copied = trace_result.get("xml_full_ok", False)
         run_info["trace_result"] = trace_result

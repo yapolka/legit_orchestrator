@@ -69,6 +69,17 @@ from concurrent.futures import ProcessPoolExecutor
 from datetime import datetime, timezone
 from pathlib import Path
 
+if __package__:
+    from .trace_validation import (
+        TraceValidation, check_feature_values, print_validation_summary,
+        read_run_markers, read_run_metadata, report_trace,
+    )
+else:
+    from trace_validation import (
+        TraceValidation, check_feature_values, print_validation_summary,
+        read_run_markers, read_run_metadata, report_trace,
+    )
+
 EPS = 1e-9
 NO_FILE_KEY = "\0no_file_path"      # записи без file_path всё равно считаем как запись
 
@@ -93,7 +104,8 @@ NEW_COLUMNS = [
     "raw_write_events", "raw_file_events", "window_partial", "window_beyond_runtime",
     "renames_cumulative", "deletes_cumulative", "qa_flags",
 ]
-COLUMNS = BASE_COLUMNS + NEW_COLUMNS
+DIAGNOSTIC_COLUMNS = list(TraceValidation().as_columns())
+COLUMNS = BASE_COLUMNS + NEW_COLUMNS + DIAGNOSTIC_COLUMNS
 
 # Флаги, при которых окно считается НЕВАЛИДНЫМ (--drop-invalid их отбрасывает).
 HARD_INVALID_FLAGS = {"beyond_runtime", "write_mismatch", "bytes_mismatch"}
@@ -104,13 +116,16 @@ SUMMARY_COLUMNS = [
     "n_partial_windows", "n_beyond_runtime_windows", "n_flagged_windows",
     "raw_write_events", "write_bursts", "write_bytes_total", "events_in_tree",
     "events_after_cutoff", "tree_size", "tree_excluded_legit", "status",
-]
+] + DIAGNOSTIC_COLUMNS
 
 
 # --------------------------------------------------------------------------
 # Загрузка модуля с базовыми функциями
 # --------------------------------------------------------------------------
 def load_features_module(path: Path):
+    if __package__ and path.resolve() == Path(__file__).with_name("extract_features_5_.py").resolve():
+        from . import extract_features_5_
+        return extract_features_5_
     spec = importlib.util.spec_from_file_location("extract_features_5_", path)
     if spec is None or spec.loader is None:
         raise ImportError(f"Не удалось загрузить модуль из {path}")
@@ -271,7 +286,7 @@ def analyze_sample(sample_dir: Path, feat, window_sec: float, step_sec: float | 
     if test_start_ts is None:
         first_ts = None
         for ev in feat.iter_events(events_paths):
-            if ev.pid in tree:
+            if ev.pid in tree and math.isfinite(ev.ts):
                 first_ts = ev.ts
                 break
         test_start_ts = first_ts or 0.0
@@ -299,6 +314,8 @@ def analyze_sample(sample_dir: Path, feat, window_sec: float, step_sec: float | 
         try:
             meta = json.loads(meta_path.read_text(encoding="utf-8", errors="replace"))
         except json.JSONDecodeError:
+            meta = {}
+        if not isinstance(meta, dict):
             meta = {}
         t0 = parse_iso_ts(meta.get("start_ts"))
         t1 = parse_iso_ts(meta.get("stop_ts"))
@@ -364,6 +381,8 @@ def analyze_sample(sample_dir: Path, feat, window_sec: float, step_sec: float | 
 
     for ev in feat.iter_events(events_paths):
         if ev.pid not in tree or ev.pid in crash_handler_pids:
+            continue
+        if not math.isfinite(ev.ts):
             continue
         e = ev.ts - test_start_ts
         if e < 0:
@@ -548,7 +567,7 @@ def analyze_sample(sample_dir: Path, feat, window_sec: float, step_sec: float | 
 
         delete_create_ratio = delete_count / (create_count + 1)
         overwrite_ratio = overwrite_count / (create_count + 1)
-        read_write_ratio = read_bytes / (write_bytes + 1)
+        read_write_ratio = read_bytes / (write_bytes + 1) if write_bytes != -1 else math.nan
         target_ext_user_data_ratio = (target_ext_hits / total_file_events) if total_file_events > 0 else 0.0
 
         archive_magic_any = 0
@@ -706,16 +725,46 @@ def _init_worker(features_path: str):
 def _run_one(job: tuple) -> dict:
     """Обрабатывает один прогон; ошибки не пробрасывает наверх."""
     (run_dir, run_id, sample_name, window_sec, step_sec, kw) = job
+    run_dir = Path(run_dir)
     info: dict = {"sample_id": sample_name, "run_id": run_id or "default"}
+    parent = TraceValidation()
     try:
-        rows = analyze_sample(Path(run_dir), _FEAT, window_sec, step_sec,
+        if hasattr(_FEAT, "validated_row"):
+            vm_dir = run_dir.parent.parent if run_id else run_dir.parent
+            _FEAT.extract_for_sample(run_dir, vm_dir.name, parent)
+        else:
+            markers = read_run_markers(run_dir / "trace" / "markers.jsonl", parent)
+            read_run_metadata(run_dir / "metadata.json", parent)
+            if markers.main_pid <= 0:
+                parent.critical.append(f"main_pid={markers.main_pid!r} — PID не установлен")
+    except Exception as exc:
+        parent.critical.append(f"Ошибка оценки прогона: {exc}")
+
+    try:
+        rows = analyze_sample(run_dir, _FEAT, window_sec, step_sec,
                               sample_id_override=sample_name, info=info, **kw)
-        for r in rows:
-            r["run_id"] = run_id or "default"
-        return {"rows": rows, "info": info, "error": None}
-    except Exception as exc:  # noqa: BLE001 -- одна сломанная папка не должна ронять всё
-        info["status"] = f"error: {type(exc).__name__}: {exc}"
-        return {"rows": [], "info": info, "error": info["status"]}
+        for row in rows:
+            row["run_id"] = run_id or "default"
+            checks = TraceValidation(
+                critical=parent.critical.copy(), warnings=parent.warnings.copy(),
+                runtime_comment=parent.runtime_comment,
+            )
+            check_feature_values(row, checks, window=True)
+            flags = set(row["qa_flags"].split("|"))
+            for flag in ("beyond_runtime", "write_mismatch"):
+                if flag in flags:
+                    checks.critical.append(f"Окно {row['window_idx']}: {flag}")
+            for flag in ("bytes_mismatch", "entropy_without_write"):
+                if flag in flags:
+                    checks.warnings.append(f"Окно {row['window_idx']}: {flag}")
+            row.update(checks.as_columns())
+        error = None
+    except Exception as exc:
+        error = info["status"] = f"error: {type(exc).__name__}: {exc}"
+        parent.critical.append(error)
+        rows = []
+    info.update(parent.as_columns())
+    return {"rows": rows, "info": info, "error": error, "validation": parent}
 
 
 def main():
@@ -750,9 +799,8 @@ def main():
                     help="Сколько процессов использовать (по умолчанию 1)")
     args = ap.parse_args()
 
-    if args.step_sec <= 0 or args.window_sec <= 0:
-        print("--window-sec и --step-sec должны быть > 0", file=sys.stderr)
-        sys.exit(1)
+    if not all(math.isfinite(value) and value > 0 for value in (args.step_sec, args.window_sec)):
+        ap.error("--window-sec и --step-sec должны быть конечными числами больше нуля")
     if args.step_sec > args.window_sec:
         print(f"Предупреждение: --step-sec ({args.step_sec}) больше --window-sec "
               f"({args.window_sec}) -- между окнами появятся необработанные промежутки.",
@@ -811,6 +859,8 @@ def main():
         tag = f"{sample_name}" + (f" (run={run_id[:8]})" if run_id else "")
         info.setdefault("run_id", run_id or "default")
         summaries.append(info)
+        report_trace(res["validation"], sample_name, run_id or res["validation"].reported_run_id,
+                     row_retained=bool(rows))
         if res["error"]:
             n_err += 1
             print(f"!! {tag}: {res['error']}", file=sys.stderr)
@@ -867,6 +917,7 @@ def main():
 
     summary_path = Path(args.summary_csv) if args.summary_csv else \
         csv_path.with_name(csv_path.stem + "_summary.csv")
+    summary_path.parent.mkdir(parents=True, exist_ok=True)
     with open(summary_path, "w", newline="", encoding="utf-8") as f:
         w = csv_mod.DictWriter(f, fieldnames=SUMMARY_COLUMNS, extrasaction="ignore", restval="")
         w.writeheader()
@@ -883,6 +934,11 @@ def main():
     print(f"\nПрогонов: {n_samples} (ошибок: {n_err}), строк-окон: {len(all_rows)}")
     print(f"CSV сохранён: {csv_path}")
     print(f"Сводка по сэмплам: {summary_path}")
+    print_validation_summary(
+        (row["trace_validity"] for row in all_rows),
+        "Total windows",
+        sum(not result["rows"] for result in results),
+    )
 
 
 if __name__ == "__main__":

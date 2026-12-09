@@ -245,7 +245,7 @@
 21:12:59 [INFO] clean_workload.py скопирован в VM.
 21:12:59 [INFO] Запуск в guest: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NonInteractive -Command Start-Process -FilePath 'C:\Python311\python.exe' -ArgumentList @('C:\runner\guest_runner_poc.py','--config','C:\runner\single_run_config.json') -NoNewWindow -RedirectStandardOutput 'C:\runner\runner_stdout_0e31a92e-39de-4478-987e-34266e6acd00.log' -RedirectStandardError 'C:\runner\runner_stderr_0e31a92e-39de-4478-987e-34266e6acd00.log'
 21:13:01 [INFO] guest_runner запущен. Ждём READY_FOR_PULL ...
-21:13:26 [WARNING] Диагностика: vmrun команда зависла (>20s): /usr/bin/vmrun -T ws -gu admin_ansible -gp 1qazXSW@ listProcessesInGuest /home/p-tomilova/Загрузки/Win10-LTSC2021x64/Win10-LTSC2021x64.vmx
+21:13:26 [WARNING] Диагностика: vmrun команда зависла (>20s): /usr/bin/vmrun -T ws -gu admin_ansible -gp [REDACTED] listProcessesInGuest /home/p-tomilova/Загрузки/Win10-LTSC2021x64/Win10-LTSC2021x64.vmx
 21:13:26 [INFO] Ожидание READY_FOR_PULL.json (timeout=2400s) ...
 21:14:01 [INFO] Ждём READY_FOR_PULL ... (осталось ~2365s)
 21:14:31 [INFO] Ждём READY_FOR_PULL ... (осталось ~2335s)
@@ -474,7 +474,7 @@
 21:44:06 [INFO] clean_workload.py скопирован в VM.
 21:44:06 [INFO] Запуск в guest: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NonInteractive -Command Start-Process -FilePath 'C:\Python311\python.exe' -ArgumentList @('C:\runner\guest_runner_poc.py','--config','C:\runner\single_run_config.json') -NoNewWindow -RedirectStandardOutput 'C:\runner\runner_stdout_de7867e1-6cce-4fd0-bf1f-a06ba88a6071.log' -RedirectStandardError 'C:\runner\runner_stderr_de7867e1-6cce-4fd0-bf1f-a06ba88a6071.log'
 21:44:08 [INFO] guest_runner запущен. Ждём READY_FOR_PULL ...
-21:44:33 [WARNING] Диагностика: vmrun команда зависла (>20s): /usr/bin/vmrun -T ws -gu admin_ansible -gp 1qazXSW@ listProcessesInGuest /home/p-tomilova/Загрузки/Win10-LTSC2021x64/Win10-LTSC2021x64.vmx
+21:44:33 [WARNING] Диагностика: vmrun команда зависла (>20s): /usr/bin/vmrun -T ws -gu admin_ansible -gp [REDACTED] listProcessesInGuest /home/p-tomilova/Загрузки/Win10-LTSC2021x64/Win10-LTSC2021x64.vmx
 21:44:33 [INFO] Ожидание READY_FOR_PULL.json (timeout=2400s) ...
 21:45:07 [INFO] Ждём READY_FOR_PULL ... (осталось ~2365s)
 21:45:43 [INFO] Ждём READY_FOR_PULL ... (осталось ~2330s)
@@ -588,7 +588,7 @@
 22:00:19 [INFO] clean_workload.py скопирован в VM.
 22:00:19 [INFO] Запуск в guest: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NonInteractive -Command Start-Process -FilePath 'C:\Python311\python.exe' -ArgumentList @('C:\runner\guest_runner_poc.py','--config','C:\runner\single_run_config.json') -NoNewWindow -RedirectStandardOutput 'C:\runner\runner_stdout_b4b95d01-cdb8-4024-b117-cfbd4046cdfe.log' -RedirectStandardError 'C:\runner\runner_stderr_b4b95d01-cdb8-4024-b117-cfbd4046cdfe.log'
 22:00:21 [INFO] guest_runner запущен. Ждём READY_FOR_PULL ...
-22:00:46 [WARNING] Диагностика: vmrun команда зависла (>20s): /usr/bin/vmrun -T ws -gu admin_ansible -gp 1qazXSW@ listProcessesInGuest /home/p-tomilova/Загрузки/Win10-LTSC2021x64/Win10-LTSC2021x64.vmx
+22:00:46 [WARNING] Диагностика: vmrun команда зависла (>20s): /usr/bin/vmrun -T ws -gu admin_ansible -gp [REDACTED] listProcessesInGuest /home/p-tomilova/Загрузки/Win10-LTSC2021x64/Win10-LTSC2021x64.vmx
 22:00:46 [INFO] Ожидание READY_FOR_PULL.json (timeout=2400s) ...
 22:01:20 [INFO] Ждём READY_FOR_PULL ... (осталось ~2366s)
 22:01:55 [INFO] Ждём READY_FOR_PULL ... (осталось ~2330s)
@@ -756,7 +756,7 @@
 22:21:09 [INFO] clean_workload.py скопирован в VM.
 22:21:09 [INFO] Запуск в guest: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NonInteractive -Command Start-Process -FilePath 'C:\Python311\python.exe' -ArgumentList @('C:\runner\guest_runner_poc.py','--config','C:\runner\single_run_config.json') -NoNewWindow -RedirectStandardOutput 'C:\runner\runner_stdout_4a17eb0a-665b-4bd0-9d9e-bf62a33ec3f6.log' -RedirectStandardError 'C:\runner\runner_stderr_4a17eb0a-665b-4bd0-9d9e-bf62a33ec3f6.log'
 22:21:11 [INFO] guest_runner запущен. Ждём READY_FOR_PULL ...
-22:21:36 [WARNING] Диагностика: vmrun команда зависла (>20s): /usr/bin/vmrun -T ws -gu admin_ansible -gp 1qazXSW@ listProcessesInGuest /home/p-tomilova/Загрузки/Win10-LTSC2021x64/Win10-LTSC2021x64.vmx
+22:21:36 [WARNING] Диагностика: vmrun команда зависла (>20s): /usr/bin/vmrun -T ws -gu admin_ansible -gp [REDACTED] listProcessesInGuest /home/p-tomilova/Загрузки/Win10-LTSC2021x64/Win10-LTSC2021x64.vmx
 22:21:36 [INFO] Ожидание READY_FOR_PULL.json (timeout=2400s) ...
 22:22:09 [INFO] Ждём READY_FOR_PULL ... (осталось ~2367s)
 22:22:45 [INFO] Ждём READY_FOR_PULL ... (осталось ~2331s)
@@ -987,7 +987,7 @@
 22:56:20 [INFO] clean_workload.py скопирован в VM.
 22:56:20 [INFO] Запуск в guest: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NonInteractive -Command Start-Process -FilePath 'C:\Python311\python.exe' -ArgumentList @('C:\runner\guest_runner_poc.py','--config','C:\runner\single_run_config.json') -NoNewWindow -RedirectStandardOutput 'C:\runner\runner_stdout_b5015b29-e95b-417a-9f7f-82bc26d4d99a.log' -RedirectStandardError 'C:\runner\runner_stderr_b5015b29-e95b-417a-9f7f-82bc26d4d99a.log'
 22:56:22 [INFO] guest_runner запущен. Ждём READY_FOR_PULL ...
-22:56:47 [WARNING] Диагностика: vmrun команда зависла (>20s): /usr/bin/vmrun -T ws -gu admin_ansible -gp 1qazXSW@ listProcessesInGuest /home/p-tomilova/Загрузки/Win10-LTSC2021x64/Win10-LTSC2021x64.vmx
+22:56:47 [WARNING] Диагностика: vmrun команда зависла (>20s): /usr/bin/vmrun -T ws -gu admin_ansible -gp [REDACTED] listProcessesInGuest /home/p-tomilova/Загрузки/Win10-LTSC2021x64/Win10-LTSC2021x64.vmx
 22:56:47 [INFO] Ожидание READY_FOR_PULL.json (timeout=2400s) ...
 22:57:19 [INFO] Ждём READY_FOR_PULL ... (осталось ~2367s)
 22:57:55 [INFO] Ждём READY_FOR_PULL ... (осталось ~2332s)
@@ -1393,7 +1393,7 @@
 23:54:42 [INFO] clean_workload.py скопирован в VM.
 23:54:42 [INFO] Запуск в guest: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NonInteractive -Command Start-Process -FilePath 'C:\Python311\python.exe' -ArgumentList @('C:\runner\guest_runner_poc.py','--config','C:\runner\single_run_config.json') -NoNewWindow -RedirectStandardOutput 'C:\runner\runner_stdout_8d3ca13b-6096-4fd2-811b-d42ff20b7231.log' -RedirectStandardError 'C:\runner\runner_stderr_8d3ca13b-6096-4fd2-811b-d42ff20b7231.log'
 23:54:44 [INFO] guest_runner запущен. Ждём READY_FOR_PULL ...
-23:55:09 [WARNING] Диагностика: vmrun команда зависла (>20s): /usr/bin/vmrun -T ws -gu admin_ansible -gp 1qazXSW@ listProcessesInGuest /home/p-tomilova/Загрузки/Win10-LTSC2021x64/Win10-LTSC2021x64.vmx
+23:55:09 [WARNING] Диагностика: vmrun команда зависла (>20s): /usr/bin/vmrun -T ws -gu admin_ansible -gp [REDACTED] listProcessesInGuest /home/p-tomilova/Загрузки/Win10-LTSC2021x64/Win10-LTSC2021x64.vmx
 23:55:09 [INFO] Ожидание READY_FOR_PULL.json (timeout=2400s) ...
 23:55:42 [INFO] Ждём READY_FOR_PULL ... (осталось ~2367s)
 23:56:18 [INFO] Ждём READY_FOR_PULL ... (осталось ~2331s)
@@ -1503,7 +1503,7 @@
 00:08:25 [INFO] clean_workload.py скопирован в VM.
 00:08:25 [INFO] Запуск в guest: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NonInteractive -Command Start-Process -FilePath 'C:\Python311\python.exe' -ArgumentList @('C:\runner\guest_runner_poc.py','--config','C:\runner\single_run_config.json') -NoNewWindow -RedirectStandardOutput 'C:\runner\runner_stdout_63ccb9d8-22ac-4d74-ac48-6a89f10c75c6.log' -RedirectStandardError 'C:\runner\runner_stderr_63ccb9d8-22ac-4d74-ac48-6a89f10c75c6.log'
 00:08:27 [INFO] guest_runner запущен. Ждём READY_FOR_PULL ...
-00:08:52 [WARNING] Диагностика: vmrun команда зависла (>20s): /usr/bin/vmrun -T ws -gu admin_ansible -gp 1qazXSW@ listProcessesInGuest /home/p-tomilova/Загрузки/Win10-LTSC2021x64/Win10-LTSC2021x64.vmx
+00:08:52 [WARNING] Диагностика: vmrun команда зависла (>20s): /usr/bin/vmrun -T ws -gu admin_ansible -gp [REDACTED] listProcessesInGuest /home/p-tomilova/Загрузки/Win10-LTSC2021x64/Win10-LTSC2021x64.vmx
 00:08:52 [INFO] Ожидание READY_FOR_PULL.json (timeout=2400s) ...
 00:09:22 [INFO] Ждём READY_FOR_PULL ... (осталось ~2369s)
 00:09:58 [INFO] Ждём READY_FOR_PULL ... (осталось ~2334s)

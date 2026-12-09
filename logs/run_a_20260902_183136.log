@@ -675,7 +675,7 @@
 20:28:44 [INFO] Ждём READY_FOR_PULL ... (осталось ~2267s)
 20:29:16 [INFO] Ждём READY_FOR_PULL ... (осталось ~2234s)
 20:29:56 [INFO] Ждём READY_FOR_PULL ... (осталось ~2195s)
-20:30:21 [ERROR] Ошибка прогона be3e9c0b-196f-4b31-847c-95af92617979: vmrun команда зависла (>20s): /usr/bin/vmrun -T ws -gu admin_ansible -gp 1qazXSW@ fileExistsInGuest /home/p-tomilova/Загрузки/Win10-LTSC2021x64/Win10-LTSC2021x64.vmx C:\traces\be3e9c0b-196f-4b31-847c-95af92617979\READY_FOR_PULL.json
+20:30:21 [ERROR] Ошибка прогона be3e9c0b-196f-4b31-847c-95af92617979: vmrun команда зависла (>20s): /usr/bin/vmrun -T ws -gu admin_ansible -gp [REDACTED] fileExistsInGuest /home/p-tomilova/Загрузки/Win10-LTSC2021x64/Win10-LTSC2021x64.vmx C:\traces\be3e9c0b-196f-4b31-847c-95af92617979\READY_FOR_PULL.json
 Traceback (most recent call last):
   File "/home/p-tomilova/Vm_Orcestr_clean/src/host_orchestrator_poc.py", line 161, in _run
     result = subprocess.run(
@@ -690,7 +690,7 @@ Traceback (most recent call last):
     self._check_timeout(endtime, orig_timeout, stdout, stderr)
   File "/home/p-tomilova/.pyenv/versions/3.12.8/lib/python3.12/subprocess.py", line 1253, in _check_timeout
     raise TimeoutExpired(
-subprocess.TimeoutExpired: Command '['/usr/bin/vmrun', '-T', 'ws', '-gu', 'admin_ansible', '-gp', '1qazXSW@', 'fileExistsInGuest', '/home/p-tomilova/Загрузки/Win10-LTSC2021x64/Win10-LTSC2021x64.vmx', 'C:\\traces\\be3e9c0b-196f-4b31-847c-95af92617979\\READY_FOR_PULL.json']' timed out after 20 seconds
+subprocess.TimeoutExpired: Command '['/usr/bin/vmrun', '-T', 'ws', '-gu', 'admin_ansible', '-gp', '[REDACTED]', 'fileExistsInGuest', '/home/p-tomilova/Загрузки/Win10-LTSC2021x64/Win10-LTSC2021x64.vmx', 'C:\\traces\\be3e9c0b-196f-4b31-847c-95af92617979\\READY_FOR_PULL.json']' timed out after 20 seconds
 
 During handling of the above exception, another exception occurred:
 
@@ -705,7 +705,7 @@ Traceback (most recent call last):
              ^^^^^^^^^^
   File "/home/p-tomilova/Vm_Orcestr_clean/src/host_orchestrator_poc.py", line 168, in _run
     raise TimeoutError(
-TimeoutError: vmrun команда зависла (>20s): /usr/bin/vmrun -T ws -gu admin_ansible -gp 1qazXSW@ fileExistsInGuest /home/p-tomilova/Загрузки/Win10-LTSC2021x64/Win10-LTSC2021x64.vmx C:\traces\be3e9c0b-196f-4b31-847c-95af92617979\READY_FOR_PULL.json
+TimeoutError: vmrun команда зависла (>20s): /usr/bin/vmrun -T ws -gu admin_ansible -gp [REDACTED] fileExistsInGuest /home/p-tomilova/Загрузки/Win10-LTSC2021x64/Win10-LTSC2021x64.vmx C:\traces\be3e9c0b-196f-4b31-847c-95af92617979\READY_FOR_PULL.json
 20:30:30 [INFO] Guest -> Host: C:\runner\runner_stdout_be3e9c0b-196f-4b31-847c-95af92617979.log  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_pandoc_convert_docs_r12/runner_stdout_be3e9c0b-196f-4b31-847c-95af92617979.log
 20:30:32 [INFO]   диагностика: runner_stdout_be3e9c0b-196f-4b31-847c-95af92617979.log скопирован
 20:30:34 [INFO] Guest -> Host: C:\runner\runner_stderr_be3e9c0b-196f-4b31-847c-95af92617979.log  ->  /home/p-tomilova/sns_runs_benigns/vm_a_5min/benign_pandoc_convert_docs_r12/runner_stderr_be3e9c0b-196f-4b31-847c-95af92617979.log

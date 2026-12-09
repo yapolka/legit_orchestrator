@@ -5,7 +5,7 @@
 # Использование:
 #   ./run_a.sh /полный/путь/plan.json # прогнать по явному пути
 # =============================================================================
-set -e
+set -eo pipefail
 
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 PYTHON="python3"
@@ -28,7 +28,8 @@ if [ -n "$1" ]; then
         TEST_PLAN="$1"   # не найден нигде -- пусть сработает проверка ниже с понятной ошибкой
     fi
 else
-    TEST_PLAN="$SCRIPT_DIR/test_plans/test_plan_maxim.json"
+    echo "Укажите путь к плану: $0 test_plans/test_plan.json" >&2
+    exit 2
 fi
 
 echo ""
@@ -77,12 +78,15 @@ else
 fi
 # Читаем реальный host_output_dir/vm_label из конфига, а не хардкодим строку --
 # раньше тут был захардкожен путь, который разъехался с фактическим конфигом.
-RESULTS_DIR=$($PYTHON -c "
+RESULTS_DIR=$($PYTHON -c '
 import json
-cfg = json.load(open('$CONFIG_A', encoding='utf-8'))
-print(cfg.get('host_output_dir', '?').rstrip('/') + '/' + cfg.get('vm_label', '?'))
-" 2>/dev/null || echo "см. host_output_dir/vm_label в $CONFIG_A")
-echo "  Результаты: $RESULTS_DIR/<sample_id>/"
+import sys
+with open(sys.argv[1], encoding="utf-8") as source:
+    cfg = json.load(source)
+print(cfg.get("host_output_dir", "?").rstrip("/") + "/" + cfg.get("vm_label", "?"))
+' "$CONFIG_A" 2>/dev/null || echo "см. host_output_dir/vm_label в $CONFIG_A")
+echo "  Результаты: $RESULTS_DIR/<sample_id>/<run_id>/"
 echo "  Лог:        $LOG"
 echo "=============================================="
 echo ""
+exit "$EXIT_A"

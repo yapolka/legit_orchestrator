@@ -432,7 +432,7 @@ An up-to-date "libaio" or "libaio1" package from your system is preferred.
 13:30:10 [INFO] Ждём READY_FOR_PULL ... (осталось ~1878s)
 13:30:40 [INFO] Ждём READY_FOR_PULL ... (осталось ~1848s)
 13:31:13 [INFO] Ждём READY_FOR_PULL ... (осталось ~1815s)
-13:31:38 [ERROR] Ошибка прогона 72467511-4ec9-4643-8d7d-0961f9920e6c: vmrun команда зависла (>20s): /usr/bin/vmrun -T ws -gu admin_ansible -gp 1qazXSW@ fileExistsInGuest /home/p-tomilova/Загрузки/Win10-LTSC2021x64/Win10-LTSC2021x64.vmx C:\traces\72467511-4ec9-4643-8d7d-0961f9920e6c\READY_FOR_PULL.json
+13:31:38 [ERROR] Ошибка прогона 72467511-4ec9-4643-8d7d-0961f9920e6c: vmrun команда зависла (>20s): /usr/bin/vmrun -T ws -gu admin_ansible -gp [REDACTED] fileExistsInGuest /home/p-tomilova/Загрузки/Win10-LTSC2021x64/Win10-LTSC2021x64.vmx C:\traces\72467511-4ec9-4643-8d7d-0961f9920e6c\READY_FOR_PULL.json
 Traceback (most recent call last):
   File "/home/p-tomilova/Vm_Orcestr_clean/src/host_orchestrator_poc.py", line 161, in _run
     result = subprocess.run(
@@ -447,7 +447,7 @@ Traceback (most recent call last):
     self._check_timeout(endtime, orig_timeout, stdout, stderr)
   File "/usr/lib/python3.12/subprocess.py", line 1253, in _check_timeout
     raise TimeoutExpired(
-subprocess.TimeoutExpired: Command '['/usr/bin/vmrun', '-T', 'ws', '-gu', 'admin_ansible', '-gp', '1qazXSW@', 'fileExistsInGuest', '/home/p-tomilova/Загрузки/Win10-LTSC2021x64/Win10-LTSC2021x64.vmx', 'C:\\traces\\72467511-4ec9-4643-8d7d-0961f9920e6c\\READY_FOR_PULL.json']' timed out after 20 seconds
+subprocess.TimeoutExpired: Command '['/usr/bin/vmrun', '-T', 'ws', '-gu', 'admin_ansible', '-gp', '[REDACTED]', 'fileExistsInGuest', '/home/p-tomilova/Загрузки/Win10-LTSC2021x64/Win10-LTSC2021x64.vmx', 'C:\\traces\\72467511-4ec9-4643-8d7d-0961f9920e6c\\READY_FOR_PULL.json']' timed out after 20 seconds
 
 During handling of the above exception, another exception occurred:
 
@@ -462,7 +462,7 @@ Traceback (most recent call last):
              ^^^^^^^^^^
   File "/home/p-tomilova/Vm_Orcestr_clean/src/host_orchestrator_poc.py", line 168, in _run
     raise TimeoutError(
-TimeoutError: vmrun команда зависла (>20s): /usr/bin/vmrun -T ws -gu admin_ansible -gp 1qazXSW@ fileExistsInGuest /home/p-tomilova/Загрузки/Win10-LTSC2021x64/Win10-LTSC2021x64.vmx C:\traces\72467511-4ec9-4643-8d7d-0961f9920e6c\READY_FOR_PULL.json
+TimeoutError: vmrun команда зависла (>20s): /usr/bin/vmrun -T ws -gu admin_ansible -gp [REDACTED] fileExistsInGuest /home/p-tomilova/Загрузки/Win10-LTSC2021x64/Win10-LTSC2021x64.vmx C:\traces\72467511-4ec9-4643-8d7d-0961f9920e6c\READY_FOR_PULL.json
 13:31:40 [INFO] Guest -> Host: C:\runner\runner_stdout_72467511-4ec9-4643-8d7d-0961f9920e6c.log  ->  /home/p-tomilova/sns_runs_benign_add/vm_a_5min/benign_veracrypt_create_container_v7_r01/runner_stdout_72467511-4ec9-4643-8d7d-0961f9920e6c.log
 13:31:41 [INFO]   диагностика: runner_stdout_72467511-4ec9-4643-8d7d-0961f9920e6c.log скопирован
 13:31:42 [INFO] Guest -> Host: C:\runner\runner_stderr_72467511-4ec9-4643-8d7d-0961f9920e6c.log  ->  /home/p-tomilova/sns_runs_benign_add/vm_a_5min/benign_veracrypt_create_container_v7_r01/runner_stderr_72467511-4ec9-4643-8d7d-0961f9920e6c.log
@@ -660,7 +660,7 @@ An up-to-date "libaio" or "libaio1" package from your system is preferred.
 14:16:49 [INFO] Ждём READY_FOR_PULL ... (осталось ~2058s)
 14:17:24 [INFO] Ждём READY_FOR_PULL ... (осталось ~2023s)
 14:17:59 [INFO] Ждём READY_FOR_PULL ... (осталось ~1988s)
-14:18:47 [ERROR] Ошибка прогона 245a1114-c562-4fd5-a526-7dbd72e610db: vmrun команда зависла (>20s): /usr/bin/vmrun -T ws -gu admin_ansible -gp 1qazXSW@ fileExistsInGuest /home/p-tomilova/Загрузки/Win10-LTSC2021x64/Win10-LTSC2021x64.vmx C:\traces\245a1114-c562-4fd5-a526-7dbd72e610db\READY_FOR_PULL.json
+14:18:47 [ERROR] Ошибка прогона 245a1114-c562-4fd5-a526-7dbd72e610db: vmrun команда зависла (>20s): /usr/bin/vmrun -T ws -gu admin_ansible -gp [REDACTED] fileExistsInGuest /home/p-tomilova/Загрузки/Win10-LTSC2021x64/Win10-LTSC2021x64.vmx C:\traces\245a1114-c562-4fd5-a526-7dbd72e610db\READY_FOR_PULL.json
 Traceback (most recent call last):
   File "/home/p-tomilova/Vm_Orcestr_clean/src/host_orchestrator_poc.py", line 161, in _run
     result = subprocess.run(
@@ -675,7 +675,7 @@ Traceback (most recent call last):
     self._check_timeout(endtime, orig_timeout, stdout, stderr)
   File "/usr/lib/python3.12/subprocess.py", line 1253, in _check_timeout
     raise TimeoutExpired(
-subprocess.TimeoutExpired: Command '['/usr/bin/vmrun', '-T', 'ws', '-gu', 'admin_ansible', '-gp', '1qazXSW@', 'fileExistsInGuest', '/home/p-tomilova/Загрузки/Win10-LTSC2021x64/Win10-LTSC2021x64.vmx', 'C:\\traces\\245a1114-c562-4fd5-a526-7dbd72e610db\\READY_FOR_PULL.json']' timed out after 20 seconds
+subprocess.TimeoutExpired: Command '['/usr/bin/vmrun', '-T', 'ws', '-gu', 'admin_ansible', '-gp', '[REDACTED]', 'fileExistsInGuest', '/home/p-tomilova/Загрузки/Win10-LTSC2021x64/Win10-LTSC2021x64.vmx', 'C:\\traces\\245a1114-c562-4fd5-a526-7dbd72e610db\\READY_FOR_PULL.json']' timed out after 20 seconds
 
 During handling of the above exception, another exception occurred:
 
@@ -690,7 +690,7 @@ Traceback (most recent call last):
              ^^^^^^^^^^
   File "/home/p-tomilova/Vm_Orcestr_clean/src/host_orchestrator_poc.py", line 168, in _run
     raise TimeoutError(
-TimeoutError: vmrun команда зависла (>20s): /usr/bin/vmrun -T ws -gu admin_ansible -gp 1qazXSW@ fileExistsInGuest /home/p-tomilova/Загрузки/Win10-LTSC2021x64/Win10-LTSC2021x64.vmx C:\traces\245a1114-c562-4fd5-a526-7dbd72e610db\READY_FOR_PULL.json
+TimeoutError: vmrun команда зависла (>20s): /usr/bin/vmrun -T ws -gu admin_ansible -gp [REDACTED] fileExistsInGuest /home/p-tomilova/Загрузки/Win10-LTSC2021x64/Win10-LTSC2021x64.vmx C:\traces\245a1114-c562-4fd5-a526-7dbd72e610db\READY_FOR_PULL.json
 14:18:48 [INFO] Guest -> Host: C:\runner\runner_stdout_245a1114-c562-4fd5-a526-7dbd72e610db.log  ->  /home/p-tomilova/sns_runs_benign_add/vm_a_5min/benign_veracrypt_create_container_v7_r04/runner_stdout_245a1114-c562-4fd5-a526-7dbd72e610db.log
 14:18:49 [INFO]   диагностика: runner_stdout_245a1114-c562-4fd5-a526-7dbd72e610db.log скопирован
 14:18:50 [INFO] Guest -> Host: C:\runner\runner_stderr_245a1114-c562-4fd5-a526-7dbd72e610db.log  ->  /home/p-tomilova/sns_runs_benign_add/vm_a_5min/benign_veracrypt_create_container_v7_r04/runner_stderr_245a1114-c562-4fd5-a526-7dbd72e610db.log
@@ -742,7 +742,7 @@ TimeoutError: vmrun команда зависла (>20s): /usr/bin/vmrun -T ws -
 14:25:34 [INFO] Ждём READY_FOR_PULL ... (осталось ~2059s)
 14:26:09 [INFO] Ждём READY_FOR_PULL ... (осталось ~2024s)
 14:26:44 [INFO] Ждём READY_FOR_PULL ... (осталось ~1989s)
-14:27:32 [ERROR] Ошибка прогона 56405cda-8fc5-4053-8a6a-0b72d64c4224: vmrun команда зависла (>20s): /usr/bin/vmrun -T ws -gu admin_ansible -gp 1qazXSW@ fileExistsInGuest /home/p-tomilova/Загрузки/Win10-LTSC2021x64/Win10-LTSC2021x64.vmx C:\traces\56405cda-8fc5-4053-8a6a-0b72d64c4224\READY_FOR_PULL.json
+14:27:32 [ERROR] Ошибка прогона 56405cda-8fc5-4053-8a6a-0b72d64c4224: vmrun команда зависла (>20s): /usr/bin/vmrun -T ws -gu admin_ansible -gp [REDACTED] fileExistsInGuest /home/p-tomilova/Загрузки/Win10-LTSC2021x64/Win10-LTSC2021x64.vmx C:\traces\56405cda-8fc5-4053-8a6a-0b72d64c4224\READY_FOR_PULL.json
 Traceback (most recent call last):
   File "/home/p-tomilova/Vm_Orcestr_clean/src/host_orchestrator_poc.py", line 161, in _run
     result = subprocess.run(
@@ -757,7 +757,7 @@ Traceback (most recent call last):
     self._check_timeout(endtime, orig_timeout, stdout, stderr)
   File "/usr/lib/python3.12/subprocess.py", line 1253, in _check_timeout
     raise TimeoutExpired(
-subprocess.TimeoutExpired: Command '['/usr/bin/vmrun', '-T', 'ws', '-gu', 'admin_ansible', '-gp', '1qazXSW@', 'fileExistsInGuest', '/home/p-tomilova/Загрузки/Win10-LTSC2021x64/Win10-LTSC2021x64.vmx', 'C:\\traces\\56405cda-8fc5-4053-8a6a-0b72d64c4224\\READY_FOR_PULL.json']' timed out after 20 seconds
+subprocess.TimeoutExpired: Command '['/usr/bin/vmrun', '-T', 'ws', '-gu', 'admin_ansible', '-gp', '[REDACTED]', 'fileExistsInGuest', '/home/p-tomilova/Загрузки/Win10-LTSC2021x64/Win10-LTSC2021x64.vmx', 'C:\\traces\\56405cda-8fc5-4053-8a6a-0b72d64c4224\\READY_FOR_PULL.json']' timed out after 20 seconds
 
 During handling of the above exception, another exception occurred:
 
@@ -772,7 +772,7 @@ Traceback (most recent call last):
              ^^^^^^^^^^
   File "/home/p-tomilova/Vm_Orcestr_clean/src/host_orchestrator_poc.py", line 168, in _run
     raise TimeoutError(
-TimeoutError: vmrun команда зависла (>20s): /usr/bin/vmrun -T ws -gu admin_ansible -gp 1qazXSW@ fileExistsInGuest /home/p-tomilova/Загрузки/Win10-LTSC2021x64/Win10-LTSC2021x64.vmx C:\traces\56405cda-8fc5-4053-8a6a-0b72d64c4224\READY_FOR_PULL.json
+TimeoutError: vmrun команда зависла (>20s): /usr/bin/vmrun -T ws -gu admin_ansible -gp [REDACTED] fileExistsInGuest /home/p-tomilova/Загрузки/Win10-LTSC2021x64/Win10-LTSC2021x64.vmx C:\traces\56405cda-8fc5-4053-8a6a-0b72d64c4224\READY_FOR_PULL.json
 14:27:33 [INFO] Guest -> Host: C:\runner\runner_stdout_56405cda-8fc5-4053-8a6a-0b72d64c4224.log  ->  /home/p-tomilova/sns_runs_benign_add/vm_a_5min/benign_veracrypt_create_container_v7_r05/runner_stdout_56405cda-8fc5-4053-8a6a-0b72d64c4224.log
 14:27:33 [INFO]   диагностика: runner_stdout_56405cda-8fc5-4053-8a6a-0b72d64c4224.log скопирован
 14:27:34 [INFO] Guest -> Host: C:\runner\runner_stderr_56405cda-8fc5-4053-8a6a-0b72d64c4224.log  ->  /home/p-tomilova/sns_runs_benign_add/vm_a_5min/benign_veracrypt_create_container_v7_r05/runner_stderr_56405cda-8fc5-4053-8a6a-0b72d64c4224.log

@@ -243,7 +243,7 @@ def _candidate_paths(tool: str) -> list[Path]:
         # встроенные в Windows
         "cipher":    [system_root / "System32" / "cipher.exe"],
         "compact":   [system_root / "System32" / "compact.exe"],
-        # --- четвёртый заход (provision_benign3_extra.ps1)
+        # --- дополнительные инструменты из манифеста подготовленного снапшота
         "fio": [
             program_files / "fio" / "fio.exe",
             BENIGN_TOOLS_ROOT / "fio" / "fio.exe",
@@ -263,7 +263,7 @@ def _candidate_paths(tool: str) -> list[Path]:
             BENIGN_TOOLS_ROOT / "qemu" / "qemu-img.exe",
         ],
         "diskpart":  [system_root / "System32" / "diskpart.exe"],
-        # --- пятый заход (provision_fp_tools.ps1): аналоги для снижения FP
+        # --- инструменты обработки документов и изображений
         "pdfcpu":    [BENIGN_TOOLS_ROOT / "pdfcpu" / "pdfcpu.exe"],
         "ghostscript": [
             BENIGN_TOOLS_ROOT / "ghostscript" / "gswin64c.exe",

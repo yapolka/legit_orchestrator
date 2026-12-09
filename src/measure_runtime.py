@@ -29,13 +29,10 @@ from __future__ import annotations
 import argparse, json, sys
 from pathlib import Path
 
-# импортируем логику дерева из extract_features (должен лежать рядом)
-sys.path.insert(0, str(Path(__file__).resolve().parent))
-try:
-    import extract_features as ef
-except Exception as e:
-    print(f"Не могу импортировать extract_features.py: {e}", file=sys.stderr)
-    sys.exit(2)
+if __package__:
+    from . import extract_features_5_ as ef
+else:
+    import extract_features_5_ as ef
 
 
 def read_main_pid(markers: Path):
@@ -103,7 +100,7 @@ def process_one(sample_dir: Path):
         return {"sample_id": sample_dir.name, "status": "NO_MAIN_PID_MARKERS"}
 
     # дерево L1-L4 из extract_features
-    tree, reasons = ef.build_process_tree(trace, main_pid, None)
+    tree, reasons, _ = ef.build_process_tree(trace, main_pid, None)
 
     first, last, global_last = scan_pid_times(trace, tree)
     if main_pid not in first:
@@ -156,13 +153,19 @@ def main():
 
     dirs = []
     if args.one:
-        dirs = [args.one]
+        dirs = [(args.one, args.one.name, "")]
     else:
         for vm in sorted(args.root.expanduser().iterdir()):
             if vm.is_dir():
-                dirs += [d for d in sorted(vm.iterdir()) if d.is_dir()]
+                for sample_dir in sorted(d for d in vm.iterdir() if d.is_dir()):
+                    dirs.extend((run, sample_dir.name, run_id)
+                                for run, run_id in ef.find_run_dirs(sample_dir))
 
-    rows = [r for d in dirs if (r := process_one(d))]
+    rows = []
+    for run_dir, sample_id, run_id in dirs:
+        row = process_one(run_dir)
+        if row:
+            rows.append(dict(row, sample_id=sample_id, run_id=run_id))
     ok = [r for r in rows if r.get("status") == "OK"]
 
     print(f"\n{'FAMILY/ID':<46} {'PID':>6} {'TREE':>4} {'L1/L2/L3/L4':>12} "
