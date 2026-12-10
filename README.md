@@ -11,11 +11,11 @@
 
 ## 2. Подготовка тестового стенда
 
-Распакуйте оркестратор и Windows-VM по схеме из [памятки «Начните отсюда»](НАЧНИТЕ_ОТСЮДА.md). Перенесите весь каталог VM вместе с `.vmx`, виртуальными дисками и файлами снапшотов.
+Распакуйте оркестратор и Windows-VM прямо в папку `sns_lab`, рядом с архивами. См. [памятку «Начните отсюда»](НАЧНИТЕ_ОТСЮДА.md). Храните `.vmx`, виртуальные диски и файлы снапшотов вместе в распакованной папке VM.
 
 ### 2.1. Linux-хост
 
-Перейдите в корень проекта, где находятся `README.md`, `configs/` и `src/`. При раскладке из памятки это `~/sns_lab/orchestrators/legit_orchestrator`. Для обработки сохранённых трасс нужен Python 3.10+. Для сбора новых трасс нужны также VMware Workstation и `vmrun`.
+Перейдите в корень проекта, где находятся `README.md`, `configs/` и `src/`. При раскладке из памятки это `~/sns_lab/legit_orchestrator`. Для обработки сохранённых трасс нужен Python 3.10+. Для сбора новых трасс нужны также VMware Workstation и `vmrun`.
 
 ```bash
 python3 --version
@@ -59,7 +59,7 @@ Test-Path -LiteralPath $inputDir -PathType Container
 2. При запущенной VM передайте ZIP через VMware Tools. В том же терминале Linux подставьте свой `.vmx` и пользователя Windows. Пароль вводится скрыто.
 
    ```bash
-   vmx="$HOME/sns_lab/vm/Win10-LTSC2021x64/Win10-LTSC2021x64.vmx"
+   vmx="$HOME/sns_lab/Win10-LTSC2021x64/Win10-LTSC2021x64.vmx"
    guest_user="admin_ansible"
    read -rsp 'Пароль гостевой Windows: ' guest_password
    printf '\n'
@@ -89,7 +89,7 @@ Test-Path -LiteralPath $inputDir -PathType Container
 | `vmrun` | Путь к утилите, который показывает `command -v vmrun`. |
 | `guest_user` | Имя учётной записи Windows, используемой для VMware Tools. |
 | `guest_python`, `guest_runner_path`, `guest_runner_dir`, `guest_work_dir` | Пути внутри гостевой Windows. |
-| `host_output_dir` | Абсолютный путь к каталогу результатов на Linux. При раскладке из памятки это `/home/ivan/sns_lab/results/legit`, где `ivan` — пример имени пользователя. |
+| `host_output_dir` | Абсолютный путь к каталогу результатов на Linux. Пример `/home/ivan/sns_lab/results_legit`. Оркестратор создаст каталог при работе. |
 | `vm_label` | Имя папки VM внутри `host_output_dir`. Пример из конфига — `vm_a_5min`. |
 
 `guest_work_dir` и `sntrace_log_dir` относятся к Windows. Для журналов `.etl` в конфиге указан `C:\ProgramData\Security Code\Secret Net Studio\Logs`. Выгруженные артефакты появляются в `host_output_dir` на Linux.
@@ -208,7 +208,7 @@ nano test_plans/test_plan_local.json
 В корне проекта откройте конфиг и подставьте его значения `host_output_dir` в `results` и `vm_label` в `vm`. Ниже использована раскладка из памятки.
 
 ```bash
-results="$HOME/sns_lab/results/legit"
+results="$HOME/sns_lab/results_legit"
 vm="vm_a_5min"
 output="$results/features"
 mkdir -p "$output"
