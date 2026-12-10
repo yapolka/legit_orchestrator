@@ -87,9 +87,9 @@ nano configs/.env
 Для серий доступны два плана с повторными прогонами.
 
 - 390 записей, 21 сценарий. [test_plan_benign_v5_repeated.json](test_plans/test_plan_benign_v5_repeated.json)
-- 300 записей, 20 сценариев. [test_plan_benign_v3_repeated.json](test_plans/test_plan_benign_v3_repeated.json)
+- 235 записей, 22 сценария. [test_plan_benign_v7_full.json](test_plans/test_plan_benign_v7_full.json)
 
-В обоих планах встречаются 240 общих `sample_id`. Учитывайте их при объединении и разбиении датасетов.
+У всех трёх файлов разные `sample_id` и наборы параметров нагрузки. Некоторые сценарии встречаются в нескольких планах с разными параметрами.
 
 | Поле | Назначение |
 |---|---|
