@@ -205,12 +205,12 @@ nano test_plans/test_plan_local.json
 
 Для формирования датасета нужны папки прогонов целиком, с `metadata.json` и каталогом `trace/`. Поддерживаются и старые выгрузки, в которых `trace/` находится прямо внутри папки `sample_id`.
 
-В корне проекта откройте конфиг и подставьте его значения `host_output_dir` в `results` и `vm_label` в `vm`. Ниже использована раскладка из памятки.
+Выполняйте команды из корня `legit_orchestrator`. Из конфига подставьте `host_output_dir` в `results` и `vm_label` в `vm`. В этих папках лежат исходные трассы. Оба датасета и отчёт качества сохраняются в `features/` рядом с `README.md`.
 
 ```bash
 results="$HOME/sns_lab/results_legit"
 vm="vm_a_5min"
-output="$results/features"
+output="$PWD/features"
 mkdir -p "$output"
 ```
 
